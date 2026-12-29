@@ -15,8 +15,6 @@ D6,sgot,0.698
 D6,ag_ratio,0.698
 D6,alkphos,0.691
 D6,age,0.686
-D7,HCC_TNM_Stage,0.869
-D7,ICC_TNM_Stage,0.787
 D7,Treatment_grps,0.756
 D7,Size,0.742
 D7,Etiology,0.731
