@@ -1,0 +1,9 @@
+scikit-learn>=1.6
+xgboost
+lightgbm
+catboost
+pandas
+numpy
+scipy
+matplotlib
+joblib
