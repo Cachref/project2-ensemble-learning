@@ -5,60 +5,60 @@ D5,Two-Level Stacking,0,sgpt,0.13643133502528487
 D5,Two-Level Stacking,0,sgot,0.0716730318934737
 D5,Two-Level Stacking,0,gammagt,0.13853021430885862
 D5,Two-Level Stacking,0,drinks,0.02378654925998689
-D5,ANN,0,mcv,0.0
-D5,ANN,0,alkphos,0.0
-D5,ANN,0,sgpt,0.0
-D5,ANN,0,sgot,0.0
-D5,ANN,0,gammagt,0.0
-D5,ANN,0,drinks,0.005861365953109099
+D5,ANN,0,mcv,0.018478007541472986
+D5,ANN,0,alkphos,0.02175929787084826
+D5,ANN,0,sgpt,0.1566367119634453
+D5,ANN,0,sgot,0.13360849013692938
+D5,ANN,0,gammagt,0.12409303830435954
+D5,ANN,0,drinks,0.01631326650453485
 D5,Two-Level Stacking,1,mcv,-0.013822609089700611
 D5,Two-Level Stacking,1,alkphos,0.007818778277498972
 D5,Two-Level Stacking,1,sgpt,0.1146276443788233
 D5,Two-Level Stacking,1,sgot,0.007170799325236343
 D5,Two-Level Stacking,1,gammagt,0.044641363437142347
 D5,Two-Level Stacking,1,drinks,0.017668713034532168
-D5,ANN,1,mcv,0.0017104567095750367
-D5,ANN,1,alkphos,0.00239816610827015
-D5,ANN,1,sgpt,0.001199083054135075
-D5,ANN,1,sgot,-0.0013754187973902265
-D5,ANN,1,gammagt,0.0
-D5,ANN,1,drinks,0.0
+D5,ANN,1,mcv,-0.016588291632975392
+D5,ANN,1,alkphos,0.0011971746329825007
+D5,ANN,1,sgpt,0.1418483138003458
+D5,ANN,1,sgot,0.029741122829933776
+D5,ANN,1,gammagt,0.04301509094232937
+D5,ANN,1,drinks,0.015433785730092941
 D5,Two-Level Stacking,2,mcv,0.023686150635884883
 D5,Two-Level Stacking,2,alkphos,0.04065258520486291
 D5,Two-Level Stacking,2,sgpt,0.0892758870867197
 D5,Two-Level Stacking,2,sgot,0.11800806019124055
 D5,Two-Level Stacking,2,gammagt,0.1577222204534639
 D5,Two-Level Stacking,2,drinks,0.05715476033648383
-D5,ANN,2,mcv,0.0
-D5,ANN,2,alkphos,0.0
-D5,ANN,2,sgpt,0.0
-D5,ANN,2,sgot,0.0
-D5,ANN,2,gammagt,0.0
-D5,ANN,2,drinks,0.0
+D5,ANN,2,mcv,0.02058318720442104
+D5,ANN,2,alkphos,0.03132166613873929
+D5,ANN,2,sgpt,0.15691543246728673
+D5,ANN,2,sgot,0.14835163480885605
+D5,ANN,2,gammagt,0.14347120865426874
+D5,ANN,2,drinks,0.0273409855573322
 D5,Two-Level Stacking,3,mcv,-0.014186593456788067
 D5,Two-Level Stacking,3,alkphos,0.0066915639890027245
 D5,Two-Level Stacking,3,sgpt,0.08354079880520561
 D5,Two-Level Stacking,3,sgot,0.029731516400266122
 D5,Two-Level Stacking,3,gammagt,0.029289064428719168
 D5,Two-Level Stacking,3,drinks,-0.005128476187381803
-D5,ANN,3,mcv,-0.0001561553214145084
-D5,ANN,3,alkphos,0.014690849035646747
-D5,ANN,3,sgpt,-0.005700124967503417
-D5,ANN,3,sgot,0.0006383829702216292
-D5,ANN,3,gammagt,-0.019725060004415217
-D5,ANN,3,drinks,-0.0035846612161985368
+D5,ANN,3,mcv,0.023632806272691244
+D5,ANN,3,alkphos,0.048728176298509285
+D5,ANN,3,sgpt,0.15850758958578276
+D5,ANN,3,sgot,0.07141411106585985
+D5,ANN,3,gammagt,0.05549293133099298
+D5,ANN,3,drinks,0.04632390533397891
 D5,Two-Level Stacking,4,mcv,0.021981715004398883
 D5,Two-Level Stacking,4,alkphos,0.006696459343633376
 D5,Two-Level Stacking,4,sgpt,0.06405438260868514
 D5,Two-Level Stacking,4,sgot,0.04211249138547533
 D5,Two-Level Stacking,4,gammagt,0.1021696678346808
 D5,Two-Level Stacking,4,drinks,0.0022421908856803175
-D5,ANN,4,mcv,0.0
-D5,ANN,4,alkphos,0.00235375562478366
-D5,ANN,4,sgpt,0.0
-D5,ANN,4,sgot,-0.0006922810661128432
-D5,ANN,4,gammagt,0.0
-D5,ANN,4,drinks,0.0
+D5,ANN,4,mcv,0.010159621580916534
+D5,ANN,4,alkphos,0.01933391790798509
+D5,ANN,4,sgpt,0.1177811989231152
+D5,ANN,4,sgot,0.09765920857063351
+D5,ANN,4,gammagt,0.09783480952285226
+D5,ANN,4,drinks,-0.006958146173544344
 D6,LogitBoost,0,age,-0.022498770827421334
 D6,LogitBoost,0,gender,-0.030119839829458678
 D6,LogitBoost,0,tb,-0.004818250270087398
@@ -69,16 +69,16 @@ D6,LogitBoost,0,sgot,-0.06077268289863262
 D6,LogitBoost,0,tp,-0.0914300226185472
 D6,LogitBoost,0,alb,-0.03688382054178107
 D6,LogitBoost,0,ag_ratio,0.019204421015741786
-D6,ANN,0,age,-0.017059946783951917
-D6,ANN,0,gender,0.007022121384004548
-D6,ANN,0,tb,0.028937277358330005
-D6,ANN,0,db,-0.03621013133208255
-D6,ANN,0,alkphos,0.013765182186234825
-D6,ANN,0,sgpt,-0.052438577682480114
-D6,ANN,0,sgot,-0.008128294469757871
-D6,ANN,0,tp,-0.04961719495737466
-D6,ANN,0,alb,-0.05864350838943701
-D6,ANN,0,ag_ratio,-0.016400569905062834
+D6,ANN,0,age,0.00932482241667693
+D6,ANN,0,gender,0.014892454951365075
+D6,ANN,0,tb,0.029016575362843144
+D6,ANN,0,db,0.06002220735833088
+D6,ANN,0,alkphos,0.039667078772866696
+D6,ANN,0,sgpt,0.03973535629701315
+D6,ANN,0,sgot,-0.01112717769972028
+D6,ANN,0,tp,0.011242871748633088
+D6,ANN,0,alb,0.0568455776161048
+D6,ANN,0,ag_ratio,0.0035460371113044563
 D6,LogitBoost,1,age,0.04971168968524862
 D6,LogitBoost,1,gender,-0.009757687905949186
 D6,LogitBoost,1,tb,0.05645238612215868
@@ -89,16 +89,16 @@ D6,LogitBoost,1,sgot,0.016148373782963188
 D6,LogitBoost,1,tp,0.015744775859897087
 D6,LogitBoost,1,alb,0.0870237044291429
 D6,LogitBoost,1,ag_ratio,-0.028637381249750276
-D6,ANN,1,age,0.06130778963757365
-D6,ANN,1,gender,0.03327380440823435
-D6,ANN,1,tb,0.042418103734042464
-D6,ANN,1,db,0.03924591511091795
-D6,ANN,1,alkphos,-0.04284547603696541
-D6,ANN,1,sgpt,-0.031920563476701205
-D6,ANN,1,sgot,0.005735430157261787
-D6,ANN,1,tp,0.013466663276701346
-D6,ANN,1,alb,-0.012829281502129645
-D6,ANN,1,ag_ratio,-0.013446990435228848
+D6,ANN,1,age,0.03642789374106041
+D6,ANN,1,gender,0.014233927032357475
+D6,ANN,1,tb,0.022095202022946053
+D6,ANN,1,db,0.030635132265494136
+D6,ANN,1,alkphos,0.03367395433755259
+D6,ANN,1,sgpt,0.04016464046230171
+D6,ANN,1,sgot,0.019381149928581413
+D6,ANN,1,tp,0.010607404868880071
+D6,ANN,1,alb,0.05076860386342217
+D6,ANN,1,ag_ratio,0.015481009862348604
 D6,LogitBoost,2,age,-0.03830554502968297
 D6,LogitBoost,2,gender,-0.034936405889065165
 D6,LogitBoost,2,tb,-0.07447586519761588
@@ -109,16 +109,16 @@ D6,LogitBoost,2,sgot,-0.023126072263803067
 D6,LogitBoost,2,tp,-0.05452435109693175
 D6,LogitBoost,2,alb,-0.0700851673216796
 D6,LogitBoost,2,ag_ratio,-0.010800201458588088
-D6,ANN,2,age,-0.008462835459845755
-D6,ANN,2,gender,-0.005927972479106147
-D6,ANN,2,tb,-0.008569452744813463
-D6,ANN,2,db,-0.005163038219642005
-D6,ANN,2,alkphos,-0.02086132206255407
-D6,ANN,2,sgpt,-0.08810718998129811
-D6,ANN,2,sgot,-0.014193846602281682
-D6,ANN,2,tp,-0.00253636543526857
-D6,ANN,2,alb,-0.08454919448191114
-D6,ANN,2,ag_ratio,-0.03971471479501492
+D6,ANN,2,age,0.025054312105075083
+D6,ANN,2,gender,-0.003671586094959456
+D6,ANN,2,tb,0.028533502609317994
+D6,ANN,2,db,0.04410690933269046
+D6,ANN,2,alkphos,0.0634844049565671
+D6,ANN,2,sgpt,0.03547457599365021
+D6,ANN,2,sgot,0.01610989582897252
+D6,ANN,2,tp,0.029638026790378757
+D6,ANN,2,alb,0.07837754075737251
+D6,ANN,2,ag_ratio,0.008579922195746182
 D6,LogitBoost,3,age,0.059094048937779496
 D6,LogitBoost,3,gender,-0.012264332889332869
 D6,LogitBoost,3,tb,-0.027811439600167177
@@ -129,16 +129,16 @@ D6,LogitBoost,3,sgot,0.05792803180881323
 D6,LogitBoost,3,tp,-0.037250800321125335
 D6,LogitBoost,3,alb,0.05350443296522582
 D6,LogitBoost,3,ag_ratio,0.031508546138506094
-D6,ANN,3,age,0.03761361782060594
-D6,ANN,3,gender,0.12167686704928023
-D6,ANN,3,tb,0.023313629126699036
-D6,ANN,3,db,-0.02510481287797265
-D6,ANN,3,alkphos,0.020550503048190377
-D6,ANN,3,sgpt,-0.02319233356190266
-D6,ANN,3,sgot,0.005118366832057858
-D6,ANN,3,tp,0.0004579093432007436
-D6,ANN,3,alb,-0.07430065211406796
-D6,ANN,3,ag_ratio,-0.004590036742931977
+D6,ANN,3,age,0.0494062490259871
+D6,ANN,3,gender,0.0012209986604638568
+D6,ANN,3,tb,0.027737245728776495
+D6,ANN,3,db,0.08878787816935767
+D6,ANN,3,alkphos,0.13107138862149256
+D6,ANN,3,sgpt,0.07094888630025768
+D6,ANN,3,sgot,0.04735947253266636
+D6,ANN,3,tp,0.01979814381593479
+D6,ANN,3,alb,0.07474896601284489
+D6,ANN,3,ag_ratio,-0.00973369592753417
 D6,LogitBoost,4,age,0.0308909266358329
 D6,LogitBoost,4,gender,-0.024598492457369003
 D6,LogitBoost,4,tb,0.045714351869698695
@@ -149,253 +149,163 @@ D6,LogitBoost,4,sgot,-0.05744691128621837
 D6,LogitBoost,4,tp,-0.02527215879170956
 D6,LogitBoost,4,alb,-0.03691893759860708
 D6,LogitBoost,4,ag_ratio,-0.06143201938395615
-D6,ANN,4,age,-0.03535825195551935
-D6,ANN,4,gender,-0.033021410373241654
-D6,ANN,4,tb,0.021391645871943643
-D6,ANN,4,db,-0.011128186155933101
-D6,ANN,4,alkphos,-0.039666252631087015
-D6,ANN,4,sgpt,-0.13518654207848668
-D6,ANN,4,sgot,-0.013010927827593971
-D6,ANN,4,tp,-0.07229480327704522
-D6,ANN,4,alb,-0.11218512776806897
-D6,ANN,4,ag_ratio,-0.04086398387719138
-D7,Extra Trees,0,Year,0.0
-D7,Extra Trees,0,Month,0.0
-D7,Extra Trees,0,Bleed,0.0
-D7,Extra Trees,0,Mode_Presentation,0.0
-D7,Extra Trees,0,Age,0.0
-D7,Extra Trees,0,Gender,0.0
-D7,Extra Trees,0,Etiology,0.09736969713118612
-D7,Extra Trees,0,Cirrhosis,0.007161904761904781
-D7,Extra Trees,0,Size,0.0
-D7,Extra Trees,0,HCC_BCLC_Stage,0.09538987156634215
-D7,Extra Trees,0,Treatment_grps,0.0
-D7,Extra Trees,0,Survival_fromMDM,0.0
-D7,Extra Trees,0,Alive_Dead,0.0
-D7,Extra Trees,0,Type_of_incidental_finding,0.007161904761904781
-D7,Extra Trees,0,Surveillance_programme,0.06905844746581381
-D7,Extra Trees,0,Surveillance_effectiveness,0.0
-D7,Extra Trees,0,Mode_of_surveillance_detection,0.0
-D7,Extra Trees,0,Time_diagnosis_1st_Tx,0.0
-D7,Extra Trees,0,Date_incident_surveillance_scan,0.0
-D7,Extra Trees,0,PS,0.0
-D7,Extra Trees,0,Time_MDM_1st_treatment,0.0
-D7,Extra Trees,0,Time_decisiontotreat_1st_treatment,0.0
-D7,Extra Trees,0,Prev_known_cirrhosis,0.11830811814610505
-D7,Extra Trees,0,Months_from_last_surveillance,0.0
-D7,ANN,0,Year,-0.002811029770247353
-D7,ANN,0,Month,-0.004217837350764797
-D7,ANN,0,Bleed,0.0
-D7,ANN,0,Mode_Presentation,0.0016810964581153165
-D7,ANN,0,Age,0.00023923444976076125
-D7,ANN,0,Gender,0.01463273717882363
-D7,ANN,0,Etiology,0.027698280720119806
-D7,ANN,0,Cirrhosis,-0.0026649726328312195
-D7,ANN,0,Size,0.001609285417444295
-D7,ANN,0,HCC_BCLC_Stage,0.030448141505487147
-D7,ANN,0,Treatment_grps,0.02227165117698835
-D7,ANN,0,Survival_fromMDM,0.02317381307427806
-D7,ANN,0,Alive_Dead,-0.002084757347915245
-D7,ANN,0,Type_of_incidental_finding,0.006835330448841825
-D7,ANN,0,Surveillance_programme,0.0047918303220738315
-D7,ANN,0,Surveillance_effectiveness,-0.0006949191159717483
-D7,ANN,0,Mode_of_surveillance_detection,0.011473051693004544
+D6,ANN,4,age,0.026480737510766895
+D6,ANN,4,gender,-0.0006774313959228895
+D6,ANN,4,tb,0.02058918153605377
+D6,ANN,4,db,0.0378873313577851
+D6,ANN,4,alkphos,0.020388620564661453
+D6,ANN,4,sgpt,0.06060730455182985
+D6,ANN,4,sgot,0.05293201382139957
+D6,ANN,4,tp,0.020484356839583485
+D6,ANN,4,alb,0.04614649171611547
+D6,ANN,4,ag_ratio,0.021599940794455097
+D7,Multi-Level Stacking,0,Year,0.004938584482679453
+D7,Multi-Level Stacking,0,Month,-0.0055829913051794414
+D7,Multi-Level Stacking,0,Mode_Presentation,0.08479758850700594
+D7,Multi-Level Stacking,0,Age,0.00036824388701817146
+D7,Multi-Level Stacking,0,Gender,-0.005202547080341402
+D7,Multi-Level Stacking,0,Size,-0.003453913200559988
+D7,Multi-Level Stacking,0,Treatment_grps,0.0229559434166438
+D7,Multi-Level Stacking,0,Survival_fromMDM,-0.0021617241938097554
+D7,Multi-Level Stacking,0,Alive_Dead,0.0018064399584518664
+D7,Multi-Level Stacking,0,Time_diagnosis_1st_Tx,0.004422529342315418
+D7,Multi-Level Stacking,0,Date_incident_surveillance_scan,0.0
+D7,Multi-Level Stacking,0,PS,0.0035661747539749824
+D7,Multi-Level Stacking,0,Time_MDM_1st_treatment,-0.004576257118231541
+D7,Multi-Level Stacking,0,Time_decisiontotreat_1st_treatment,0.014598440953035852
+D7,Multi-Level Stacking,0,Prev_known_cirrhosis,0.15824919480529953
+D7,ANN,0,Year,0.01829748848692021
+D7,ANN,0,Month,0.01695679311958641
+D7,ANN,0,Mode_Presentation,0.07095522555674479
+D7,ANN,0,Age,0.005681983150439618
+D7,ANN,0,Gender,0.0017927170868347274
+D7,ANN,0,Size,-0.0013038853259770278
+D7,ANN,0,Treatment_grps,0.07067654720379854
+D7,ANN,0,Survival_fromMDM,0.0032282979578499792
+D7,ANN,0,Alive_Dead,0.012840602137818758
 D7,ANN,0,Time_diagnosis_1st_Tx,0.0
 D7,ANN,0,Date_incident_surveillance_scan,0.0
-D7,ANN,0,PS,0.0027854724145267907
-D7,ANN,0,Time_MDM_1st_treatment,0.0
-D7,ANN,0,Time_decisiontotreat_1st_treatment,0.006111994539883203
-D7,ANN,0,Prev_known_cirrhosis,0.017266380204553077
-D7,ANN,0,Months_from_last_surveillance,0.007489453318204287
-D7,Extra Trees,1,Year,0.0
-D7,Extra Trees,1,Month,0.0
-D7,Extra Trees,1,Bleed,0.0
-D7,Extra Trees,1,Mode_Presentation,0.0
-D7,Extra Trees,1,Age,0.0
-D7,Extra Trees,1,Gender,0.0
-D7,Extra Trees,1,Etiology,0.0723979539389619
-D7,Extra Trees,1,Cirrhosis,0.003198720511795283
-D7,Extra Trees,1,Size,0.0
-D7,Extra Trees,1,HCC_BCLC_Stage,0.05602630830981643
-D7,Extra Trees,1,Treatment_grps,0.0
-D7,Extra Trees,1,Survival_fromMDM,0.0
-D7,Extra Trees,1,Alive_Dead,0.0
-D7,Extra Trees,1,Type_of_incidental_finding,0.003198720511795283
-D7,Extra Trees,1,Surveillance_programme,0.0786065125913905
-D7,Extra Trees,1,Surveillance_effectiveness,0.0
-D7,Extra Trees,1,Mode_of_surveillance_detection,0.0
-D7,Extra Trees,1,Time_diagnosis_1st_Tx,0.0
-D7,Extra Trees,1,Date_incident_surveillance_scan,0.0
-D7,Extra Trees,1,PS,0.0
-D7,Extra Trees,1,Time_MDM_1st_treatment,0.0
-D7,Extra Trees,1,Time_decisiontotreat_1st_treatment,0.0
-D7,Extra Trees,1,Prev_known_cirrhosis,0.1180275739369886
-D7,Extra Trees,1,Months_from_last_surveillance,0.0
-D7,ANN,1,Year,0.0
-D7,ANN,1,Month,0.0
-D7,ANN,1,Bleed,0.0
-D7,ANN,1,Mode_Presentation,0.0
-D7,ANN,1,Age,0.0007842453816660821
-D7,ANN,1,Gender,0.0
-D7,ANN,1,Etiology,0.005500174276751457
-D7,ANN,1,Cirrhosis,0.0
-D7,ANN,1,Size,0.0023527361449982463
-D7,ANN,1,HCC_BCLC_Stage,0.0
-D7,ANN,1,Treatment_grps,0.0
-D7,ANN,1,Survival_fromMDM,0.0015684907633321643
-D7,ANN,1,Alive_Dead,0.005489717671662575
-D7,ANN,1,Type_of_incidental_finding,0.003931683513419293
-D7,ANN,1,Surveillance_programme,0.0
-D7,ANN,1,Surveillance_effectiveness,0.0
-D7,ANN,1,Mode_of_surveillance_detection,0.0
+D7,ANN,0,PS,0.02768888820045695
+D7,ANN,0,Time_MDM_1st_treatment,0.01321602858729185
+D7,ANN,0,Time_decisiontotreat_1st_treatment,0.01547327053756382
+D7,ANN,0,Prev_known_cirrhosis,0.15714308328123203
+D7,Multi-Level Stacking,1,Year,-0.006164476358217053
+D7,Multi-Level Stacking,1,Month,-0.0075381737945375395
+D7,Multi-Level Stacking,1,Mode_Presentation,0.050392937357458124
+D7,Multi-Level Stacking,1,Age,0.0010375802916327004
+D7,Multi-Level Stacking,1,Gender,-0.007585015580544629
+D7,Multi-Level Stacking,1,Size,-0.00376543597437059
+D7,Multi-Level Stacking,1,Treatment_grps,-0.00014653002255613501
+D7,Multi-Level Stacking,1,Survival_fromMDM,-0.010427762779185834
+D7,Multi-Level Stacking,1,Alive_Dead,-0.013237548787469789
+D7,Multi-Level Stacking,1,Time_diagnosis_1st_Tx,0.0
+D7,Multi-Level Stacking,1,Date_incident_surveillance_scan,-0.0010025741769407958
+D7,Multi-Level Stacking,1,PS,0.0006801521744918326
+D7,Multi-Level Stacking,1,Time_MDM_1st_treatment,0.002585346140580502
+D7,Multi-Level Stacking,1,Time_decisiontotreat_1st_treatment,0.008631258240505469
+D7,Multi-Level Stacking,1,Prev_known_cirrhosis,0.1352448584685319
+D7,ANN,1,Year,0.01417462817147852
+D7,ANN,1,Month,0.024195110087045547
+D7,ANN,1,Mode_Presentation,0.05336631411981587
+D7,ANN,1,Age,0.0257914682539682
+D7,ANN,1,Gender,0.014467882744495597
+D7,ANN,1,Size,0.01609323189440026
+D7,ANN,1,Treatment_grps,0.019641300989028575
+D7,ANN,1,Survival_fromMDM,0.01749416157756043
+D7,ANN,1,Alive_Dead,0.03241671145052414
 D7,ANN,1,Time_diagnosis_1st_Tx,0.0
-D7,ANN,1,Date_incident_surveillance_scan,0.0
-D7,ANN,1,PS,0.0007842453816660821
-D7,ANN,1,Time_MDM_1st_treatment,0.0
-D7,ANN,1,Time_decisiontotreat_1st_treatment,0.0
-D7,ANN,1,Prev_known_cirrhosis,0.0
-D7,ANN,1,Months_from_last_surveillance,0.0
-D7,Extra Trees,2,Year,0.0
-D7,Extra Trees,2,Month,0.0
-D7,Extra Trees,2,Bleed,0.0
-D7,Extra Trees,2,Mode_Presentation,0.0
-D7,Extra Trees,2,Age,0.0
-D7,Extra Trees,2,Gender,0.0
-D7,Extra Trees,2,Etiology,0.1075513407948685
-D7,Extra Trees,2,Cirrhosis,0.002399685287175435
-D7,Extra Trees,2,Size,0.0
-D7,Extra Trees,2,HCC_BCLC_Stage,0.09579645014696332
-D7,Extra Trees,2,Treatment_grps,0.0
-D7,Extra Trees,2,Survival_fromMDM,0.0
-D7,Extra Trees,2,Alive_Dead,0.0
-D7,Extra Trees,2,Type_of_incidental_finding,0.005586467348544422
-D7,Extra Trees,2,Surveillance_programme,0.07548631387138405
-D7,Extra Trees,2,Surveillance_effectiveness,0.0
-D7,Extra Trees,2,Mode_of_surveillance_detection,0.0
-D7,Extra Trees,2,Time_diagnosis_1st_Tx,0.0
-D7,Extra Trees,2,Date_incident_surveillance_scan,0.0
-D7,Extra Trees,2,PS,0.0
-D7,Extra Trees,2,Time_MDM_1st_treatment,0.0
-D7,Extra Trees,2,Time_decisiontotreat_1st_treatment,0.0
-D7,Extra Trees,2,Prev_known_cirrhosis,0.08175014500536186
-D7,Extra Trees,2,Months_from_last_surveillance,0.0
-D7,ANN,2,Year,0.0
-D7,ANN,2,Month,0.0
-D7,ANN,2,Bleed,0.0
-D7,ANN,2,Mode_Presentation,0.004715928895085375
-D7,ANN,2,Age,0.0
-D7,ANN,2,Gender,0.0
-D7,ANN,2,Etiology,0.0
-D7,ANN,2,Cirrhosis,0.0
-D7,ANN,2,Size,0.0
-D7,ANN,2,HCC_BCLC_Stage,0.0
-D7,ANN,2,Treatment_grps,0.0
-D7,ANN,2,Survival_fromMDM,0.0
-D7,ANN,2,Alive_Dead,0.0
-D7,ANN,2,Type_of_incidental_finding,0.007089578250261385
-D7,ANN,2,Surveillance_programme,0.0
-D7,ANN,2,Surveillance_effectiveness,0.0
-D7,ANN,2,Mode_of_surveillance_detection,0.0
+D7,ANN,1,Date_incident_surveillance_scan,0.0007499062617172814
+D7,ANN,1,PS,0.025331395502552277
+D7,ANN,1,Time_MDM_1st_treatment,0.01609695608937801
+D7,ANN,1,Time_decisiontotreat_1st_treatment,0.019417921146953353
+D7,ANN,1,Prev_known_cirrhosis,0.10711634461389996
+D7,Multi-Level Stacking,2,Year,0.01022187254130602
+D7,Multi-Level Stacking,2,Month,0.011913232126504202
+D7,Multi-Level Stacking,2,Mode_Presentation,0.07628686573314565
+D7,Multi-Level Stacking,2,Age,0.00749265295417928
+D7,Multi-Level Stacking,2,Gender,-0.005462738775457598
+D7,Multi-Level Stacking,2,Size,0.0021867745682064843
+D7,Multi-Level Stacking,2,Treatment_grps,0.01912808896463102
+D7,Multi-Level Stacking,2,Survival_fromMDM,-0.00012536060844483554
+D7,Multi-Level Stacking,2,Alive_Dead,0.008846071893823082
+D7,Multi-Level Stacking,2,Time_diagnosis_1st_Tx,-0.0014927362388378108
+D7,Multi-Level Stacking,2,Date_incident_surveillance_scan,0.0
+D7,Multi-Level Stacking,2,PS,0.0037207990704011375
+D7,Multi-Level Stacking,2,Time_MDM_1st_treatment,0.006959718556370187
+D7,Multi-Level Stacking,2,Time_decisiontotreat_1st_treatment,0.0005900865460267468
+D7,Multi-Level Stacking,2,Prev_known_cirrhosis,0.10992332016375203
+D7,ANN,2,Year,-0.0039923952046316494
+D7,ANN,2,Month,-0.002287582580894898
+D7,ANN,2,Mode_Presentation,0.055104990094931215
+D7,ANN,2,Age,-0.0032536156770726077
+D7,ANN,2,Gender,-0.002979069551789859
+D7,ANN,2,Size,0.0006763737065218934
+D7,ANN,2,Treatment_grps,0.028543495136117834
+D7,ANN,2,Survival_fromMDM,-0.00023217330391835933
+D7,ANN,2,Alive_Dead,0.011223182215147986
 D7,ANN,2,Time_diagnosis_1st_Tx,0.0
 D7,ANN,2,Date_incident_surveillance_scan,0.0
-D7,ANN,2,PS,0.0007842453816660821
-D7,ANN,2,Time_MDM_1st_treatment,0.0015684907633321643
-D7,ANN,2,Time_decisiontotreat_1st_treatment,0.0
-D7,ANN,2,Prev_known_cirrhosis,0.0
-D7,ANN,2,Months_from_last_surveillance,0.0
-D7,Extra Trees,3,Year,0.0
-D7,Extra Trees,3,Month,0.0
-D7,Extra Trees,3,Bleed,0.0
-D7,Extra Trees,3,Mode_Presentation,0.0
-D7,Extra Trees,3,Age,0.0
-D7,Extra Trees,3,Gender,0.0
-D7,Extra Trees,3,Etiology,0.10106736475591323
-D7,Extra Trees,3,Cirrhosis,0.004711411073615812
-D7,Extra Trees,3,Size,0.001574603174603184
-D7,Extra Trees,3,HCC_BCLC_Stage,0.07006092782895722
-D7,Extra Trees,3,Treatment_grps,0.0
-D7,Extra Trees,3,Survival_fromMDM,0.0
-D7,Extra Trees,3,Alive_Dead,0.0
-D7,Extra Trees,3,Type_of_incidental_finding,0.008623122109736292
-D7,Extra Trees,3,Surveillance_programme,0.05134857311182876
-D7,Extra Trees,3,Surveillance_effectiveness,0.0
-D7,Extra Trees,3,Mode_of_surveillance_detection,0.0
-D7,Extra Trees,3,Time_diagnosis_1st_Tx,0.0
-D7,Extra Trees,3,Date_incident_surveillance_scan,0.0
-D7,Extra Trees,3,PS,0.0
-D7,Extra Trees,3,Time_MDM_1st_treatment,0.0
-D7,Extra Trees,3,Time_decisiontotreat_1st_treatment,0.0
-D7,Extra Trees,3,Prev_known_cirrhosis,0.09925395149123563
-D7,Extra Trees,3,Months_from_last_surveillance,0.0
-D7,ANN,3,Year,0.0
-D7,ANN,3,Month,0.0
-D7,ANN,3,Bleed,0.0
-D7,ANN,3,Mode_Presentation,0.0
-D7,ANN,3,Age,0.004715928895085375
+D7,ANN,2,PS,0.0097301847853696
+D7,ANN,2,Time_MDM_1st_treatment,0.0011764387373090156
+D7,ANN,2,Time_decisiontotreat_1st_treatment,0.025011528291909068
+D7,ANN,2,Prev_known_cirrhosis,0.12257770228914863
+D7,Multi-Level Stacking,3,Year,-0.005197920831667324
+D7,Multi-Level Stacking,3,Month,0.017374908087062914
+D7,Multi-Level Stacking,3,Mode_Presentation,0.06407981163500985
+D7,Multi-Level Stacking,3,Age,0.009621029961444583
+D7,Multi-Level Stacking,3,Gender,0.0
+D7,Multi-Level Stacking,3,Size,0.009718956103686694
+D7,Multi-Level Stacking,3,Treatment_grps,0.04065050739714708
+D7,Multi-Level Stacking,3,Survival_fromMDM,0.005200799680127943
+D7,Multi-Level Stacking,3,Alive_Dead,0.01036654896669087
+D7,Multi-Level Stacking,3,Time_diagnosis_1st_Tx,0.0
+D7,Multi-Level Stacking,3,Date_incident_surveillance_scan,0.0006539319755968665
+D7,Multi-Level Stacking,3,PS,0.010622620495838642
+D7,Multi-Level Stacking,3,Time_MDM_1st_treatment,0.014788463969251042
+D7,Multi-Level Stacking,3,Time_decisiontotreat_1st_treatment,0.009881723009720877
+D7,Multi-Level Stacking,3,Prev_known_cirrhosis,0.15056318975604216
+D7,ANN,3,Year,0.006142358540454862
+D7,ANN,3,Month,0.008560793224698948
+D7,ANN,3,Mode_Presentation,0.05949888674536963
+D7,ANN,3,Age,0.008472109007552709
 D7,ANN,3,Gender,0.0
-D7,ANN,3,Etiology,0.0010282328337399727
-D7,ANN,3,Cirrhosis,0.0
-D7,ANN,3,Size,0.0031369815266643285
-D7,ANN,3,HCC_BCLC_Stage,0.0
-D7,ANN,3,Treatment_grps,0.0
-D7,ANN,3,Survival_fromMDM,0.0
-D7,ANN,3,Alive_Dead,0.0
-D7,ANN,3,Type_of_incidental_finding,0.0007842453816660821
-D7,ANN,3,Surveillance_programme,0.0
-D7,ANN,3,Surveillance_effectiveness,0.0
-D7,ANN,3,Mode_of_surveillance_detection,0.007842453816660822
+D7,ANN,3,Size,0.012466638688877086
+D7,ANN,3,Treatment_grps,0.041910909733428814
+D7,ANN,3,Survival_fromMDM,-0.006930561108889765
+D7,ANN,3,Alive_Dead,0.01839720108029864
 D7,ANN,3,Time_diagnosis_1st_Tx,0.0
 D7,ANN,3,Date_incident_surveillance_scan,0.0
-D7,ANN,3,PS,0.005489717671662575
-D7,ANN,3,Time_MDM_1st_treatment,0.0023527361449982463
-D7,ANN,3,Time_decisiontotreat_1st_treatment,0.0
-D7,ANN,3,Prev_known_cirrhosis,0.0
-D7,ANN,3,Months_from_last_surveillance,0.0
-D7,Extra Trees,4,Year,0.0
-D7,Extra Trees,4,Month,0.0
-D7,Extra Trees,4,Bleed,0.0
-D7,Extra Trees,4,Mode_Presentation,0.0
-D7,Extra Trees,4,Age,0.0
-D7,Extra Trees,4,Gender,0.0
-D7,Extra Trees,4,Etiology,0.10685740121450635
-D7,Extra Trees,4,Cirrhosis,0.0
-D7,Extra Trees,4,Size,0.0
-D7,Extra Trees,4,HCC_BCLC_Stage,0.0785464431929922
-D7,Extra Trees,4,Treatment_grps,0.0016260162601626105
-D7,Extra Trees,4,Survival_fromMDM,0.0
-D7,Extra Trees,4,Alive_Dead,0.0
-D7,Extra Trees,4,Type_of_incidental_finding,0.01286555518089746
-D7,Extra Trees,4,Surveillance_programme,0.0643011637504732
-D7,Extra Trees,4,Surveillance_effectiveness,0.0
-D7,Extra Trees,4,Mode_of_surveillance_detection,0.0
-D7,Extra Trees,4,Time_diagnosis_1st_Tx,0.0
-D7,Extra Trees,4,Date_incident_surveillance_scan,0.0
-D7,Extra Trees,4,PS,0.0
-D7,Extra Trees,4,Time_MDM_1st_treatment,0.0
-D7,Extra Trees,4,Time_decisiontotreat_1st_treatment,0.0
-D7,Extra Trees,4,Prev_known_cirrhosis,0.08467845453263764
-D7,Extra Trees,4,Months_from_last_surveillance,0.0
-D7,ANN,4,Year,0.0
-D7,ANN,4,Month,0.0031245987726742142
-D7,ANN,4,Bleed,0.0
-D7,ANN,4,Mode_Presentation,0.036849298896921415
-D7,ANN,4,Age,0.00474336376143134
-D7,ANN,4,Gender,0.015592369956904096
-D7,ANN,4,Etiology,0.03561652539189175
-D7,ANN,4,Cirrhosis,0.001350762527233118
-D7,ANN,4,Size,-6.0488542907521925e-05
-D7,ANN,4,HCC_BCLC_Stage,0.049026088297713856
-D7,ANN,4,Treatment_grps,0.01549712134760738
-D7,ANN,4,Survival_fromMDM,0.007542028419991564
-D7,ANN,4,Alive_Dead,0.007917804461402288
-D7,ANN,4,Type_of_incidental_finding,0.0013406822098657068
-D7,ANN,4,Surveillance_programme,0.005393190528441716
-D7,ANN,4,Surveillance_effectiveness,0.0020162842103589205
-D7,ANN,4,Mode_of_surveillance_detection,0.0047178092648251565
-D7,ANN,4,Time_diagnosis_1st_Tx,-0.005483692647871763
-D7,ANN,4,Date_incident_surveillance_scan,0.0001216141514648994
-D7,ANN,4,PS,-0.002056384742951911
-D7,ANN,4,Time_MDM_1st_treatment,0.000675381263616559
-D7,ANN,4,Time_decisiontotreat_1st_treatment,-0.0013709231619679408
-D7,ANN,4,Prev_known_cirrhosis,0.025062653309061968
-D7,ANN,4,Months_from_last_surveillance,0.006724233894693321
+D7,ANN,3,PS,0.022547474895402975
+D7,ANN,3,Time_MDM_1st_treatment,0.0374608858672237
+D7,ANN,3,Time_decisiontotreat_1st_treatment,0.038014195860800834
+D7,ANN,3,Prev_known_cirrhosis,0.1629522628165246
+D7,Multi-Level Stacking,4,Year,-0.007969775258635159
+D7,Multi-Level Stacking,4,Month,-0.004621573698577764
+D7,Multi-Level Stacking,4,Mode_Presentation,0.04878065965118437
+D7,Multi-Level Stacking,4,Age,0.016195931222669147
+D7,Multi-Level Stacking,4,Gender,0.00273109243697478
+D7,Multi-Level Stacking,4,Size,-0.0029414223152557373
+D7,Multi-Level Stacking,4,Treatment_grps,0.031961686828412814
+D7,Multi-Level Stacking,4,Survival_fromMDM,0.011585938156227238
+D7,Multi-Level Stacking,4,Alive_Dead,-0.0042372307275437395
+D7,Multi-Level Stacking,4,Time_diagnosis_1st_Tx,0.0037624056349586654
+D7,Multi-Level Stacking,4,Date_incident_surveillance_scan,0.000619834710743794
+D7,Multi-Level Stacking,4,PS,0.010032046716991826
+D7,Multi-Level Stacking,4,Time_MDM_1st_treatment,-0.0015670866639570403
+D7,Multi-Level Stacking,4,Time_decisiontotreat_1st_treatment,-0.0004890091629872528
+D7,Multi-Level Stacking,4,Prev_known_cirrhosis,0.12885551664190573
+D7,ANN,4,Year,0.01661461514728473
+D7,ANN,4,Month,0.007486043984863866
+D7,ANN,4,Mode_Presentation,0.06242173954281739
+D7,ANN,4,Age,0.027085180483930514
+D7,ANN,4,Gender,0.0005100604359939198
+D7,ANN,4,Size,0.017751348744019423
+D7,ANN,4,Treatment_grps,0.04641571702449428
+D7,ANN,4,Survival_fromMDM,0.0096855787526824
+D7,ANN,4,Alive_Dead,0.015872728408948933
+D7,ANN,4,Time_diagnosis_1st_Tx,0.0010228716296380113
+D7,ANN,4,Date_incident_surveillance_scan,0.0
+D7,ANN,4,PS,0.024619946148887496
+D7,ANN,4,Time_MDM_1st_treatment,0.008287057141113241
+D7,ANN,4,Time_decisiontotreat_1st_treatment,0.011243866391701085
+D7,ANN,4,Prev_known_cirrhosis,0.08652610924159919
