@@ -1,0 +1,18 @@
+model,D5,D6,D7
+Classical Bagging,70.8,70.2,87.9
+Decision Tree,60.1,64.7,83.3
+Dagging,63.8,68.6,84.7
+Random Forest,72.0,71.2,88.9
+Extra Trees,70.1,72.4,88.7
+Random Subspace,64.9,70.6,88.4
+Classical Boosting,70.7,69.9,86.7
+AdaBoost,73.1,70.6,86.5
+CatBoost,72.0,70.4,87.9
+XGBoost,70.9,70.1,88.1
+LightGBM,70.2,69.5,87.6
+LogitBoost,68.9,70.2,87.3
+Classical Stacking,68.8,71.5,89.1
+Two-Level Stacking,71.3,73.1,88.6
+Multi-Level Stacking,70.6,71.1,89.3
+Logistic Regression,67.5,71.8,88.7
+ANN,71.0,65.0,89.1

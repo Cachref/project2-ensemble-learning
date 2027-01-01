@@ -1,0 +1,7 @@
+dataset,version,model,family,f1
+D5,dedup,Two-Level Stacking,stacking,0.7835142215929147
+D5,raw,AdaBoost,boosting,0.7748213409811885
+D6,dedup,LogitBoost,boosting,0.40946038079413377
+D6,raw,LogitBoost,boosting,0.43725979516932245
+D7,dedup,Multi-Level Stacking,stacking,0.9211235246677244
+D7,raw,Multi-Level Stacking,stacking,0.9211235246677244
