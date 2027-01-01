@@ -11,6 +11,6 @@ __pycache__/
 kaggle.json
 .env
 # old scripts, now merged into the notebook
-src/
+/src/
 run_all.sh
-report/
+/report/
