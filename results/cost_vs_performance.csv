@@ -1,0 +1,22 @@
+model,fit_s,f1,acc,family
+AdaBoost,0.3001,0.7351,0.7941,boosting
+CatBoost,1.3783,0.7643,0.8161,boosting
+Classical Bagging,0.5901,0.7503,0.806,bagging
+Classical Boosting,0.2872,0.7493,0.8054,boosting
+Classical Stacking,0.6753,0.7594,0.8185,stacking
+Dagging,0.0297,0.7133,0.7738,bagging
+Decision Tree,0.0224,0.7092,0.7632,bagging
+Extra Trees,0.6547,0.773,0.8226,bagging
+LightGBM,0.1123,0.7634,0.8116,boosting
+Logistic Regression,0.0277,0.7453,0.8072,extra
+LogitBoost,0.2475,0.7468,0.8001,boosting
+MLP (ANN),1.2489,0.7396,0.7894,ann
+MLP (tuned),52.5845,0.7724,0.8216,ann
+"MLP v1 (Adam, early stop)",0.2836,0.6459,0.7648,ann
+Multi-Level Stacking,6.855,0.7701,0.8249,stacking
+Naive Stacking (leaky demo),0.2403,0.7557,0.8129,extra
+Random Forest,0.9081,0.7609,0.8175,bagging
+Random Subspace,0.5311,0.7403,0.8047,bagging
+Stacking + MLP (hybrid),6.7235,0.7654,0.8247,ann
+Two-Level Stacking,8.2458,0.7649,0.8198,stacking
+XGBoost,0.1669,0.7643,0.8117,boosting

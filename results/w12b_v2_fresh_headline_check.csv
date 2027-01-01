@@ -1,0 +1,5 @@
+dataset,ann_auc_seed42,ann_auc_seed123,ann_change,best_model_seed123,best_non_ann_seed123,ann_minus_best_non_ann
+D10,0.9308,0.9319,0.0011,Stacking + MLP + trees (hybrid v2),Random Forest,-0.0237
+D11,0.8367,0.829,-0.0077,MLP top-3 ensemble (tuned v2),Multi-Level Stacking,0.0202
+D8,0.9625,0.9551,-0.0074,Extra Trees,Extra Trees,-0.0238
+D9,0.8431,0.8448,0.0016,MLP top-3 ensemble (tuned v2),Multi-Level Stacking,0.0104

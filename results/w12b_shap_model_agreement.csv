@@ -1,0 +1,9 @@
+dataset,pair,spearman,top3_overlap
+D10,ANN vs Logistic Regression,0.973,3
+D10,ANN vs Random Forest,0.838,2
+D11,ANN vs Logistic Regression,0.914,2
+D11,ANN vs Random Forest,0.63,1
+D8,ANN vs Logistic Regression,0.968,3
+D8,ANN vs Random Forest,0.853,3
+D9,ANN vs Logistic Regression,1.0,3
+D9,ANN vs Random Forest,0.738,2

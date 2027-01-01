@@ -1,0 +1,14 @@
+# Python 3.13.12
+scikit-learn==1.8.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.8
+joblib==1.5.3
+shap==0.54.1
+lime==0.2.0.1
+optuna==5.1.0
+jupyter

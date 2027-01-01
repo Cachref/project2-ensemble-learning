@@ -1,0 +1,17 @@
+dataset,model,mean_pairwise_spearman,n_distinct_top3_sets,top3_identical_in_all_folds
+D10,ANN (top-3 MLP ens.),0.446,2,False
+D10,Extra Trees,0.428,3,False
+D10,Logistic Regression,0.545,2,False
+D10,Random Forest,0.327,4,False
+D11,ANN (top-3 MLP ens.),0.832,1,True
+D11,Extra Trees,0.665,3,False
+D11,Logistic Regression,0.917,2,False
+D11,Random Forest,0.633,4,False
+D8,ANN (top-3 MLP ens.),0.632,2,False
+D8,Extra Trees,0.518,2,False
+D8,Logistic Regression,0.776,3,False
+D8,Random Forest,0.577,2,False
+D9,ANN (top-3 MLP ens.),0.79,4,False
+D9,Extra Trees,0.71,2,False
+D9,Logistic Regression,0.795,2,False
+D9,Random Forest,0.812,2,False

@@ -1,0 +1,13 @@
+dataset,model,spearman_shap_vs_permutation,top3_overlap
+D10,ANN (top-3 MLP ens.),0.89,3
+D10,Logistic Regression,0.841,3
+D10,Random Forest,0.846,2
+D11,ANN (top-3 MLP ens.),0.9,3
+D11,Logistic Regression,0.93,2
+D11,Random Forest,0.853,3
+D8,ANN (top-3 MLP ens.),0.859,3
+D8,Logistic Regression,0.979,3
+D8,Random Forest,0.838,3
+D9,ANN (top-3 MLP ens.),0.857,2
+D9,Logistic Regression,0.929,3
+D9,Random Forest,0.976,3

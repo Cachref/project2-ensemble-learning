@@ -1,0 +1,22 @@
+model,D8,D9,D10,D11
+Classical Bagging,94.5,81.7,94.0,74.4
+Decision Tree,85.0,67.8,80.0,63.4
+Dagging,92.6,78.4,87.9,68.3
+Random Forest,97.2,82.8,95.3,75.3
+Extra Trees,97.7,82.2,94.7,77.0
+Random Subspace,97.1,79.4,93.8,75.1
+Classical Boosting,95.3,82.7,93.0,75.9
+AdaBoost,94.2,82.4,92.4,74.0
+CatBoost,97.5,82.1,94.6,76.9
+XGBoost,96.2,80.9,93.1,77.1
+LightGBM,95.5,81.2,93.8,76.7
+LogitBoost,95.7,79.0,92.3,75.5
+Classical Stacking,96.7,83.2,92.9,81.1
+Two-Level Stacking,97.3,83.0,95.0,78.0
+Multi-Level Stacking,97.0,83.2,94.8,81.1
+Logistic Regression,94.8,83.0,92.6,80.3
+"MLP v1 (Adam, early stop)",90.9,83.2,72.8,77.9
+MLP (ANN),94.7,73.1,91.4,75.9
+MLP (tuned),96.1,80.4,92.4,81.6
+Stacking + MLP (hybrid),96.7,83.1,93.9,81.5
+Naive Stacking (leaky demo),96.4,81.7,92.7,79.0

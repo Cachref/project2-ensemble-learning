@@ -1,0 +1,4 @@
+method,test_auc,auc_sd,test_accuracy,search_seconds
+grid,0.894,0.0638,0.8268,17.6979
+optuna,0.8923,0.0622,0.823,17.7605
+random,0.8924,0.0634,0.8263,18.4039

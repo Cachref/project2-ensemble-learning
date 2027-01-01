@@ -1,0 +1,33 @@
+dataset,model,vs,metric,mean_model,mean_ref,diff,p
+D8,MLP top-3 ensemble (tuned v2),MLP seed-ensemble (tuned),auc,0.9625,0.9637,-0.0012,0.3628
+D8,MLP top-3 ensemble (tuned v2),MLP seed-ensemble (tuned),accuracy,0.8899,0.8979,-0.008,0.0824
+D8,MLP top-3 ensemble (tuned v2),Extra Trees,auc,0.9625,0.9773,-0.0147,0.0003
+D8,MLP top-3 ensemble (tuned v2),Extra Trees,accuracy,0.8899,0.9231,-0.0332,0.0026
+D8,Stacking + MLP + trees (hybrid v2),MLP seed-ensemble (tuned),auc,0.9734,0.9637,0.0097,0.0011
+D8,Stacking + MLP + trees (hybrid v2),MLP seed-ensemble (tuned),accuracy,0.9191,0.8979,0.0212,0.0177
+D8,Stacking + MLP + trees (hybrid v2),Extra Trees,auc,0.9734,0.9773,-0.0039,0.0459
+D8,Stacking + MLP + trees (hybrid v2),Extra Trees,accuracy,0.9191,0.9231,-0.004,0.5839
+D9,MLP top-3 ensemble (tuned v2),MLP seed-ensemble (tuned),auc,0.8431,0.8381,0.0051,0.1358
+D9,MLP top-3 ensemble (tuned v2),MLP seed-ensemble (tuned),accuracy,0.7673,0.7587,0.0087,0.086
+D9,MLP top-3 ensemble (tuned v2),Classical Stacking,auc,0.8431,0.8322,0.0109,0.0013
+D9,MLP top-3 ensemble (tuned v2),Classical Stacking,accuracy,0.7673,0.7652,0.0022,0.6254
+D9,Stacking + MLP + trees (hybrid v2),MLP seed-ensemble (tuned),auc,0.8392,0.8381,0.0011,0.7173
+D9,Stacking + MLP + trees (hybrid v2),MLP seed-ensemble (tuned),accuracy,0.7587,0.7587,-0.0,0.998
+D9,Stacking + MLP + trees (hybrid v2),Classical Stacking,auc,0.8392,0.8322,0.007,0.0304
+D9,Stacking + MLP + trees (hybrid v2),Classical Stacking,accuracy,0.7587,0.7652,-0.0065,0.2996
+D10,MLP top-3 ensemble (tuned v2),MLP seed-ensemble (tuned),auc,0.9308,0.928,0.0028,0.196
+D10,MLP top-3 ensemble (tuned v2),MLP seed-ensemble (tuned),accuracy,0.8875,0.8875,0.0,1.0
+D10,MLP top-3 ensemble (tuned v2),Random Forest,auc,0.9308,0.9526,-0.0217,0.001
+D10,MLP top-3 ensemble (tuned v2),Random Forest,accuracy,0.8875,0.897,-0.0094,0.3738
+D10,Stacking + MLP + trees (hybrid v2),MLP seed-ensemble (tuned),auc,0.9505,0.928,0.0225,0.0
+D10,Stacking + MLP + trees (hybrid v2),MLP seed-ensemble (tuned),accuracy,0.8946,0.8875,0.0071,0.3219
+D10,Stacking + MLP + trees (hybrid v2),Random Forest,auc,0.9505,0.9526,-0.0021,0.507
+D10,Stacking + MLP + trees (hybrid v2),Random Forest,accuracy,0.8946,0.897,-0.0023,0.7784
+D11,MLP top-3 ensemble (tuned v2),MLP seed-ensemble (tuned),auc,0.8367,0.8272,0.0095,0.0002
+D11,MLP top-3 ensemble (tuned v2),MLP seed-ensemble (tuned),accuracy,0.7597,0.7504,0.0093,0.0309
+D11,MLP top-3 ensemble (tuned v2),Multi-Level Stacking,auc,0.8367,0.8111,0.0255,0.0
+D11,MLP top-3 ensemble (tuned v2),Multi-Level Stacking,accuracy,0.7597,0.7362,0.0235,0.0026
+D11,Stacking + MLP + trees (hybrid v2),MLP seed-ensemble (tuned),auc,0.8324,0.8272,0.0052,0.0502
+D11,Stacking + MLP + trees (hybrid v2),MLP seed-ensemble (tuned),accuracy,0.7487,0.7504,-0.0017,0.7901
+D11,Stacking + MLP + trees (hybrid v2),Multi-Level Stacking,auc,0.8324,0.8111,0.0212,0.0
+D11,Stacking + MLP + trees (hybrid v2),Multi-Level Stacking,accuracy,0.7487,0.7362,0.0125,0.0159

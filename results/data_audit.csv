@@ -1,0 +1,5 @@
+dataset,name,rows,features,pos,neg,pos_pct,missing_cells,impossible_zeros,exact_duplicates,conflicting_rows_removed,rows_after_dedup,pos_after,neg_after,pos_pct_after,dup_pct
+D8,Early-stage diabetes risk,520,16,320,200,61.5,0,0,269,0,251,173,78,68.9,51.7
+D9,Pima-type diabetes,768,8,268,500,34.9,0,652,0,0,768,268,500,34.9,0.0
+D10,Diabetes 2019,951,17,266,685,28.0,46,0,632,38,281,72,209,25.6,66.5
+D11,Diabetic Retinopathy Debrecen,1151,19,611,540,53.1,0,0,5,0,1146,606,540,52.9,0.4

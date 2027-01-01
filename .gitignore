@@ -1,0 +1,16 @@
+# HTML exports of the notebooks
+*.html
+# old drafts
+Project2_Week12_Notebook.ipynb
+Project2_Week12_Report_Draft.docx
+# Python and Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# never upload secrets
+kaggle.json
+.env
+# old scripts, now merged into the notebook
+src/
+run_all.sh
+report/

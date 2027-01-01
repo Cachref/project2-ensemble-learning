@@ -1,0 +1,181 @@
+dataset,model,feature,mean_abs_shap
+D10,ANN (top-3 MLP ens.),Age,0.09764
+D10,ANN (top-3 MLP ens.),Alcohol,0.00648
+D10,ANN (top-3 MLP ens.),BMI,0.00996
+D10,ANN (top-3 MLP ens.),BPLevel,0.04395
+D10,ANN (top-3 MLP ens.),Family_Diabetes,0.05788
+D10,ANN (top-3 MLP ens.),Gender,0.03257
+D10,ANN (top-3 MLP ens.),JunkFood,0.01971
+D10,ANN (top-3 MLP ens.),Pdiabetes,0.00394
+D10,ANN (top-3 MLP ens.),PhysicallyActive,0.0294
+D10,ANN (top-3 MLP ens.),Pregancies,0.0263
+D10,ANN (top-3 MLP ens.),RegularMedicine,0.11718
+D10,ANN (top-3 MLP ens.),Sleep,0.01949
+D10,ANN (top-3 MLP ens.),Smoking,0.0036
+D10,ANN (top-3 MLP ens.),SoundSleep,0.02591
+D10,ANN (top-3 MLP ens.),Stress,0.02957
+D10,ANN (top-3 MLP ens.),UriationFreq,0.01059
+D10,ANN (top-3 MLP ens.),highBP,0.01233
+D10,Logistic Regression,Age,0.09501
+D10,Logistic Regression,Alcohol,0.0084
+D10,Logistic Regression,BMI,0.00227
+D10,Logistic Regression,BPLevel,0.04285
+D10,Logistic Regression,Family_Diabetes,0.06024
+D10,Logistic Regression,Gender,0.03686
+D10,Logistic Regression,JunkFood,0.01937
+D10,Logistic Regression,Pdiabetes,0.00425
+D10,Logistic Regression,PhysicallyActive,0.02557
+D10,Logistic Regression,Pregancies,0.03009
+D10,Logistic Regression,RegularMedicine,0.11396
+D10,Logistic Regression,Sleep,0.01664
+D10,Logistic Regression,Smoking,0.00221
+D10,Logistic Regression,SoundSleep,0.02971
+D10,Logistic Regression,Stress,0.02941
+D10,Logistic Regression,UriationFreq,0.01007
+D10,Logistic Regression,highBP,0.01658
+D10,Random Forest,Age,0.10225
+D10,Random Forest,Alcohol,0.00461
+D10,Random Forest,BMI,0.01311
+D10,Random Forest,BPLevel,0.04132
+D10,Random Forest,Family_Diabetes,0.02858
+D10,Random Forest,Gender,0.00876
+D10,Random Forest,JunkFood,0.01277
+D10,Random Forest,Pdiabetes,0.00125
+D10,Random Forest,PhysicallyActive,0.01831
+D10,Random Forest,Pregancies,0.01046
+D10,Random Forest,RegularMedicine,0.08216
+D10,Random Forest,Sleep,0.01687
+D10,Random Forest,Smoking,0.002
+D10,Random Forest,SoundSleep,0.02134
+D10,Random Forest,Stress,0.02448
+D10,Random Forest,UriationFreq,0.00552
+D10,Random Forest,highBP,0.01494
+D11,ANN (top-3 MLP ens.),f0,0.0
+D11,ANN (top-3 MLP ens.),f1,0.01594
+D11,ANN (top-3 MLP ens.),f10,0.02247
+D11,ANN (top-3 MLP ens.),f11,0.04295
+D11,ANN (top-3 MLP ens.),f12,0.01407
+D11,ANN (top-3 MLP ens.),f13,0.00338
+D11,ANN (top-3 MLP ens.),f14,0.02024
+D11,ANN (top-3 MLP ens.),f15,0.00532
+D11,ANN (top-3 MLP ens.),f16,0.00968
+D11,ANN (top-3 MLP ens.),f17,0.01054
+D11,ANN (top-3 MLP ens.),f18,0.01527
+D11,ANN (top-3 MLP ens.),f2,0.39732
+D11,ANN (top-3 MLP ens.),f3,0.02721
+D11,ANN (top-3 MLP ens.),f4,0.11831
+D11,ANN (top-3 MLP ens.),f5,0.112
+D11,ANN (top-3 MLP ens.),f6,0.09306
+D11,ANN (top-3 MLP ens.),f7,0.01785
+D11,ANN (top-3 MLP ens.),f8,0.04656
+D11,ANN (top-3 MLP ens.),f9,0.02182
+D11,Logistic Regression,f0,0.0
+D11,Logistic Regression,f1,0.01892
+D11,Logistic Regression,f10,0.01451
+D11,Logistic Regression,f11,0.02755
+D11,Logistic Regression,f12,0.0089
+D11,Logistic Regression,f13,0.00978
+D11,Logistic Regression,f14,0.02326
+D11,Logistic Regression,f15,0.01162
+D11,Logistic Regression,f16,0.00295
+D11,Logistic Regression,f17,0.01488
+D11,Logistic Regression,f18,0.01073
+D11,Logistic Regression,f2,0.34775
+D11,Logistic Regression,f3,0.09118
+D11,Logistic Regression,f4,0.1116
+D11,Logistic Regression,f5,0.14762
+D11,Logistic Regression,f6,0.12114
+D11,Logistic Regression,f7,0.03066
+D11,Logistic Regression,f8,0.04378
+D11,Logistic Regression,f9,0.03296
+D11,Random Forest,f0,0.0
+D11,Random Forest,f1,0.00602
+D11,Random Forest,f10,0.01554
+D11,Random Forest,f11,0.01966
+D11,Random Forest,f12,0.01042
+D11,Random Forest,f13,0.01287
+D11,Random Forest,f14,0.03228
+D11,Random Forest,f15,0.01707
+D11,Random Forest,f16,0.01156
+D11,Random Forest,f17,0.01373
+D11,Random Forest,f18,0.00387
+D11,Random Forest,f2,0.08232
+D11,Random Forest,f3,0.04051
+D11,Random Forest,f4,0.01486
+D11,Random Forest,f5,0.01371
+D11,Random Forest,f6,0.02942
+D11,Random Forest,f7,0.02626
+D11,Random Forest,f8,0.03371
+D11,Random Forest,f9,0.01825
+D8,ANN (top-3 MLP ens.),Age,0.02001
+D8,ANN (top-3 MLP ens.),Alopecia,0.01267
+D8,ANN (top-3 MLP ens.),Gender,0.07206
+D8,ANN (top-3 MLP ens.),Genital thrush,0.03898
+D8,ANN (top-3 MLP ens.),Irritability,0.04035
+D8,ANN (top-3 MLP ens.),Itching,0.05165
+D8,ANN (top-3 MLP ens.),Obesity,0.00549
+D8,ANN (top-3 MLP ens.),Polydipsia,0.12709
+D8,ANN (top-3 MLP ens.),Polyphagia,0.03206
+D8,ANN (top-3 MLP ens.),Polyuria,0.14257
+D8,ANN (top-3 MLP ens.),delayed healing,0.01883
+D8,ANN (top-3 MLP ens.),muscle stiffness,0.00983
+D8,ANN (top-3 MLP ens.),partial paresis,0.02291
+D8,ANN (top-3 MLP ens.),sudden weight loss,0.02993
+D8,ANN (top-3 MLP ens.),visual blurring,0.02969
+D8,ANN (top-3 MLP ens.),weakness,0.01206
+D8,Logistic Regression,Age,0.01336
+D8,Logistic Regression,Alopecia,0.01017
+D8,Logistic Regression,Gender,0.06922
+D8,Logistic Regression,Genital thrush,0.05079
+D8,Logistic Regression,Irritability,0.03969
+D8,Logistic Regression,Itching,0.04415
+D8,Logistic Regression,Obesity,0.0046
+D8,Logistic Regression,Polydipsia,0.13169
+D8,Logistic Regression,Polyphagia,0.03137
+D8,Logistic Regression,Polyuria,0.13105
+D8,Logistic Regression,delayed healing,0.01593
+D8,Logistic Regression,muscle stiffness,0.0087
+D8,Logistic Regression,partial paresis,0.0341
+D8,Logistic Regression,sudden weight loss,0.03612
+D8,Logistic Regression,visual blurring,0.02717
+D8,Logistic Regression,weakness,0.01132
+D8,Random Forest,Age,0.02175
+D8,Random Forest,Alopecia,0.02163
+D8,Random Forest,Gender,0.04043
+D8,Random Forest,Genital thrush,0.01803
+D8,Random Forest,Irritability,0.02511
+D8,Random Forest,Itching,0.02284
+D8,Random Forest,Obesity,0.00515
+D8,Random Forest,Polydipsia,0.11959
+D8,Random Forest,Polyphagia,0.02125
+D8,Random Forest,Polyuria,0.13987
+D8,Random Forest,delayed healing,0.01305
+D8,Random Forest,muscle stiffness,0.00708
+D8,Random Forest,partial paresis,0.01856
+D8,Random Forest,sudden weight loss,0.03278
+D8,Random Forest,visual blurring,0.01503
+D8,Random Forest,weakness,0.00735
+D9,ANN (top-3 MLP ens.),Age,0.03763
+D9,ANN (top-3 MLP ens.),BMI,0.0852
+D9,ANN (top-3 MLP ens.),BloodPressure,0.00993
+D9,ANN (top-3 MLP ens.),Glucose,0.15318
+D9,ANN (top-3 MLP ens.),Insulin,0.00527
+D9,ANN (top-3 MLP ens.),Pedigree,0.04072
+D9,ANN (top-3 MLP ens.),Pregnancies,0.04706
+D9,ANN (top-3 MLP ens.),SkinThickness,0.00524
+D9,Logistic Regression,Age,0.02231
+D9,Logistic Regression,BMI,0.09524
+D9,Logistic Regression,BloodPressure,0.01377
+D9,Logistic Regression,Glucose,0.16376
+D9,Logistic Regression,Insulin,0.00729
+D9,Logistic Regression,Pedigree,0.03458
+D9,Logistic Regression,Pregnancies,0.05886
+D9,Logistic Regression,SkinThickness,0.00453
+D9,Random Forest,Age,0.05922
+D9,Random Forest,BMI,0.07035
+D9,Random Forest,BloodPressure,0.01421
+D9,Random Forest,Glucose,0.11158
+D9,Random Forest,Insulin,0.03507
+D9,Random Forest,Pedigree,0.03606
+D9,Random Forest,Pregnancies,0.02677
+D9,Random Forest,SkinThickness,0.01865

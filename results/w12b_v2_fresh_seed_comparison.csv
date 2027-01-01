@@ -1,0 +1,25 @@
+dataset,model,accuracy_seed123,auc_seed123,accuracy_seed42,auc_seed42,auc_change_seed123_minus_42
+D10,Classical Stacking,0.8814,0.9318,0.885,0.9289,0.0029
+D10,Extra Trees,0.9015,0.9489,0.9088,0.9473,0.0016
+D10,MLP top-3 ensemble (tuned v2),0.8837,0.9319,0.8875,0.9308,0.0011
+D10,Multi-Level Stacking,0.8896,0.9485,0.891,0.9476,0.0009
+D10,Random Forest,0.8956,0.9556,0.897,0.9526,0.003
+D10,Stacking + MLP + trees (hybrid v2),0.8944,0.9565,0.8946,0.9505,0.006
+D11,Classical Stacking,0.7277,0.8066,0.7245,0.8108,-0.0042
+D11,Extra Trees,0.6914,0.7701,0.6917,0.7695,0.0005
+D11,MLP top-3 ensemble (tuned v2),0.7498,0.829,0.7597,0.8367,-0.0077
+D11,Multi-Level Stacking,0.7289,0.8088,0.7362,0.8111,-0.0024
+D11,Random Forest,0.6728,0.7531,0.6795,0.753,0.0
+D11,Stacking + MLP + trees (hybrid v2),0.7452,0.8265,0.7487,0.8324,-0.0058
+D8,Classical Stacking,0.9163,0.9658,0.8992,0.9665,-0.0007
+D8,Extra Trees,0.9376,0.9789,0.9231,0.9773,0.0017
+D8,MLP top-3 ensemble (tuned v2),0.8938,0.9551,0.8899,0.9625,-0.0074
+D8,Multi-Level Stacking,0.9163,0.9682,0.9098,0.9698,-0.0015
+D8,Random Forest,0.9309,0.9747,0.9271,0.9724,0.0023
+D8,Stacking + MLP + trees (hybrid v2),0.9256,0.9749,0.9191,0.9734,0.0015
+D9,Classical Stacking,0.7643,0.8337,0.7652,0.8322,0.0015
+D9,Extra Trees,0.7652,0.8205,0.7669,0.8216,-0.0011
+D9,MLP top-3 ensemble (tuned v2),0.7625,0.8448,0.7673,0.8431,0.0016
+D9,Multi-Level Stacking,0.7643,0.8344,0.7626,0.8319,0.0024
+D9,Random Forest,0.7643,0.8264,0.7665,0.8278,-0.0014
+D9,Stacking + MLP + trees (hybrid v2),0.7647,0.8423,0.7587,0.8392,0.003

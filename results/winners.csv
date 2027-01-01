@@ -1,0 +1,49 @@
+version,dataset,metric,winner,family,value
+raw,D8,accuracy,Random Subspace,bagging,0.9826923076923076
+raw,D8,precision,Two-Level Stacking,stacking,0.9875109351520642
+raw,D8,recall,Random Subspace,bagging,0.9885416666666667
+raw,D8,f1,Random Subspace,bagging,0.985956221734582
+raw,D8,auc,Extra Trees,bagging,0.9989453125
+raw,D8,auprc,Extra Trees,bagging,0.9993395357911301
+raw,D9,accuracy,Two-Level Stacking,stacking,0.7677899442605326
+raw,D9,precision,Classical Stacking,stacking,0.7079084042082718
+raw,D9,recall,XGBoost,boosting,0.6230840903796879
+raw,D9,f1,CatBoost,boosting,0.6452816569908845
+raw,D9,auc,Classical Stacking,stacking,0.8321879804332635
+raw,D9,auprc,Classical Stacking,stacking,0.7129576092102353
+raw,D10,accuracy,Extra Trees,bagging,0.9638982272435014
+raw,D10,precision,Extra Trees,bagging,0.973973828860742
+raw,D10,recall,Random Forest,bagging,0.910901467505241
+raw,D10,f1,Extra Trees,bagging,0.932325823498404
+raw,D10,auc,LightGBM,boosting,0.9855513388796224
+raw,D10,auprc,Two-Level Stacking,stacking,0.9672186405696758
+raw,D11,accuracy,Multi-Level Stacking,stacking,0.7283330196373675
+raw,D11,precision,Classical Stacking,stacking,0.7668170105644649
+raw,D11,recall,Multi-Level Stacking,stacking,0.7042560753476387
+raw,D11,f1,Multi-Level Stacking,stacking,0.73293323376123
+raw,D11,auc,Multi-Level Stacking,stacking,0.8098448275010983
+raw,D11,auprc,Multi-Level Stacking,stacking,0.8523712472302434
+dedup,D8,accuracy,Random Forest,bagging,0.9270849673202615
+dedup,D8,precision,CatBoost,boosting,0.9520440160335796
+dedup,D8,recall,Random Subspace,bagging,0.9559663865546217
+dedup,D8,f1,Random Forest,bagging,0.9467752231062128
+dedup,D8,auc,Extra Trees,bagging,0.9772630718954249
+dedup,D8,auprc,Extra Trees,bagging,0.9898406010493096
+dedup,D9,accuracy,Two-Level Stacking,stacking,0.7677899442605326
+dedup,D9,precision,Classical Stacking,stacking,0.7079084042082718
+dedup,D9,recall,XGBoost,boosting,0.6230840903796879
+dedup,D9,f1,CatBoost,boosting,0.6452816569908845
+dedup,D9,auc,Classical Stacking,stacking,0.8321879804332635
+dedup,D9,auprc,Classical Stacking,stacking,0.7129576092102353
+dedup,D10,accuracy,Extra Trees,bagging,0.9088137009189641
+dedup,D10,precision,Random Forest,bagging,0.8765523365523366
+dedup,D10,recall,Extra Trees,bagging,0.7777777777777778
+dedup,D10,f1,Extra Trees,bagging,0.8114188254252093
+dedup,D10,auc,Random Forest,bagging,0.9525876149917961
+dedup,D10,auprc,Random Forest,bagging,0.8789558952303437
+dedup,D11,accuracy,Multi-Level Stacking,stacking,0.7361888488070375
+dedup,D11,precision,Multi-Level Stacking,stacking,0.773082904294035
+dedup,D11,recall,Multi-Level Stacking,stacking,0.7106986406539312
+dedup,D11,f1,Multi-Level Stacking,stacking,0.7400072730133436
+dedup,D11,auc,Multi-Level Stacking,stacking,0.8111221504664127
+dedup,D11,auprc,Multi-Level Stacking,stacking,0.8531919295024937

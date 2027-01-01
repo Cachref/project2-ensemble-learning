@@ -1,0 +1,3001 @@
+dataset,fold,row,model,feature,lime
+D8,0,207,ANN (top-3 MLP ens.),Age,-0.04945238663764617
+D8,0,207,ANN (top-3 MLP ens.),Gender,-0.1430992922150736
+D8,0,207,ANN (top-3 MLP ens.),Polyuria,0.3017609327184968
+D8,0,207,ANN (top-3 MLP ens.),Polydipsia,-0.21096755212888837
+D8,0,207,ANN (top-3 MLP ens.),sudden weight loss,-0.09165403070597693
+D8,0,207,ANN (top-3 MLP ens.),weakness,-0.024215278306201515
+D8,0,207,ANN (top-3 MLP ens.),Polyphagia,-0.06297916422999472
+D8,0,207,ANN (top-3 MLP ens.),Genital thrush,-0.07586831757123734
+D8,0,207,ANN (top-3 MLP ens.),visual blurring,0.04871821549434154
+D8,0,207,ANN (top-3 MLP ens.),Itching,-0.17119924996602331
+D8,0,207,ANN (top-3 MLP ens.),Irritability,0.10057668892608698
+D8,0,207,ANN (top-3 MLP ens.),delayed healing,0.0129266829571815
+D8,0,207,ANN (top-3 MLP ens.),partial paresis,0.0018261462963133314
+D8,0,207,ANN (top-3 MLP ens.),muscle stiffness,-0.06850899458987585
+D8,0,207,ANN (top-3 MLP ens.),Alopecia,0.01043847680292025
+D8,0,207,ANN (top-3 MLP ens.),Obesity,0.027676547358822343
+D8,0,32,ANN (top-3 MLP ens.),Age,0.04098456582762954
+D8,0,32,ANN (top-3 MLP ens.),Gender,-0.1271617242254953
+D8,0,32,ANN (top-3 MLP ens.),Polyuria,-0.29456594152153975
+D8,0,32,ANN (top-3 MLP ens.),Polydipsia,-0.222925205458568
+D8,0,32,ANN (top-3 MLP ens.),sudden weight loss,-0.08729754963145486
+D8,0,32,ANN (top-3 MLP ens.),weakness,0.03279649366253616
+D8,0,32,ANN (top-3 MLP ens.),Polyphagia,-0.06734118223739764
+D8,0,32,ANN (top-3 MLP ens.),Genital thrush,-0.06475184937992867
+D8,0,32,ANN (top-3 MLP ens.),visual blurring,-0.06356395318357654
+D8,0,32,ANN (top-3 MLP ens.),Itching,0.1688342484899513
+D8,0,32,ANN (top-3 MLP ens.),Irritability,-0.10024343459294648
+D8,0,32,ANN (top-3 MLP ens.),delayed healing,0.026422226781947743
+D8,0,32,ANN (top-3 MLP ens.),partial paresis,0.005078613779315183
+D8,0,32,ANN (top-3 MLP ens.),muscle stiffness,0.0634130899950938
+D8,0,32,ANN (top-3 MLP ens.),Alopecia,0.011000505804070566
+D8,0,32,ANN (top-3 MLP ens.),Obesity,-0.02792654770412042
+D8,0,55,ANN (top-3 MLP ens.),Age,0.03070503857442289
+D8,0,55,ANN (top-3 MLP ens.),Gender,0.1426622407502861
+D8,0,55,ANN (top-3 MLP ens.),Polyuria,-0.29218580959810436
+D8,0,55,ANN (top-3 MLP ens.),Polydipsia,-0.22116098541589455
+D8,0,55,ANN (top-3 MLP ens.),sudden weight loss,-0.07078127706067396
+D8,0,55,ANN (top-3 MLP ens.),weakness,-0.016172424674365547
+D8,0,55,ANN (top-3 MLP ens.),Polyphagia,-0.08460908544721664
+D8,0,55,ANN (top-3 MLP ens.),Genital thrush,-0.03750146518722876
+D8,0,55,ANN (top-3 MLP ens.),visual blurring,-0.07493180741061105
+D8,0,55,ANN (top-3 MLP ens.),Itching,0.165809731342758
+D8,0,55,ANN (top-3 MLP ens.),Irritability,-0.10976899823093283
+D8,0,55,ANN (top-3 MLP ens.),delayed healing,-0.006390693976301816
+D8,0,55,ANN (top-3 MLP ens.),partial paresis,0.022225872654011516
+D8,0,55,ANN (top-3 MLP ens.),muscle stiffness,0.056287786550071425
+D8,0,55,ANN (top-3 MLP ens.),Alopecia,-0.014782567708343271
+D8,0,55,ANN (top-3 MLP ens.),Obesity,0.028406904027774595
+D8,0,135,ANN (top-3 MLP ens.),Age,-0.016726232875738663
+D8,0,135,ANN (top-3 MLP ens.),Gender,-0.1392252625091149
+D8,0,135,ANN (top-3 MLP ens.),Polyuria,-0.28216788205077586
+D8,0,135,ANN (top-3 MLP ens.),Polydipsia,-0.21060991998813283
+D8,0,135,ANN (top-3 MLP ens.),sudden weight loss,-0.08706417234519147
+D8,0,135,ANN (top-3 MLP ens.),weakness,0.0033802883996669588
+D8,0,135,ANN (top-3 MLP ens.),Polyphagia,-0.07002498666843845
+D8,0,135,ANN (top-3 MLP ens.),Genital thrush,0.06424028111053176
+D8,0,135,ANN (top-3 MLP ens.),visual blurring,-0.061293982715448045
+D8,0,135,ANN (top-3 MLP ens.),Itching,-0.1562357280656026
+D8,0,135,ANN (top-3 MLP ens.),Irritability,0.09660695287093216
+D8,0,135,ANN (top-3 MLP ens.),delayed healing,-0.015855934022788697
+D8,0,135,ANN (top-3 MLP ens.),partial paresis,0.005487609956621889
+D8,0,135,ANN (top-3 MLP ens.),muscle stiffness,-0.04710132377040889
+D8,0,135,ANN (top-3 MLP ens.),Alopecia,0.02545261429813905
+D8,0,135,ANN (top-3 MLP ens.),Obesity,0.03530998927865085
+D8,0,176,ANN (top-3 MLP ens.),Age,0.010612482268935384
+D8,0,176,ANN (top-3 MLP ens.),Gender,-0.13850990743912844
+D8,0,176,ANN (top-3 MLP ens.),Polyuria,-0.29207052698848956
+D8,0,176,ANN (top-3 MLP ens.),Polydipsia,-0.2231287863305243
+D8,0,176,ANN (top-3 MLP ens.),sudden weight loss,0.08614328093078702
+D8,0,176,ANN (top-3 MLP ens.),weakness,-0.04135813304264747
+D8,0,176,ANN (top-3 MLP ens.),Polyphagia,-0.07876163217207331
+D8,0,176,ANN (top-3 MLP ens.),Genital thrush,0.08762885518015094
+D8,0,176,ANN (top-3 MLP ens.),visual blurring,-0.06735228306264189
+D8,0,176,ANN (top-3 MLP ens.),Itching,0.16734813677671523
+D8,0,176,ANN (top-3 MLP ens.),Irritability,-0.11256748955324063
+D8,0,176,ANN (top-3 MLP ens.),delayed healing,0.009214182474952436
+D8,0,176,ANN (top-3 MLP ens.),partial paresis,0.021278629192904405
+D8,0,176,ANN (top-3 MLP ens.),muscle stiffness,0.04937467034412293
+D8,0,176,ANN (top-3 MLP ens.),Alopecia,0.005582443429417896
+D8,0,176,ANN (top-3 MLP ens.),Obesity,-0.021610416582669063
+D8,0,207,Random Forest,Age,-0.02736109368930712
+D8,0,207,Random Forest,Gender,-0.06378029602633892
+D8,0,207,Random Forest,Polyuria,0.3105344270446711
+D8,0,207,Random Forest,Polydipsia,-0.1616178728300984
+D8,0,207,Random Forest,sudden weight loss,-0.0901610784030237
+D8,0,207,Random Forest,weakness,-0.00976208257728489
+D8,0,207,Random Forest,Polyphagia,-0.029866124210666672
+D8,0,207,Random Forest,Genital thrush,-0.051831966391187895
+D8,0,207,Random Forest,visual blurring,0.018394458425644918
+D8,0,207,Random Forest,Itching,-0.056867377903118375
+D8,0,207,Random Forest,Irritability,0.05550211846744763
+D8,0,207,Random Forest,delayed healing,0.008550726064989933
+D8,0,207,Random Forest,partial paresis,-0.01249759593528954
+D8,0,207,Random Forest,muscle stiffness,-0.027283089482440556
+D8,0,207,Random Forest,Alopecia,-0.019328810004234483
+D8,0,207,Random Forest,Obesity,-0.008079256774305807
+D8,0,32,Random Forest,Age,-0.007836986080552203
+D8,0,32,Random Forest,Gender,-0.06402559302376185
+D8,0,32,Random Forest,Polyuria,-0.31206071628737636
+D8,0,32,Random Forest,Polydipsia,-0.1641157169963003
+D8,0,32,Random Forest,sudden weight loss,-0.09223902921948132
+D8,0,32,Random Forest,weakness,0.01190974109966794
+D8,0,32,Random Forest,Polyphagia,-0.04091619120669971
+D8,0,32,Random Forest,Genital thrush,-0.04470884778759092
+D8,0,32,Random Forest,visual blurring,-0.018485823156501997
+D8,0,32,Random Forest,Itching,0.05441525998286655
+D8,0,32,Random Forest,Irritability,-0.06315819331175891
+D8,0,32,Random Forest,delayed healing,0.009733530163431278
+D8,0,32,Random Forest,partial paresis,-0.008873431294449098
+D8,0,32,Random Forest,muscle stiffness,0.02926515051808307
+D8,0,32,Random Forest,Alopecia,-0.021924762307060978
+D8,0,32,Random Forest,Obesity,0.006501803226112113
+D8,0,55,Random Forest,Age,-0.0035260252495154147
+D8,0,55,Random Forest,Gender,0.06571901372254386
+D8,0,55,Random Forest,Polyuria,-0.3045326171394602
+D8,0,55,Random Forest,Polydipsia,-0.16643102381666314
+D8,0,55,Random Forest,sudden weight loss,-0.08245561332295888
+D8,0,55,Random Forest,weakness,-0.01039124172359081
+D8,0,55,Random Forest,Polyphagia,-0.04655242636034378
+D8,0,55,Random Forest,Genital thrush,-0.03240908694310485
+D8,0,55,Random Forest,visual blurring,-0.02594833750056766
+D8,0,55,Random Forest,Itching,0.05939941249096536
+D8,0,55,Random Forest,Irritability,-0.059658096232096294
+D8,0,55,Random Forest,delayed healing,-0.003929715569893491
+D8,0,55,Random Forest,partial paresis,-0.007393633383528027
+D8,0,55,Random Forest,muscle stiffness,0.01596700205046945
+D8,0,55,Random Forest,Alopecia,0.014701825669035894
+D8,0,55,Random Forest,Obesity,-0.0072191018854674514
+D8,0,135,Random Forest,Age,0.006197075398814143
+D8,0,135,Random Forest,Gender,-0.06762772062721047
+D8,0,135,Random Forest,Polyuria,-0.3031684442322054
+D8,0,135,Random Forest,Polydipsia,-0.16760464935280697
+D8,0,135,Random Forest,sudden weight loss,-0.08365975984435599
+D8,0,135,Random Forest,weakness,-0.0034895737668821686
+D8,0,135,Random Forest,Polyphagia,-0.0426696902612081
+D8,0,135,Random Forest,Genital thrush,0.0490703569954388
+D8,0,135,Random Forest,visual blurring,-0.025446959299941025
+D8,0,135,Random Forest,Itching,-0.05360954528714725
+D8,0,135,Random Forest,Irritability,0.05888759535679976
+D8,0,135,Random Forest,delayed healing,-0.010557233569376266
+D8,0,135,Random Forest,partial paresis,-0.011774426046167843
+D8,0,135,Random Forest,muscle stiffness,-0.025920399964598922
+D8,0,135,Random Forest,Alopecia,-0.007631455754968279
+D8,0,135,Random Forest,Obesity,-0.009409939908916743
+D8,0,176,Random Forest,Age,0.028855756898093332
+D8,0,176,Random Forest,Gender,-0.07088784287032766
+D8,0,176,Random Forest,Polyuria,-0.3066513225324801
+D8,0,176,Random Forest,Polydipsia,-0.16594726906760796
+D8,0,176,Random Forest,sudden weight loss,0.08771400688160079
+D8,0,176,Random Forest,weakness,-0.023726174174448184
+D8,0,176,Random Forest,Polyphagia,-0.049743115022936046
+D8,0,176,Random Forest,Genital thrush,0.05208993244320871
+D8,0,176,Random Forest,visual blurring,-0.02653318928486893
+D8,0,176,Random Forest,Itching,0.05055103995541112
+D8,0,176,Random Forest,Irritability,-0.06062067025541315
+D8,0,176,Random Forest,delayed healing,0.006451075215490301
+D8,0,176,Random Forest,partial paresis,-0.011018727356852056
+D8,0,176,Random Forest,muscle stiffness,0.01987897870828745
+D8,0,176,Random Forest,Alopecia,-0.021275988553897823
+D8,0,176,Random Forest,Obesity,0.010987833217088449
+D8,1,3,ANN (top-3 MLP ens.),Age,0.005077862806050649
+D8,1,3,ANN (top-3 MLP ens.),Gender,-0.1733532518323987
+D8,1,3,ANN (top-3 MLP ens.),Polyuria,-0.27624648715377204
+D8,1,3,ANN (top-3 MLP ens.),Polydipsia,-0.2745490811377891
+D8,1,3,ANN (top-3 MLP ens.),sudden weight loss,0.04403219518803561
+D8,1,3,ANN (top-3 MLP ens.),weakness,0.017033621035828783
+D8,1,3,ANN (top-3 MLP ens.),Polyphagia,0.04801440614673158
+D8,1,3,ANN (top-3 MLP ens.),Genital thrush,0.10887259667797111
+D8,1,3,ANN (top-3 MLP ens.),visual blurring,-0.04127251263006305
+D8,1,3,ANN (top-3 MLP ens.),Itching,-0.10416367607170171
+D8,1,3,ANN (top-3 MLP ens.),Irritability,-0.11948017781157232
+D8,1,3,ANN (top-3 MLP ens.),delayed healing,-0.04872190375585427
+D8,1,3,ANN (top-3 MLP ens.),partial paresis,-0.08229654771525471
+D8,1,3,ANN (top-3 MLP ens.),muscle stiffness,0.004478925060914253
+D8,1,3,ANN (top-3 MLP ens.),Alopecia,-0.029262246520550098
+D8,1,3,ANN (top-3 MLP ens.),Obesity,-0.0017368535456521437
+D8,1,1,ANN (top-3 MLP ens.),Age,-0.011754182014110303
+D8,1,1,ANN (top-3 MLP ens.),Gender,-0.16966442630094772
+D8,1,1,ANN (top-3 MLP ens.),Polyuria,-0.28422700032062265
+D8,1,1,ANN (top-3 MLP ens.),Polydipsia,-0.26906928504942773
+D8,1,1,ANN (top-3 MLP ens.),sudden weight loss,-0.049435513308646664
+D8,1,1,ANN (top-3 MLP ens.),weakness,0.02510387002082115
+D8,1,1,ANN (top-3 MLP ens.),Polyphagia,-0.06183177681818144
+D8,1,1,ANN (top-3 MLP ens.),Genital thrush,-0.09835320560569928
+D8,1,1,ANN (top-3 MLP ens.),visual blurring,0.04393878546381459
+D8,1,1,ANN (top-3 MLP ens.),Itching,0.10018145276178132
+D8,1,1,ANN (top-3 MLP ens.),Irritability,-0.11475852092299023
+D8,1,1,ANN (top-3 MLP ens.),delayed healing,0.044157343349930905
+D8,1,1,ANN (top-3 MLP ens.),partial paresis,0.08246631947642406
+D8,1,1,ANN (top-3 MLP ens.),muscle stiffness,0.002328943207951139
+D8,1,1,ANN (top-3 MLP ens.),Alopecia,0.018127529549261216
+D8,1,1,ANN (top-3 MLP ens.),Obesity,-0.005318646698257683
+D8,1,109,ANN (top-3 MLP ens.),Age,0.00636025800656836
+D8,1,109,ANN (top-3 MLP ens.),Gender,0.1780519446080898
+D8,1,109,ANN (top-3 MLP ens.),Polyuria,-0.27479003629669746
+D8,1,109,ANN (top-3 MLP ens.),Polydipsia,-0.2677548535528131
+D8,1,109,ANN (top-3 MLP ens.),sudden weight loss,0.05029583993073507
+D8,1,109,ANN (top-3 MLP ens.),weakness,0.021574385550904577
+D8,1,109,ANN (top-3 MLP ens.),Polyphagia,-0.062316182884821984
+D8,1,109,ANN (top-3 MLP ens.),Genital thrush,-0.09827327616118778
+D8,1,109,ANN (top-3 MLP ens.),visual blurring,0.04570299193911883
+D8,1,109,ANN (top-3 MLP ens.),Itching,-0.11282566242472311
+D8,1,109,ANN (top-3 MLP ens.),Irritability,-0.10456070587883269
+D8,1,109,ANN (top-3 MLP ens.),delayed healing,-0.046405027635557185
+D8,1,109,ANN (top-3 MLP ens.),partial paresis,-0.07712231240207137
+D8,1,109,ANN (top-3 MLP ens.),muscle stiffness,0.005378554487489718
+D8,1,109,ANN (top-3 MLP ens.),Alopecia,-0.014955254862962087
+D8,1,109,ANN (top-3 MLP ens.),Obesity,-0.01798582341308459
+D8,1,68,ANN (top-3 MLP ens.),Age,0.011803382588078304
+D8,1,68,ANN (top-3 MLP ens.),Gender,0.1683130208855235
+D8,1,68,ANN (top-3 MLP ens.),Polyuria,-0.26678342698429774
+D8,1,68,ANN (top-3 MLP ens.),Polydipsia,-0.27343070991837687
+D8,1,68,ANN (top-3 MLP ens.),sudden weight loss,-0.052048125427913344
+D8,1,68,ANN (top-3 MLP ens.),weakness,0.02691478449627659
+D8,1,68,ANN (top-3 MLP ens.),Polyphagia,0.06014524635986995
+D8,1,68,ANN (top-3 MLP ens.),Genital thrush,-0.09435898669374677
+D8,1,68,ANN (top-3 MLP ens.),visual blurring,0.048628053307283106
+D8,1,68,ANN (top-3 MLP ens.),Itching,0.11296830748453973
+D8,1,68,ANN (top-3 MLP ens.),Irritability,-0.11838259423970038
+D8,1,68,ANN (top-3 MLP ens.),delayed healing,0.054712266358181584
+D8,1,68,ANN (top-3 MLP ens.),partial paresis,-0.07830114069621463
+D8,1,68,ANN (top-3 MLP ens.),muscle stiffness,0.020778945131144862
+D8,1,68,ANN (top-3 MLP ens.),Alopecia,0.01718330442344138
+D8,1,68,ANN (top-3 MLP ens.),Obesity,0.0022871653100107543
+D8,1,234,ANN (top-3 MLP ens.),Age,-0.04037093707487938
+D8,1,234,ANN (top-3 MLP ens.),Gender,-0.17583771215867647
+D8,1,234,ANN (top-3 MLP ens.),Polyuria,0.2779468682322239
+D8,1,234,ANN (top-3 MLP ens.),Polydipsia,-0.27655345169366397
+D8,1,234,ANN (top-3 MLP ens.),sudden weight loss,-0.047736520276516405
+D8,1,234,ANN (top-3 MLP ens.),weakness,-0.007627594258514292
+D8,1,234,ANN (top-3 MLP ens.),Polyphagia,0.0742232164427356
+D8,1,234,ANN (top-3 MLP ens.),Genital thrush,-0.10265215576705877
+D8,1,234,ANN (top-3 MLP ens.),visual blurring,0.028516887564706685
+D8,1,234,ANN (top-3 MLP ens.),Itching,-0.10486276982682949
+D8,1,234,ANN (top-3 MLP ens.),Irritability,-0.11900293281485173
+D8,1,234,ANN (top-3 MLP ens.),delayed healing,-0.04208152233869996
+D8,1,234,ANN (top-3 MLP ens.),partial paresis,0.07604638525507397
+D8,1,234,ANN (top-3 MLP ens.),muscle stiffness,-0.003067383715997653
+D8,1,234,ANN (top-3 MLP ens.),Alopecia,0.014381365836383121
+D8,1,234,ANN (top-3 MLP ens.),Obesity,-0.005404471405230828
+D8,1,3,Random Forest,Age,0.020873897298204984
+D8,1,3,Random Forest,Gender,-0.07452454620793163
+D8,1,3,Random Forest,Polyuria,-0.28242664881661117
+D8,1,3,Random Forest,Polydipsia,-0.20580450067949335
+D8,1,3,Random Forest,sudden weight loss,0.043235095196618
+D8,1,3,Random Forest,weakness,0.007717057264389652
+D8,1,3,Random Forest,Polyphagia,0.027596947063859092
+D8,1,3,Random Forest,Genital thrush,0.03982719304974529
+D8,1,3,Random Forest,visual blurring,-0.005991816439885249
+D8,1,3,Random Forest,Itching,-0.03906211812961755
+D8,1,3,Random Forest,Irritability,-0.054809904928558
+D8,1,3,Random Forest,delayed healing,-0.008676265242988956
+D8,1,3,Random Forest,partial paresis,-0.0531896238203764
+D8,1,3,Random Forest,muscle stiffness,0.015848745215054277
+D8,1,3,Random Forest,Alopecia,0.026270571252608076
+D8,1,3,Random Forest,Obesity,0.01403775246784241
+D8,1,1,Random Forest,Age,-0.005346212021582224
+D8,1,1,Random Forest,Gender,-0.08236939582027607
+D8,1,1,Random Forest,Polyuria,-0.2865301127439669
+D8,1,1,Random Forest,Polydipsia,-0.20485262135663285
+D8,1,1,Random Forest,sudden weight loss,-0.05178713834793367
+D8,1,1,Random Forest,weakness,0.011423962533102013
+D8,1,1,Random Forest,Polyphagia,-0.03731680628693709
+D8,1,1,Random Forest,Genital thrush,-0.03372740866432201
+D8,1,1,Random Forest,visual blurring,0.013524900287649017
+D8,1,1,Random Forest,Itching,0.044306184583783395
+D8,1,1,Random Forest,Irritability,-0.048517149798123514
+D8,1,1,Random Forest,delayed healing,0.01030873435904405
+D8,1,1,Random Forest,partial paresis,0.06216260909826973
+D8,1,1,Random Forest,muscle stiffness,0.005908987932766554
+D8,1,1,Random Forest,Alopecia,-0.03792886213687128
+D8,1,1,Random Forest,Obesity,0.014322063329912363
+D8,1,109,Random Forest,Age,0.008882005814802533
+D8,1,109,Random Forest,Gender,0.07547330776457906
+D8,1,109,Random Forest,Polyuria,-0.2855270241885337
+D8,1,109,Random Forest,Polydipsia,-0.2024498325962733
+D8,1,109,Random Forest,sudden weight loss,0.05111534686831281
+D8,1,109,Random Forest,weakness,0.015375271335374098
+D8,1,109,Random Forest,Polyphagia,-0.036467696137434585
+D8,1,109,Random Forest,Genital thrush,-0.03631875463903097
+D8,1,109,Random Forest,visual blurring,0.01134654826143914
+D8,1,109,Random Forest,Itching,-0.048391345397464834
+D8,1,109,Random Forest,Irritability,-0.04534629003392111
+D8,1,109,Random Forest,delayed healing,-0.015118046763906958
+D8,1,109,Random Forest,partial paresis,-0.05326128295279556
+D8,1,109,Random Forest,muscle stiffness,0.01194631008308295
+D8,1,109,Random Forest,Alopecia,0.04037640172436828
+D8,1,109,Random Forest,Obesity,0.012115030891007069
+D8,1,68,Random Forest,Age,0.004763306696075462
+D8,1,68,Random Forest,Gender,0.07061656986333817
+D8,1,68,Random Forest,Polyuria,-0.28280510445317497
+D8,1,68,Random Forest,Polydipsia,-0.2082782916654432
+D8,1,68,Random Forest,sudden weight loss,-0.05476039251300478
+D8,1,68,Random Forest,weakness,0.005559224619395889
+D8,1,68,Random Forest,Polyphagia,0.03305265391742214
+D8,1,68,Random Forest,Genital thrush,-0.02757777915142192
+D8,1,68,Random Forest,visual blurring,0.005825364702434727
+D8,1,68,Random Forest,Itching,0.045445466434465814
+D8,1,68,Random Forest,Irritability,-0.05203883935563845
+D8,1,68,Random Forest,delayed healing,0.016035777428979
+D8,1,68,Random Forest,partial paresis,-0.05098244293190537
+D8,1,68,Random Forest,muscle stiffness,0.010296858020839383
+D8,1,68,Random Forest,Alopecia,-0.029084756691657658
+D8,1,68,Random Forest,Obesity,0.006550402010169502
+D8,1,234,Random Forest,Age,-0.043135972626727165
+D8,1,234,Random Forest,Gender,-0.07382802786518762
+D8,1,234,Random Forest,Polyuria,0.2801205240481912
+D8,1,234,Random Forest,Polydipsia,-0.21095968238052312
+D8,1,234,Random Forest,sudden weight loss,-0.04917366765813978
+D8,1,234,Random Forest,weakness,0.002190759358277015
+D8,1,234,Random Forest,Polyphagia,0.03947228873625897
+D8,1,234,Random Forest,Genital thrush,-0.03375813841904817
+D8,1,234,Random Forest,visual blurring,0.007070265611582781
+D8,1,234,Random Forest,Itching,-0.03916687960077168
+D8,1,234,Random Forest,Irritability,-0.04491042969614295
+D8,1,234,Random Forest,delayed healing,-0.016787320011492645
+D8,1,234,Random Forest,partial paresis,0.05117570775906689
+D8,1,234,Random Forest,muscle stiffness,-0.01130628507024159
+D8,1,234,Random Forest,Alopecia,-0.04260901735603933
+D8,1,234,Random Forest,Obesity,0.019009638372465956
+D8,2,167,ANN (top-3 MLP ens.),Age,0.02470437293657297
+D8,2,167,ANN (top-3 MLP ens.),Gender,-0.14151778495651637
+D8,2,167,ANN (top-3 MLP ens.),Polyuria,-0.2224353000071726
+D8,2,167,ANN (top-3 MLP ens.),Polydipsia,0.2880223683654359
+D8,2,167,ANN (top-3 MLP ens.),sudden weight loss,0.09973672184358769
+D8,2,167,ANN (top-3 MLP ens.),weakness,0.038827943601630666
+D8,2,167,ANN (top-3 MLP ens.),Polyphagia,-0.06093884976604285
+D8,2,167,ANN (top-3 MLP ens.),Genital thrush,-0.10969312400009229
+D8,2,167,ANN (top-3 MLP ens.),visual blurring,0.08988005848200771
+D8,2,167,ANN (top-3 MLP ens.),Itching,-0.11799443224440406
+D8,2,167,ANN (top-3 MLP ens.),Irritability,-0.12752935714338295
+D8,2,167,ANN (top-3 MLP ens.),delayed healing,0.03388110672249937
+D8,2,167,ANN (top-3 MLP ens.),partial paresis,0.07498011428163966
+D8,2,167,ANN (top-3 MLP ens.),muscle stiffness,-0.002681083542734864
+D8,2,167,ANN (top-3 MLP ens.),Alopecia,0.04145881101280043
+D8,2,167,ANN (top-3 MLP ens.),Obesity,-0.008073702526077886
+D8,2,88,ANN (top-3 MLP ens.),Age,0.032013234936703994
+D8,2,88,ANN (top-3 MLP ens.),Gender,0.14491836796093874
+D8,2,88,ANN (top-3 MLP ens.),Polyuria,-0.2283505755781649
+D8,2,88,ANN (top-3 MLP ens.),Polydipsia,-0.2735821637249284
+D8,2,88,ANN (top-3 MLP ens.),sudden weight loss,-0.10731754712654237
+D8,2,88,ANN (top-3 MLP ens.),weakness,-0.0301741603969857
+D8,2,88,ANN (top-3 MLP ens.),Polyphagia,-0.07028793668270211
+D8,2,88,ANN (top-3 MLP ens.),Genital thrush,-0.1172126688755223
+D8,2,88,ANN (top-3 MLP ens.),visual blurring,-0.09252208299586846
+D8,2,88,ANN (top-3 MLP ens.),Itching,0.12239004875670452
+D8,2,88,ANN (top-3 MLP ens.),Irritability,-0.11504991153188046
+D8,2,88,ANN (top-3 MLP ens.),delayed healing,0.03180380311989166
+D8,2,88,ANN (top-3 MLP ens.),partial paresis,-0.06614489380478643
+D8,2,88,ANN (top-3 MLP ens.),muscle stiffness,0.007381514821967087
+D8,2,88,ANN (top-3 MLP ens.),Alopecia,0.051896204668551764
+D8,2,88,ANN (top-3 MLP ens.),Obesity,-0.017824395987902315
+D8,2,163,ANN (top-3 MLP ens.),Age,-0.06707198643570009
+D8,2,163,ANN (top-3 MLP ens.),Gender,-0.14363604812214742
+D8,2,163,ANN (top-3 MLP ens.),Polyuria,-0.23191399329729803
+D8,2,163,ANN (top-3 MLP ens.),Polydipsia,-0.2780575056633082
+D8,2,163,ANN (top-3 MLP ens.),sudden weight loss,-0.12104639829419221
+D8,2,163,ANN (top-3 MLP ens.),weakness,-0.04059250819305293
+D8,2,163,ANN (top-3 MLP ens.),Polyphagia,0.05960525666570661
+D8,2,163,ANN (top-3 MLP ens.),Genital thrush,-0.11469364039854486
+D8,2,163,ANN (top-3 MLP ens.),visual blurring,0.07745832329426916
+D8,2,163,ANN (top-3 MLP ens.),Itching,0.10825288431466562
+D8,2,163,ANN (top-3 MLP ens.),Irritability,-0.12165934240524726
+D8,2,163,ANN (top-3 MLP ens.),delayed healing,0.0342825652921313
+D8,2,163,ANN (top-3 MLP ens.),partial paresis,0.07625010279180411
+D8,2,163,ANN (top-3 MLP ens.),muscle stiffness,-0.0011279039275845274
+D8,2,163,ANN (top-3 MLP ens.),Alopecia,-0.0541176417804152
+D8,2,163,ANN (top-3 MLP ens.),Obesity,-0.002445952182593576
+D8,2,228,ANN (top-3 MLP ens.),Age,-0.01796787730869117
+D8,2,228,ANN (top-3 MLP ens.),Gender,-0.15358946618918062
+D8,2,228,ANN (top-3 MLP ens.),Polyuria,-0.23287283064807848
+D8,2,228,ANN (top-3 MLP ens.),Polydipsia,-0.27871308791352345
+D8,2,228,ANN (top-3 MLP ens.),sudden weight loss,0.11881834124752629
+D8,2,228,ANN (top-3 MLP ens.),weakness,0.038524773867109986
+D8,2,228,ANN (top-3 MLP ens.),Polyphagia,0.0629153154556068
+D8,2,228,ANN (top-3 MLP ens.),Genital thrush,-0.12177140626533554
+D8,2,228,ANN (top-3 MLP ens.),visual blurring,0.08726233633573346
+D8,2,228,ANN (top-3 MLP ens.),Itching,-0.11704564982828652
+D8,2,228,ANN (top-3 MLP ens.),Irritability,-0.12761370411634543
+D8,2,228,ANN (top-3 MLP ens.),delayed healing,-0.040290671908376444
+D8,2,228,ANN (top-3 MLP ens.),partial paresis,-0.07524893448590349
+D8,2,228,ANN (top-3 MLP ens.),muscle stiffness,-0.007948958693241047
+D8,2,228,ANN (top-3 MLP ens.),Alopecia,-0.05209357954767935
+D8,2,228,ANN (top-3 MLP ens.),Obesity,-0.009875458952409185
+D8,2,2,ANN (top-3 MLP ens.),Age,0.006932157229932032
+D8,2,2,ANN (top-3 MLP ens.),Gender,-0.14152722392718173
+D8,2,2,ANN (top-3 MLP ens.),Polyuria,0.22235959059261504
+D8,2,2,ANN (top-3 MLP ens.),Polydipsia,-0.27530340356669736
+D8,2,2,ANN (top-3 MLP ens.),sudden weight loss,-0.11012809075230057
+D8,2,2,ANN (top-3 MLP ens.),weakness,0.04358249112275043
+D8,2,2,ANN (top-3 MLP ens.),Polyphagia,0.06585821854603459
+D8,2,2,ANN (top-3 MLP ens.),Genital thrush,-0.10700451730094988
+D8,2,2,ANN (top-3 MLP ens.),visual blurring,-0.08292563792336809
+D8,2,2,ANN (top-3 MLP ens.),Itching,-0.11275316577707924
+D8,2,2,ANN (top-3 MLP ens.),Irritability,-0.12274793737350555
+D8,2,2,ANN (top-3 MLP ens.),delayed healing,-0.032232894475176806
+D8,2,2,ANN (top-3 MLP ens.),partial paresis,-0.07599169242838229
+D8,2,2,ANN (top-3 MLP ens.),muscle stiffness,0.008859944731332312
+D8,2,2,ANN (top-3 MLP ens.),Alopecia,-0.03721893719276792
+D8,2,2,ANN (top-3 MLP ens.),Obesity,-0.021824963863187056
+D8,2,167,Random Forest,Age,0.02696399110166726
+D8,2,167,Random Forest,Gender,-0.059880944792207555
+D8,2,167,Random Forest,Polyuria,-0.22309618038867812
+D8,2,167,Random Forest,Polydipsia,0.21948518975528358
+D8,2,167,Random Forest,sudden weight loss,0.11283355784232747
+D8,2,167,Random Forest,weakness,0.025891608363292563
+D8,2,167,Random Forest,Polyphagia,-0.04332166667756021
+D8,2,167,Random Forest,Genital thrush,-0.037325070842327876
+D8,2,167,Random Forest,visual blurring,0.026370559340745676
+D8,2,167,Random Forest,Itching,-0.04306572252012623
+D8,2,167,Random Forest,Irritability,-0.07044009341085326
+D8,2,167,Random Forest,delayed healing,0.006483808794020846
+D8,2,167,Random Forest,partial paresis,0.03721934268136496
+D8,2,167,Random Forest,muscle stiffness,-0.004102019236563188
+D8,2,167,Random Forest,Alopecia,0.04523589089242869
+D8,2,167,Random Forest,Obesity,0.01779602862251005
+D8,2,88,Random Forest,Age,-0.0100669151190935
+D8,2,88,Random Forest,Gender,0.05151489306740253
+D8,2,88,Random Forest,Polyuria,-0.22923669455781318
+D8,2,88,Random Forest,Polydipsia,-0.21197548834610644
+D8,2,88,Random Forest,sudden weight loss,-0.11038058092364587
+D8,2,88,Random Forest,weakness,-0.014642685486440762
+D8,2,88,Random Forest,Polyphagia,-0.05193069708697953
+D8,2,88,Random Forest,Genital thrush,-0.04408476783019755
+D8,2,88,Random Forest,visual blurring,-0.025951310505335425
+D8,2,88,Random Forest,Itching,0.0485147480061102
+D8,2,88,Random Forest,Irritability,-0.06529265567371749
+D8,2,88,Random Forest,delayed healing,0.006132718341696532
+D8,2,88,Random Forest,partial paresis,-0.03685943312302893
+D8,2,88,Random Forest,muscle stiffness,0.015822512615797552
+D8,2,88,Random Forest,Alopecia,0.043971428970938746
+D8,2,88,Random Forest,Obesity,0.01347760106222433
+D8,2,163,Random Forest,Age,-0.040823156399239384
+D8,2,163,Random Forest,Gender,-0.05245101641841561
+D8,2,163,Random Forest,Polyuria,-0.2278883513922381
+D8,2,163,Random Forest,Polydipsia,-0.22008239846328861
+D8,2,163,Random Forest,sudden weight loss,-0.11834265205017686
+D8,2,163,Random Forest,weakness,-0.01832744469496973
+D8,2,163,Random Forest,Polyphagia,0.04174569853049081
+D8,2,163,Random Forest,Genital thrush,-0.05050470991630095
+D8,2,163,Random Forest,visual blurring,0.02780032674834846
+D8,2,163,Random Forest,Itching,0.043641988548892154
+D8,2,163,Random Forest,Irritability,-0.07065787197272147
+D8,2,163,Random Forest,delayed healing,0.00396566563619277
+D8,2,163,Random Forest,partial paresis,0.03703025334430307
+D8,2,163,Random Forest,muscle stiffness,0.005694684611849546
+D8,2,163,Random Forest,Alopecia,-0.04707831837387088
+D8,2,163,Random Forest,Obesity,0.014003318802198123
+D8,2,228,Random Forest,Age,-0.007300808720750512
+D8,2,228,Random Forest,Gender,-0.06014336838771785
+D8,2,228,Random Forest,Polyuria,-0.22966902017809937
+D8,2,228,Random Forest,Polydipsia,-0.21101044951439887
+D8,2,228,Random Forest,sudden weight loss,0.1260076385656129
+D8,2,228,Random Forest,weakness,0.021706263759656723
+D8,2,228,Random Forest,Polyphagia,0.047459287870864245
+D8,2,228,Random Forest,Genital thrush,-0.049510468753255855
+D8,2,228,Random Forest,visual blurring,0.023109559012462182
+D8,2,228,Random Forest,Itching,-0.04159788923662273
+D8,2,228,Random Forest,Irritability,-0.07447022562589417
+D8,2,228,Random Forest,delayed healing,-0.012291444541704522
+D8,2,228,Random Forest,partial paresis,-0.03442619506695953
+D8,2,228,Random Forest,muscle stiffness,-0.010798268960356818
+D8,2,228,Random Forest,Alopecia,-0.04650220419232512
+D8,2,228,Random Forest,Obesity,0.01191544771225011
+D8,2,2,Random Forest,Age,0.02236807277841407
+D8,2,2,Random Forest,Gender,-0.04968521789064168
+D8,2,2,Random Forest,Polyuria,0.22803517451596114
+D8,2,2,Random Forest,Polydipsia,-0.21644403132193896
+D8,2,2,Random Forest,sudden weight loss,-0.11503232693698376
+D8,2,2,Random Forest,weakness,0.018843521853830293
+D8,2,2,Random Forest,Polyphagia,0.044993889666603754
+D8,2,2,Random Forest,Genital thrush,-0.046751782273175745
+D8,2,2,Random Forest,visual blurring,-0.018777730118728637
+D8,2,2,Random Forest,Itching,-0.04066863914205989
+D8,2,2,Random Forest,Irritability,-0.0718754597071021
+D8,2,2,Random Forest,delayed healing,-0.005514562291712528
+D8,2,2,Random Forest,partial paresis,-0.03672245424737731
+D8,2,2,Random Forest,muscle stiffness,-0.0036092186379181493
+D8,2,2,Random Forest,Alopecia,-0.03581166791370452
+D8,2,2,Random Forest,Obesity,0.01984755470672764
+D8,3,227,ANN (top-3 MLP ens.),Age,-0.01385296518571128
+D8,3,227,ANN (top-3 MLP ens.),Gender,-0.1753013420249354
+D8,3,227,ANN (top-3 MLP ens.),Polyuria,-0.23079738856376086
+D8,3,227,ANN (top-3 MLP ens.),Polydipsia,0.2592965407932501
+D8,3,227,ANN (top-3 MLP ens.),sudden weight loss,-0.029833583900419385
+D8,3,227,ANN (top-3 MLP ens.),weakness,-0.03953044037182875
+D8,3,227,ANN (top-3 MLP ens.),Polyphagia,-0.07663870245992796
+D8,3,227,ANN (top-3 MLP ens.),Genital thrush,-0.07943608165815215
+D8,3,227,ANN (top-3 MLP ens.),visual blurring,0.033859076646663606
+D8,3,227,ANN (top-3 MLP ens.),Itching,-0.10417480454871257
+D8,3,227,ANN (top-3 MLP ens.),Irritability,-0.11885082948804351
+D8,3,227,ANN (top-3 MLP ens.),delayed healing,0.07083663407130687
+D8,3,227,ANN (top-3 MLP ens.),partial paresis,-0.013756430232858512
+D8,3,227,ANN (top-3 MLP ens.),muscle stiffness,-0.020187815804434104
+D8,3,227,ANN (top-3 MLP ens.),Alopecia,0.05424567555279862
+D8,3,227,ANN (top-3 MLP ens.),Obesity,-0.041894725208618984
+D8,3,134,ANN (top-3 MLP ens.),Age,-0.03522105890793706
+D8,3,134,ANN (top-3 MLP ens.),Gender,-0.1708979570460913
+D8,3,134,ANN (top-3 MLP ens.),Polyuria,-0.22483775434960296
+D8,3,134,ANN (top-3 MLP ens.),Polydipsia,-0.2593807365474037
+D8,3,134,ANN (top-3 MLP ens.),sudden weight loss,-0.040443637074338026
+D8,3,134,ANN (top-3 MLP ens.),weakness,0.03111862273396344
+D8,3,134,ANN (top-3 MLP ens.),Polyphagia,-0.0645306219698322
+D8,3,134,ANN (top-3 MLP ens.),Genital thrush,0.05725507989688154
+D8,3,134,ANN (top-3 MLP ens.),visual blurring,0.03946325611098434
+D8,3,134,ANN (top-3 MLP ens.),Itching,0.10248674657272824
+D8,3,134,ANN (top-3 MLP ens.),Irritability,0.10646096359799076
+D8,3,134,ANN (top-3 MLP ens.),delayed healing,-0.06765852884228792
+D8,3,134,ANN (top-3 MLP ens.),partial paresis,0.023951328298602213
+D8,3,134,ANN (top-3 MLP ens.),muscle stiffness,-0.03357198450728333
+D8,3,134,ANN (top-3 MLP ens.),Alopecia,-0.04544566959864475
+D8,3,134,ANN (top-3 MLP ens.),Obesity,-0.02371154024274948
+D8,3,138,ANN (top-3 MLP ens.),Age,0.020247227269693416
+D8,3,138,ANN (top-3 MLP ens.),Gender,-0.16326315998870972
+D8,3,138,ANN (top-3 MLP ens.),Polyuria,0.2567863241445468
+D8,3,138,ANN (top-3 MLP ens.),Polydipsia,-0.2514614794683751
+D8,3,138,ANN (top-3 MLP ens.),sudden weight loss,-0.03233093515988702
+D8,3,138,ANN (top-3 MLP ens.),weakness,-0.04071903672648676
+D8,3,138,ANN (top-3 MLP ens.),Polyphagia,-0.07217137296384717
+D8,3,138,ANN (top-3 MLP ens.),Genital thrush,0.07100881655387506
+D8,3,138,ANN (top-3 MLP ens.),visual blurring,-0.041704363098640104
+D8,3,138,ANN (top-3 MLP ens.),Itching,-0.10931860955095521
+D8,3,138,ANN (top-3 MLP ens.),Irritability,-0.13037024803523578
+D8,3,138,ANN (top-3 MLP ens.),delayed healing,-0.07295383605645654
+D8,3,138,ANN (top-3 MLP ens.),partial paresis,-0.0328933275149233
+D8,3,138,ANN (top-3 MLP ens.),muscle stiffness,0.025583277168381914
+D8,3,138,ANN (top-3 MLP ens.),Alopecia,-0.05249757538626773
+D8,3,138,ANN (top-3 MLP ens.),Obesity,-0.02425594145620823
+D8,3,180,ANN (top-3 MLP ens.),Age,-0.023019933259087758
+D8,3,180,ANN (top-3 MLP ens.),Gender,-0.1760058360313279
+D8,3,180,ANN (top-3 MLP ens.),Polyuria,-0.24091664695155923
+D8,3,180,ANN (top-3 MLP ens.),Polydipsia,0.25318810720759743
+D8,3,180,ANN (top-3 MLP ens.),sudden weight loss,-0.05616056676785068
+D8,3,180,ANN (top-3 MLP ens.),weakness,-0.033297313342142275
+D8,3,180,ANN (top-3 MLP ens.),Polyphagia,-0.08076427828029377
+D8,3,180,ANN (top-3 MLP ens.),Genital thrush,-0.08050859249164621
+D8,3,180,ANN (top-3 MLP ens.),visual blurring,-0.03462849099232327
+D8,3,180,ANN (top-3 MLP ens.),Itching,-0.11302532817611072
+D8,3,180,ANN (top-3 MLP ens.),Irritability,-0.12089331053765419
+D8,3,180,ANN (top-3 MLP ens.),delayed healing,0.07377056164852089
+D8,3,180,ANN (top-3 MLP ens.),partial paresis,0.01712917981024355
+D8,3,180,ANN (top-3 MLP ens.),muscle stiffness,0.030016348958634646
+D8,3,180,ANN (top-3 MLP ens.),Alopecia,0.06334131895002255
+D8,3,180,ANN (top-3 MLP ens.),Obesity,0.03461842117166094
+D8,3,226,ANN (top-3 MLP ens.),Age,0.013949670480644931
+D8,3,226,ANN (top-3 MLP ens.),Gender,-0.16349733436535746
+D8,3,226,ANN (top-3 MLP ens.),Polyuria,-0.21898843844715862
+D8,3,226,ANN (top-3 MLP ens.),Polydipsia,-0.23977346045787457
+D8,3,226,ANN (top-3 MLP ens.),sudden weight loss,-0.0405186997813713
+D8,3,226,ANN (top-3 MLP ens.),weakness,-0.03248286446393618
+D8,3,226,ANN (top-3 MLP ens.),Polyphagia,-0.06935374399427442
+D8,3,226,ANN (top-3 MLP ens.),Genital thrush,-0.060226501949868276
+D8,3,226,ANN (top-3 MLP ens.),visual blurring,-0.051930849672017575
+D8,3,226,ANN (top-3 MLP ens.),Itching,0.10928367195144598
+D8,3,226,ANN (top-3 MLP ens.),Irritability,0.12320761362530223
+D8,3,226,ANN (top-3 MLP ens.),delayed healing,0.07036044134112562
+D8,3,226,ANN (top-3 MLP ens.),partial paresis,0.023804921821703552
+D8,3,226,ANN (top-3 MLP ens.),muscle stiffness,0.02249409400709837
+D8,3,226,ANN (top-3 MLP ens.),Alopecia,0.05058754001119517
+D8,3,226,ANN (top-3 MLP ens.),Obesity,0.03605668387815492
+D8,3,227,Random Forest,Age,0.0009397865734156882
+D8,3,227,Random Forest,Gender,-0.0823319229806813
+D8,3,227,Random Forest,Polyuria,-0.20186444697848113
+D8,3,227,Random Forest,Polydipsia,0.24143190166402956
+D8,3,227,Random Forest,sudden weight loss,-0.05704027422107721
+D8,3,227,Random Forest,weakness,-0.012529279269872164
+D8,3,227,Random Forest,Polyphagia,-0.03598770720937452
+D8,3,227,Random Forest,Genital thrush,-0.04613446093326561
+D8,3,227,Random Forest,visual blurring,-0.008496819450244926
+D8,3,227,Random Forest,Itching,-0.04360218288485541
+D8,3,227,Random Forest,Irritability,-0.06732900316767734
+D8,3,227,Random Forest,delayed healing,0.029825915866322588
+D8,3,227,Random Forest,partial paresis,-0.015544260189626817
+D8,3,227,Random Forest,muscle stiffness,-0.018030817114044376
+D8,3,227,Random Forest,Alopecia,0.0701110901268296
+D8,3,227,Random Forest,Obesity,-0.0007772500549501053
+D8,3,134,Random Forest,Age,-0.03466690258356042
+D8,3,134,Random Forest,Gender,-0.08768006738374413
+D8,3,134,Random Forest,Polyuria,-0.2025037872685148
+D8,3,134,Random Forest,Polydipsia,-0.2387260624107821
+D8,3,134,Random Forest,sudden weight loss,-0.05992054144153411
+D8,3,134,Random Forest,weakness,0.0011269614699131257
+D8,3,134,Random Forest,Polyphagia,-0.03551509292700853
+D8,3,134,Random Forest,Genital thrush,0.026524028277471683
+D8,3,134,Random Forest,visual blurring,0.007057946525104635
+D8,3,134,Random Forest,Itching,0.04612920760008139
+D8,3,134,Random Forest,Irritability,0.059235721607354255
+D8,3,134,Random Forest,delayed healing,-0.024058214495825056
+D8,3,134,Random Forest,partial paresis,0.03539678446954309
+D8,3,134,Random Forest,muscle stiffness,-0.02480378764248844
+D8,3,134,Random Forest,Alopecia,-0.0677946796607002
+D8,3,134,Random Forest,Obesity,0.006204070113140265
+D8,3,138,Random Forest,Age,0.02859984697862964
+D8,3,138,Random Forest,Gender,-0.08544986754749259
+D8,3,138,Random Forest,Polyuria,0.21791169476012698
+D8,3,138,Random Forest,Polydipsia,-0.23110463058043718
+D8,3,138,Random Forest,sudden weight loss,-0.06600234385747754
+D8,3,138,Random Forest,weakness,-0.011674971504524812
+D8,3,138,Random Forest,Polyphagia,-0.040604882598127036
+D8,3,138,Random Forest,Genital thrush,0.038468218409694915
+D8,3,138,Random Forest,visual blurring,-0.006147525368746163
+D8,3,138,Random Forest,Itching,-0.044349259473748966
+D8,3,138,Random Forest,Irritability,-0.06733705946717922
+D8,3,138,Random Forest,delayed healing,-0.02616715528659718
+D8,3,138,Random Forest,partial paresis,-0.032998048799694285
+D8,3,138,Random Forest,muscle stiffness,0.012717643073975195
+D8,3,138,Random Forest,Alopecia,-0.07546511661198298
+D8,3,138,Random Forest,Obesity,0.0018381785588339015
+D8,3,180,Random Forest,Age,0.007135364453326988
+D8,3,180,Random Forest,Gender,-0.09276518541542254
+D8,3,180,Random Forest,Polyuria,-0.20996886916143742
+D8,3,180,Random Forest,Polydipsia,0.2358732495247969
+D8,3,180,Random Forest,sudden weight loss,-0.06239119099595635
+D8,3,180,Random Forest,weakness,-0.006528587363261107
+D8,3,180,Random Forest,Polyphagia,-0.035081002061950986
+D8,3,180,Random Forest,Genital thrush,-0.03972997386579576
+D8,3,180,Random Forest,visual blurring,-0.0010749208814420023
+D8,3,180,Random Forest,Itching,-0.04974134103597422
+D8,3,180,Random Forest,Irritability,-0.05741326253463498
+D8,3,180,Random Forest,delayed healing,0.02105504444293564
+D8,3,180,Random Forest,partial paresis,0.021380517241583394
+D8,3,180,Random Forest,muscle stiffness,0.03373424875382477
+D8,3,180,Random Forest,Alopecia,0.07791022566086805
+D8,3,180,Random Forest,Obesity,-0.0008609746754747428
+D8,3,226,Random Forest,Age,0.021857087086880434
+D8,3,226,Random Forest,Gender,-0.09068353807092731
+D8,3,226,Random Forest,Polyuria,-0.19673787005326768
+D8,3,226,Random Forest,Polydipsia,-0.22699967265147278
+D8,3,226,Random Forest,sudden weight loss,-0.05405935402913389
+D8,3,226,Random Forest,weakness,0.0019227765892483608
+D8,3,226,Random Forest,Polyphagia,-0.031313947896511485
+D8,3,226,Random Forest,Genital thrush,-0.030836800435470595
+D8,3,226,Random Forest,visual blurring,-0.011230207019713402
+D8,3,226,Random Forest,Itching,0.04719557307630997
+D8,3,226,Random Forest,Irritability,0.05992480484818816
+D8,3,226,Random Forest,delayed healing,0.018644491632486115
+D8,3,226,Random Forest,partial paresis,0.02592567161764236
+D8,3,226,Random Forest,muscle stiffness,0.022601844097737994
+D8,3,226,Random Forest,Alopecia,0.0680577720538565
+D8,3,226,Random Forest,Obesity,-0.006003766905454565
+D8,4,154,ANN (top-3 MLP ens.),Age,0.03264427538481375
+D8,4,154,ANN (top-3 MLP ens.),Gender,-0.20389785065738697
+D8,4,154,ANN (top-3 MLP ens.),Polyuria,-0.27664355585301703
+D8,4,154,ANN (top-3 MLP ens.),Polydipsia,0.19689667682578876
+D8,4,154,ANN (top-3 MLP ens.),sudden weight loss,-0.05915460322483479
+D8,4,154,ANN (top-3 MLP ens.),weakness,0.014901658033400232
+D8,4,154,ANN (top-3 MLP ens.),Polyphagia,-0.10315014366507332
+D8,4,154,ANN (top-3 MLP ens.),Genital thrush,-0.1007528479372821
+D8,4,154,ANN (top-3 MLP ens.),visual blurring,-0.08647809233963119
+D8,4,154,ANN (top-3 MLP ens.),Itching,0.1060710566342008
+D8,4,154,ANN (top-3 MLP ens.),Irritability,-0.06696661652970329
+D8,4,154,ANN (top-3 MLP ens.),delayed healing,-0.0016950584260600182
+D8,4,154,ANN (top-3 MLP ens.),partial paresis,-0.07145663129859357
+D8,4,154,ANN (top-3 MLP ens.),muscle stiffness,0.027528133568138515
+D8,4,154,ANN (top-3 MLP ens.),Alopecia,-0.00015952982834305072
+D8,4,154,ANN (top-3 MLP ens.),Obesity,-0.02903836631879913
+D8,4,0,ANN (top-3 MLP ens.),Age,0.019853479492598622
+D8,4,0,ANN (top-3 MLP ens.),Gender,-0.20377305617456498
+D8,4,0,ANN (top-3 MLP ens.),Polyuria,-0.2774762278990943
+D8,4,0,ANN (top-3 MLP ens.),Polydipsia,0.2000922538485785
+D8,4,0,ANN (top-3 MLP ens.),sudden weight loss,-0.062111742153033965
+D8,4,0,ANN (top-3 MLP ens.),weakness,-0.013121282721278929
+D8,4,0,ANN (top-3 MLP ens.),Polyphagia,-0.0976518104873086
+D8,4,0,ANN (top-3 MLP ens.),Genital thrush,-0.12005297467797554
+D8,4,0,ANN (top-3 MLP ens.),visual blurring,-0.09362727759257772
+D8,4,0,ANN (top-3 MLP ens.),Itching,-0.10375990168196407
+D8,4,0,ANN (top-3 MLP ens.),Irritability,-0.06402442422970364
+D8,4,0,ANN (top-3 MLP ens.),delayed healing,0.00821123740816435
+D8,4,0,ANN (top-3 MLP ens.),partial paresis,-0.07681155122367452
+D8,4,0,ANN (top-3 MLP ens.),muscle stiffness,-0.03955154544683173
+D8,4,0,ANN (top-3 MLP ens.),Alopecia,0.0011754747920815038
+D8,4,0,ANN (top-3 MLP ens.),Obesity,0.029996367558862837
+D8,4,198,ANN (top-3 MLP ens.),Age,-0.002833832804857223
+D8,4,198,ANN (top-3 MLP ens.),Gender,-0.2088205118295647
+D8,4,198,ANN (top-3 MLP ens.),Polyuria,-0.2712537940389163
+D8,4,198,ANN (top-3 MLP ens.),Polydipsia,0.20709031382202725
+D8,4,198,ANN (top-3 MLP ens.),sudden weight loss,-0.053306466415470204
+D8,4,198,ANN (top-3 MLP ens.),weakness,-0.008776461242573528
+D8,4,198,ANN (top-3 MLP ens.),Polyphagia,0.09335309321027646
+D8,4,198,ANN (top-3 MLP ens.),Genital thrush,-0.11571692454126511
+D8,4,198,ANN (top-3 MLP ens.),visual blurring,0.08771528749089305
+D8,4,198,ANN (top-3 MLP ens.),Itching,-0.09814013230892962
+D8,4,198,ANN (top-3 MLP ens.),Irritability,-0.0812631070319264
+D8,4,198,ANN (top-3 MLP ens.),delayed healing,0.011757535827206875
+D8,4,198,ANN (top-3 MLP ens.),partial paresis,-0.06776424314768782
+D8,4,198,ANN (top-3 MLP ens.),muscle stiffness,-0.027448654318824747
+D8,4,198,ANN (top-3 MLP ens.),Alopecia,0.0019797406945975178
+D8,4,198,ANN (top-3 MLP ens.),Obesity,-0.02683241516994247
+D8,4,249,ANN (top-3 MLP ens.),Age,0.0503330489289876
+D8,4,249,ANN (top-3 MLP ens.),Gender,0.2161344689823216
+D8,4,249,ANN (top-3 MLP ens.),Polyuria,-0.27916519924714006
+D8,4,249,ANN (top-3 MLP ens.),Polydipsia,-0.20709206552649226
+D8,4,249,ANN (top-3 MLP ens.),sudden weight loss,-0.06932935417259167
+D8,4,249,ANN (top-3 MLP ens.),weakness,-0.009810742480349155
+D8,4,249,ANN (top-3 MLP ens.),Polyphagia,-0.11902362783176082
+D8,4,249,ANN (top-3 MLP ens.),Genital thrush,-0.10783728211557027
+D8,4,249,ANN (top-3 MLP ens.),visual blurring,0.08713145184928106
+D8,4,249,ANN (top-3 MLP ens.),Itching,-0.10129623266978072
+D8,4,249,ANN (top-3 MLP ens.),Irritability,-0.08399086937842433
+D8,4,249,ANN (top-3 MLP ens.),delayed healing,0.0005614005344259516
+D8,4,249,ANN (top-3 MLP ens.),partial paresis,-0.07225227390023038
+D8,4,249,ANN (top-3 MLP ens.),muscle stiffness,0.03833435882137899
+D8,4,249,ANN (top-3 MLP ens.),Alopecia,0.01430101960199377
+D8,4,249,ANN (top-3 MLP ens.),Obesity,-0.03232702971426637
+D8,4,217,ANN (top-3 MLP ens.),Age,0.04504007760703924
+D8,4,217,ANN (top-3 MLP ens.),Gender,0.1906188835267681
+D8,4,217,ANN (top-3 MLP ens.),Polyuria,-0.259348146829553
+D8,4,217,ANN (top-3 MLP ens.),Polydipsia,-0.1722286097472045
+D8,4,217,ANN (top-3 MLP ens.),sudden weight loss,-0.05194005666713239
+D8,4,217,ANN (top-3 MLP ens.),weakness,0.014219323286672168
+D8,4,217,ANN (top-3 MLP ens.),Polyphagia,0.10245294019020651
+D8,4,217,ANN (top-3 MLP ens.),Genital thrush,-0.11150582364437178
+D8,4,217,ANN (top-3 MLP ens.),visual blurring,-0.09113925405100377
+D8,4,217,ANN (top-3 MLP ens.),Itching,0.0906361872296733
+D8,4,217,ANN (top-3 MLP ens.),Irritability,-0.08471377500437921
+D8,4,217,ANN (top-3 MLP ens.),delayed healing,-0.018678456652816124
+D8,4,217,ANN (top-3 MLP ens.),partial paresis,0.0628286124774437
+D8,4,217,ANN (top-3 MLP ens.),muscle stiffness,0.020898241842935865
+D8,4,217,ANN (top-3 MLP ens.),Alopecia,-0.005433344162083447
+D8,4,217,ANN (top-3 MLP ens.),Obesity,-0.034413352421769655
+D8,4,154,Random Forest,Age,0.018181324515763646
+D8,4,154,Random Forest,Gender,-0.11281522131761398
+D8,4,154,Random Forest,Polyuria,-0.2660725671786345
+D8,4,154,Random Forest,Polydipsia,0.1762217080339713
+D8,4,154,Random Forest,sudden weight loss,-0.04723414768388967
+D8,4,154,Random Forest,weakness,-0.01168348836482558
+D8,4,154,Random Forest,Polyphagia,-0.06661290931671457
+D8,4,154,Random Forest,Genital thrush,-0.04358010771021112
+D8,4,154,Random Forest,visual blurring,-0.021553826363090615
+D8,4,154,Random Forest,Itching,0.04334132981324375
+D8,4,154,Random Forest,Irritability,-0.023232247728730657
+D8,4,154,Random Forest,delayed healing,-0.00709355068034617
+D8,4,154,Random Forest,partial paresis,-0.034466452430819715
+D8,4,154,Random Forest,muscle stiffness,0.013359736247574864
+D8,4,154,Random Forest,Alopecia,0.033157988036650446
+D8,4,154,Random Forest,Obesity,0.002659146844764802
+D8,4,0,Random Forest,Age,0.014300996504228562
+D8,4,0,Random Forest,Gender,-0.1167439358035593
+D8,4,0,Random Forest,Polyuria,-0.259139147789778
+D8,4,0,Random Forest,Polydipsia,0.18178955437816965
+D8,4,0,Random Forest,sudden weight loss,-0.04560524738291467
+D8,4,0,Random Forest,weakness,0.010451355222829539
+D8,4,0,Random Forest,Polyphagia,-0.05635115825601981
+D8,4,0,Random Forest,Genital thrush,-0.050118803360127064
+D8,4,0,Random Forest,visual blurring,-0.028870340991445278
+D8,4,0,Random Forest,Itching,-0.03985950130753007
+D8,4,0,Random Forest,Irritability,-0.020506787739159846
+D8,4,0,Random Forest,delayed healing,0.015380793854433179
+D8,4,0,Random Forest,partial paresis,-0.03630749431223519
+D8,4,0,Random Forest,muscle stiffness,-0.01908706281358433
+D8,4,0,Random Forest,Alopecia,-0.02534718679748861
+D8,4,0,Random Forest,Obesity,-0.012758677368516078
+D8,4,198,Random Forest,Age,-0.005356111096035581
+D8,4,198,Random Forest,Gender,-0.11767343900768586
+D8,4,198,Random Forest,Polyuria,-0.2614960412477896
+D8,4,198,Random Forest,Polydipsia,0.18935425807323406
+D8,4,198,Random Forest,sudden weight loss,-0.04220597234546527
+D8,4,198,Random Forest,weakness,0.0076507490765731065
+D8,4,198,Random Forest,Polyphagia,0.06546603087856566
+D8,4,198,Random Forest,Genital thrush,-0.05293361092634062
+D8,4,198,Random Forest,visual blurring,0.02362705078973607
+D8,4,198,Random Forest,Itching,-0.04404938473091819
+D8,4,198,Random Forest,Irritability,-0.03315108568645957
+D8,4,198,Random Forest,delayed healing,0.011970875694810996
+D8,4,198,Random Forest,partial paresis,-0.03297873739018447
+D8,4,198,Random Forest,muscle stiffness,-0.0163529441590464
+D8,4,198,Random Forest,Alopecia,-0.02685255433516509
+D8,4,198,Random Forest,Obesity,0.010794083271090965
+D8,4,249,Random Forest,Age,0.02548863497131326
+D8,4,249,Random Forest,Gender,0.11478121612464369
+D8,4,249,Random Forest,Polyuria,-0.27038102021089544
+D8,4,249,Random Forest,Polydipsia,-0.1866204943904345
+D8,4,249,Random Forest,sudden weight loss,-0.04788692140082983
+D8,4,249,Random Forest,weakness,0.00776089577593493
+D8,4,249,Random Forest,Polyphagia,-0.07284522706157709
+D8,4,249,Random Forest,Genital thrush,-0.041117974044065315
+D8,4,249,Random Forest,visual blurring,0.022714126860309745
+D8,4,249,Random Forest,Itching,-0.034559553709651386
+D8,4,249,Random Forest,Irritability,-0.030502159786183043
+D8,4,249,Random Forest,delayed healing,0.011242304875766985
+D8,4,249,Random Forest,partial paresis,-0.03767199761038146
+D8,4,249,Random Forest,muscle stiffness,0.008797606156611543
+D8,4,249,Random Forest,Alopecia,-0.026461620502764772
+D8,4,249,Random Forest,Obesity,0.011552833293805872
+D8,4,217,Random Forest,Age,0.014794547219585306
+D8,4,217,Random Forest,Gender,0.10617844121196192
+D8,4,217,Random Forest,Polyuria,-0.2597727133104638
+D8,4,217,Random Forest,Polydipsia,-0.16824656528857823
+D8,4,217,Random Forest,sudden weight loss,-0.04587248252796899
+D8,4,217,Random Forest,weakness,-0.005252916500578908
+D8,4,217,Random Forest,Polyphagia,0.06563031034041672
+D8,4,217,Random Forest,Genital thrush,-0.04481053416354457
+D8,4,217,Random Forest,visual blurring,-0.026886160764152074
+D8,4,217,Random Forest,Itching,0.04078998703158985
+D8,4,217,Random Forest,Irritability,-0.03523619024783598
+D8,4,217,Random Forest,delayed healing,-0.01878762676304296
+D8,4,217,Random Forest,partial paresis,0.03337591372456853
+D8,4,217,Random Forest,muscle stiffness,0.014487610508839859
+D8,4,217,Random Forest,Alopecia,0.021795145702953062
+D8,4,217,Random Forest,Obesity,-0.001963842433838584
+D9,0,126,ANN (top-3 MLP ens.),Pregnancies,-0.04944631303295437
+D9,0,126,ANN (top-3 MLP ens.),Glucose,0.036997269347320665
+D9,0,126,ANN (top-3 MLP ens.),BloodPressure,-0.003994327901765686
+D9,0,126,ANN (top-3 MLP ens.),SkinThickness,0.0006726949306515204
+D9,0,126,ANN (top-3 MLP ens.),Insulin,0.025776046605950925
+D9,0,126,ANN (top-3 MLP ens.),BMI,0.2140172105992319
+D9,0,126,ANN (top-3 MLP ens.),Pedigree,-0.011401435959224418
+D9,0,126,ANN (top-3 MLP ens.),Age,0.033121091446357304
+D9,0,437,ANN (top-3 MLP ens.),Pregnancies,0.023135291539788227
+D9,0,437,ANN (top-3 MLP ens.),Glucose,0.39237581289295737
+D9,0,437,ANN (top-3 MLP ens.),BloodPressure,-0.011969581846757572
+D9,0,437,ANN (top-3 MLP ens.),SkinThickness,0.009796121918402657
+D9,0,437,ANN (top-3 MLP ens.),Insulin,-0.015106013701398184
+D9,0,437,ANN (top-3 MLP ens.),BMI,-0.05450842622145192
+D9,0,437,ANN (top-3 MLP ens.),Pedigree,-0.020762267780003896
+D9,0,437,ANN (top-3 MLP ens.),Age,-0.021309811828468778
+D9,0,54,ANN (top-3 MLP ens.),Pregnancies,0.1236895020642797
+D9,0,54,ANN (top-3 MLP ens.),Glucose,0.3858441578606087
+D9,0,54,ANN (top-3 MLP ens.),BloodPressure,-0.0029830555931735017
+D9,0,54,ANN (top-3 MLP ens.),SkinThickness,0.0003741387751161735
+D9,0,54,ANN (top-3 MLP ens.),Insulin,0.0003015766159446918
+D9,0,54,ANN (top-3 MLP ens.),BMI,0.03426633108833291
+D9,0,54,ANN (top-3 MLP ens.),Pedigree,0.1223741374073998
+D9,0,54,ANN (top-3 MLP ens.),Age,0.04934861775488364
+D9,0,414,ANN (top-3 MLP ens.),Pregnancies,-0.0857638129676926
+D9,0,414,ANN (top-3 MLP ens.),Glucose,0.05176950629587984
+D9,0,414,ANN (top-3 MLP ens.),BloodPressure,0.05964021141230075
+D9,0,414,ANN (top-3 MLP ens.),SkinThickness,0.004354303702594324
+D9,0,414,ANN (top-3 MLP ens.),Insulin,0.012469921598730251
+D9,0,414,ANN (top-3 MLP ens.),BMI,0.010481139679039039
+D9,0,414,ANN (top-3 MLP ens.),Pedigree,0.026280530008841525
+D9,0,414,ANN (top-3 MLP ens.),Age,-0.050658894178465974
+D9,0,228,ANN (top-3 MLP ens.),Pregnancies,0.0025176493454777227
+D9,0,228,ANN (top-3 MLP ens.),Glucose,0.381453608120857
+D9,0,228,ANN (top-3 MLP ens.),BloodPressure,-0.002053438587041331
+D9,0,228,ANN (top-3 MLP ens.),SkinThickness,0.024073903452327714
+D9,0,228,ANN (top-3 MLP ens.),Insulin,-0.0004349876872832974
+D9,0,228,ANN (top-3 MLP ens.),BMI,0.19918945780023095
+D9,0,228,ANN (top-3 MLP ens.),Pedigree,0.12255458053478052
+D9,0,228,ANN (top-3 MLP ens.),Age,0.0023578413201012396
+D9,0,126,Random Forest,Pregnancies,-0.032670055831702266
+D9,0,126,Random Forest,Glucose,0.01665453434010529
+D9,0,126,Random Forest,BloodPressure,-0.007237087059977021
+D9,0,126,Random Forest,SkinThickness,-0.01413844517379845
+D9,0,126,Random Forest,Insulin,0.07773155352002793
+D9,0,126,Random Forest,BMI,0.12550043117846924
+D9,0,126,Random Forest,Pedigree,-0.014710313212762454
+D9,0,126,Random Forest,Age,0.06717532555429324
+D9,0,437,Random Forest,Pregnancies,-0.009892766667236109
+D9,0,437,Random Forest,Glucose,0.2906553080355363
+D9,0,437,Random Forest,BloodPressure,-0.004674840124734079
+D9,0,437,Random Forest,SkinThickness,0.024544539622511352
+D9,0,437,Random Forest,Insulin,0.017950215320592166
+D9,0,437,Random Forest,BMI,0.008435218223727012
+D9,0,437,Random Forest,Pedigree,-0.022665546777967963
+D9,0,437,Random Forest,Age,-0.019515336800832096
+D9,0,54,Random Forest,Pregnancies,0.06684791793122843
+D9,0,54,Random Forest,Glucose,0.28647577866767154
+D9,0,54,Random Forest,BloodPressure,-0.005502954230796392
+D9,0,54,Random Forest,SkinThickness,0.04550947981093165
+D9,0,54,Random Forest,Insulin,0.06652521055999822
+D9,0,54,Random Forest,BMI,0.035969033690208506
+D9,0,54,Random Forest,Pedigree,0.09871180835385784
+D9,0,54,Random Forest,Age,0.06262912031158617
+D9,0,414,Random Forest,Pregnancies,-0.022186830063202868
+D9,0,414,Random Forest,Glucose,0.0257737678463915
+D9,0,414,Random Forest,BloodPressure,0.025630617691459027
+D9,0,414,Random Forest,SkinThickness,0.042434776289669206
+D9,0,414,Random Forest,Insulin,0.06650710585761814
+D9,0,414,Random Forest,BMI,0.01938516467180928
+D9,0,414,Random Forest,Pedigree,0.01802194595344627
+D9,0,414,Random Forest,Age,-0.07930760856382282
+D9,0,228,Random Forest,Pregnancies,-0.028210222789700482
+D9,0,228,Random Forest,Glucose,0.30092014657545635
+D9,0,228,Random Forest,BloodPressure,-0.011952695488979693
+D9,0,228,Random Forest,SkinThickness,0.05089100064735282
+D9,0,228,Random Forest,Insulin,0.05894428630566331
+D9,0,228,Random Forest,BMI,0.11438312984287571
+D9,0,228,Random Forest,Pedigree,0.09247926537245811
+D9,0,228,Random Forest,Age,0.04074121940780534
+D9,1,266,ANN (top-3 MLP ens.),Pregnancies,-0.07023669484735959
+D9,1,266,ANN (top-3 MLP ens.),Glucose,0.04210831296172379
+D9,1,266,ANN (top-3 MLP ens.),BloodPressure,0.035424091940230766
+D9,1,266,ANN (top-3 MLP ens.),SkinThickness,0.01039940805537837
+D9,1,266,ANN (top-3 MLP ens.),Insulin,3.9739023558756684e-05
+D9,1,266,ANN (top-3 MLP ens.),BMI,0.0370309356490018
+D9,1,266,ANN (top-3 MLP ens.),Pedigree,0.09750833355734315
+D9,1,266,ANN (top-3 MLP ens.),Age,-0.03711926869039784
+D9,1,699,ANN (top-3 MLP ens.),Pregnancies,-0.0030063210515135293
+D9,1,699,ANN (top-3 MLP ens.),Glucose,0.05872647708417832
+D9,1,699,ANN (top-3 MLP ens.),BloodPressure,-0.02202361298306062
+D9,1,699,ANN (top-3 MLP ens.),SkinThickness,0.004204736503871749
+D9,1,699,ANN (top-3 MLP ens.),Insulin,-0.012615528973214996
+D9,1,699,ANN (top-3 MLP ens.),BMI,0.19926009106872075
+D9,1,699,ANN (top-3 MLP ens.),Pedigree,0.07057919929400824
+D9,1,699,ANN (top-3 MLP ens.),Age,-0.04208102258611776
+D9,1,124,ANN (top-3 MLP ens.),Pregnancies,-0.07104720620651588
+D9,1,124,ANN (top-3 MLP ens.),Glucose,-0.11706205738350633
+D9,1,124,ANN (top-3 MLP ens.),BloodPressure,-0.04317510147246886
+D9,1,124,ANN (top-3 MLP ens.),SkinThickness,-0.003312734187966998
+D9,1,124,ANN (top-3 MLP ens.),Insulin,0.017681121738900556
+D9,1,124,ANN (top-3 MLP ens.),BMI,0.02007733262010704
+D9,1,124,ANN (top-3 MLP ens.),Pedigree,-0.026217328595330634
+D9,1,124,ANN (top-3 MLP ens.),Age,-0.05718706937983392
+D9,1,38,ANN (top-3 MLP ens.),Pregnancies,-0.03952767329102453
+D9,1,38,ANN (top-3 MLP ens.),Glucose,-0.3207194664662358
+D9,1,38,ANN (top-3 MLP ens.),BloodPressure,-0.025098956016414653
+D9,1,38,ANN (top-3 MLP ens.),SkinThickness,0.0032181258072863485
+D9,1,38,ANN (top-3 MLP ens.),Insulin,-0.003765110187145792
+D9,1,38,ANN (top-3 MLP ens.),BMI,0.18337895212022187
+D9,1,38,ANN (top-3 MLP ens.),Pedigree,-0.007202266948152721
+D9,1,38,ANN (top-3 MLP ens.),Age,-0.016368548738528943
+D9,1,387,ANN (top-3 MLP ens.),Pregnancies,0.1223230298693062
+D9,1,387,ANN (top-3 MLP ens.),Glucose,-0.12576770939250245
+D9,1,387,ANN (top-3 MLP ens.),BloodPressure,-0.03923338904670643
+D9,1,387,ANN (top-3 MLP ens.),SkinThickness,-0.00912999196668194
+D9,1,387,ANN (top-3 MLP ens.),Insulin,-0.0033871152451685122
+D9,1,387,ANN (top-3 MLP ens.),BMI,0.18534251185313436
+D9,1,387,ANN (top-3 MLP ens.),Pedigree,-0.06417173407351748
+D9,1,387,ANN (top-3 MLP ens.),Age,0.08234427654849487
+D9,1,266,Random Forest,Pregnancies,-0.024446665095368462
+D9,1,266,Random Forest,Glucose,0.026249802859144584
+D9,1,266,Random Forest,BloodPressure,0.0028637042337704365
+D9,1,266,Random Forest,SkinThickness,0.017541819015141267
+D9,1,266,Random Forest,Insulin,0.03147503586600569
+D9,1,266,Random Forest,BMI,0.05082971722494071
+D9,1,266,Random Forest,Pedigree,0.06376227129722911
+D9,1,266,Random Forest,Age,-0.04087494191922749
+D9,1,699,Random Forest,Pregnancies,-0.027876127595572977
+D9,1,699,Random Forest,Glucose,0.04632851886401194
+D9,1,699,Random Forest,BloodPressure,-0.008133404507794657
+D9,1,699,Random Forest,SkinThickness,0.018007912976070316
+D9,1,699,Random Forest,Insulin,0.023647071886806235
+D9,1,699,Random Forest,BMI,0.10769756440204865
+D9,1,699,Random Forest,Pedigree,0.05212140153271327
+D9,1,699,Random Forest,Age,-0.03380213646455231
+D9,1,124,Random Forest,Pregnancies,-0.031458795325830506
+D9,1,124,Random Forest,Glucose,-0.07952523104305782
+D9,1,124,Random Forest,BloodPressure,-0.0285943630061295
+D9,1,124,Random Forest,SkinThickness,-0.0014736512553897893
+D9,1,124,Random Forest,Insulin,0.03923353224693174
+D9,1,124,Random Forest,BMI,0.04242022651765281
+D9,1,124,Random Forest,Pedigree,-0.00773863993404606
+D9,1,124,Random Forest,Age,-0.07404153494144097
+D9,1,38,Random Forest,Pregnancies,-0.034460474890017745
+D9,1,38,Random Forest,Glucose,-0.21649552589855794
+D9,1,38,Random Forest,BloodPressure,-0.027029040034556147
+D9,1,38,Random Forest,SkinThickness,0.022578250217902145
+D9,1,38,Random Forest,Insulin,0.027565789751697056
+D9,1,38,Random Forest,BMI,0.08639510065738122
+D9,1,38,Random Forest,Pedigree,0.00692137180820772
+D9,1,38,Random Forest,Age,-0.020018069844357902
+D9,1,387,Random Forest,Pregnancies,0.084110693175356
+D9,1,387,Random Forest,Glucose,-0.10086462961705965
+D9,1,387,Random Forest,BloodPressure,-0.005651685313858261
+D9,1,387,Random Forest,SkinThickness,0.01847730627140465
+D9,1,387,Random Forest,Insulin,0.029379058681023668
+D9,1,387,Random Forest,BMI,0.09571270998260775
+D9,1,387,Random Forest,Pedigree,-0.061598706528017404
+D9,1,387,Random Forest,Age,0.059882350484746286
+D9,2,515,ANN (top-3 MLP ens.),Pregnancies,-0.016618075618527205
+D9,2,515,ANN (top-3 MLP ens.),Glucose,0.342388247219681
+D9,2,515,ANN (top-3 MLP ens.),BloodPressure,-0.013303255975428243
+D9,2,515,ANN (top-3 MLP ens.),SkinThickness,-0.006968807126225019
+D9,2,515,ANN (top-3 MLP ens.),Insulin,0.018765514013638542
+D9,2,515,ANN (top-3 MLP ens.),BMI,-0.056047932572509285
+D9,2,515,ANN (top-3 MLP ens.),Pedigree,-0.07808021098699196
+D9,2,515,ANN (top-3 MLP ens.),Age,-0.030857085292819064
+D9,2,243,ANN (top-3 MLP ens.),Pregnancies,0.044389812484786496
+D9,2,243,ANN (top-3 MLP ens.),Glucose,0.058601761116327866
+D9,2,243,ANN (top-3 MLP ens.),BloodPressure,0.007250012503135306
+D9,2,243,ANN (top-3 MLP ens.),SkinThickness,0.036598708871654693
+D9,2,243,ANN (top-3 MLP ens.),Insulin,0.021038393668383844
+D9,2,243,ANN (top-3 MLP ens.),BMI,-0.2106617591608378
+D9,2,243,ANN (top-3 MLP ens.),Pedigree,0.1774112719233252
+D9,2,243,ANN (top-3 MLP ens.),Age,0.014347733194020471
+D9,2,542,ANN (top-3 MLP ens.),Pregnancies,0.1428260737144896
+D9,2,542,ANN (top-3 MLP ens.),Glucose,-0.27683701804905053
+D9,2,542,ANN (top-3 MLP ens.),BloodPressure,-0.026608250929649017
+D9,2,542,ANN (top-3 MLP ens.),SkinThickness,-0.015125130358203436
+D9,2,542,ANN (top-3 MLP ens.),Insulin,0.004856934559694567
+D9,2,542,ANN (top-3 MLP ens.),BMI,0.03891166137397822
+D9,2,542,ANN (top-3 MLP ens.),Pedigree,0.1482249257500542
+D9,2,542,ANN (top-3 MLP ens.),Age,0.07170432668070725
+D9,2,167,ANN (top-3 MLP ens.),Pregnancies,0.028910005678083432
+D9,2,167,ANN (top-3 MLP ens.),Glucose,0.039147414795343644
+D9,2,167,ANN (top-3 MLP ens.),BloodPressure,0.013016838913578415
+D9,2,167,ANN (top-3 MLP ens.),SkinThickness,0.0026560205928354372
+D9,2,167,ANN (top-3 MLP ens.),Insulin,-0.010900944445050272
+D9,2,167,ANN (top-3 MLP ens.),BMI,-0.05193103741585488
+D9,2,167,ANN (top-3 MLP ens.),Pedigree,0.16847290275539062
+D9,2,167,ANN (top-3 MLP ens.),Age,0.04224715346047826
+D9,2,281,ANN (top-3 MLP ens.),Pregnancies,0.14438939752432955
+D9,2,281,ANN (top-3 MLP ens.),Glucose,0.04370459982685123
+D9,2,281,ANN (top-3 MLP ens.),BloodPressure,-0.023567464602764786
+D9,2,281,ANN (top-3 MLP ens.),SkinThickness,-0.004765075550160978
+D9,2,281,ANN (top-3 MLP ens.),Insulin,0.01568873134596628
+D9,2,281,ANN (top-3 MLP ens.),BMI,0.03679557662119961
+D9,2,281,ANN (top-3 MLP ens.),Pedigree,-0.041945614117566955
+D9,2,281,ANN (top-3 MLP ens.),Age,0.05072447828984298
+D9,2,515,Random Forest,Pregnancies,-0.022133756419210077
+D9,2,515,Random Forest,Glucose,0.2468289488776309
+D9,2,515,Random Forest,BloodPressure,-0.009320211609783392
+D9,2,515,Random Forest,SkinThickness,-0.039952526450756906
+D9,2,515,Random Forest,Insulin,-0.06556621543613052
+D9,2,515,Random Forest,BMI,-0.0016065866382459347
+D9,2,515,Random Forest,Pedigree,-0.05060645029109083
+D9,2,515,Random Forest,Age,-0.05608945565138372
+D9,2,243,Random Forest,Pregnancies,-9.556923838132631e-05
+D9,2,243,Random Forest,Glucose,0.026421493816855754
+D9,2,243,Random Forest,BloodPressure,-0.013053139024517994
+D9,2,243,Random Forest,SkinThickness,-0.0187035510828033
+D9,2,243,Random Forest,Insulin,0.0566071148270722
+D9,2,243,Random Forest,BMI,-0.19341127313005183
+D9,2,243,Random Forest,Pedigree,0.11644241518541468
+D9,2,243,Random Forest,Age,0.05372435231914093
+D9,2,542,Random Forest,Pregnancies,0.09536641668279078
+D9,2,542,Random Forest,Glucose,-0.1874309549502304
+D9,2,542,Random Forest,BloodPressure,-0.007298397170475421
+D9,2,542,Random Forest,SkinThickness,-0.016512331930152734
+D9,2,542,Random Forest,Insulin,0.03244256223839897
+D9,2,542,Random Forest,BMI,0.06391719198960086
+D9,2,542,Random Forest,Pedigree,0.10799075382649324
+D9,2,542,Random Forest,Age,0.08298200494359295
+D9,2,167,Random Forest,Pregnancies,-0.003805576895566901
+D9,2,167,Random Forest,Glucose,0.01621030759449443
+D9,2,167,Random Forest,BloodPressure,0.01184658165342704
+D9,2,167,Random Forest,SkinThickness,-0.0023812400344137095
+D9,2,167,Random Forest,Insulin,0.014456662815570337
+D9,2,167,Random Forest,BMI,0.011798733289861486
+D9,2,167,Random Forest,Pedigree,0.12157551987545864
+D9,2,167,Random Forest,Age,0.08282002153672383
+D9,2,281,Random Forest,Pregnancies,0.10607045098638859
+D9,2,281,Random Forest,Glucose,0.024220593869240657
+D9,2,281,Random Forest,BloodPressure,-0.016630792255785447
+D9,2,281,Random Forest,SkinThickness,-0.01082124448830959
+D9,2,281,Random Forest,Insulin,-0.07792775166731555
+D9,2,281,Random Forest,BMI,0.06633730458810826
+D9,2,281,Random Forest,Pedigree,-0.01389254514508887
+D9,2,281,Random Forest,Age,0.08552487793989724
+D9,3,211,ANN (top-3 MLP ens.),Pregnancies,-0.05664022305388947
+D9,3,211,ANN (top-3 MLP ens.),Glucose,0.4110227258778539
+D9,3,211,ANN (top-3 MLP ens.),BloodPressure,-0.01646829550584795
+D9,3,211,ANN (top-3 MLP ens.),SkinThickness,0.025741512862725545
+D9,3,211,ANN (top-3 MLP ens.),Insulin,0.0021108298500704223
+D9,3,211,ANN (top-3 MLP ens.),BMI,0.19379194924857768
+D9,3,211,ANN (top-3 MLP ens.),Pedigree,-0.04126723759035795
+D9,3,211,ANN (top-3 MLP ens.),Age,-0.053338979585735136
+D9,3,635,ANN (top-3 MLP ens.),Pregnancies,0.10397424806905792
+D9,3,635,ANN (top-3 MLP ens.),Glucose,-0.14496047990891323
+D9,3,635,ANN (top-3 MLP ens.),BloodPressure,0.020384586074976303
+D9,3,635,ANN (top-3 MLP ens.),SkinThickness,0.0030969757644871464
+D9,3,635,ANN (top-3 MLP ens.),Insulin,-0.003219112916704624
+D9,3,635,ANN (top-3 MLP ens.),BMI,-0.050724348003602863
+D9,3,635,ANN (top-3 MLP ens.),Pedigree,-0.002566297095948856
+D9,3,635,ANN (top-3 MLP ens.),Age,0.042844161078077155
+D9,3,406,ANN (top-3 MLP ens.),Pregnancies,0.04242756806128506
+D9,3,406,ANN (top-3 MLP ens.),Glucose,-0.1318263563515395
+D9,3,406,ANN (top-3 MLP ens.),BloodPressure,-0.030926360936560475
+D9,3,406,ANN (top-3 MLP ens.),SkinThickness,0.011032754460759884
+D9,3,406,ANN (top-3 MLP ens.),Insulin,-0.01632286840545944
+D9,3,406,ANN (top-3 MLP ens.),BMI,-0.04333523808679423
+D9,3,406,ANN (top-3 MLP ens.),Pedigree,-0.01728413043456556
+D9,3,406,ANN (top-3 MLP ens.),Age,0.07118851825204876
+D9,3,356,ANN (top-3 MLP ens.),Pregnancies,-0.05835909510389451
+D9,3,356,ANN (top-3 MLP ens.),Glucose,0.050072440038672755
+D9,3,356,ANN (top-3 MLP ens.),BloodPressure,0.011924685501836183
+D9,3,356,ANN (top-3 MLP ens.),SkinThickness,0.027935080258947885
+D9,3,356,ANN (top-3 MLP ens.),Insulin,0.021506365996706377
+D9,3,356,ANN (top-3 MLP ens.),BMI,0.03835747615698115
+D9,3,356,ANN (top-3 MLP ens.),Pedigree,0.07932507876546485
+D9,3,356,ANN (top-3 MLP ens.),Age,-0.0318531398424065
+D9,3,212,ANN (top-3 MLP ens.),Pregnancies,0.11075688501072198
+D9,3,212,ANN (top-3 MLP ens.),Glucose,0.3865312755334181
+D9,3,212,ANN (top-3 MLP ens.),BloodPressure,-0.008920285814741106
+D9,3,212,ANN (top-3 MLP ens.),SkinThickness,0.0006049445320111755
+D9,3,212,ANN (top-3 MLP ens.),Insulin,-0.02165674382618595
+D9,3,212,ANN (top-3 MLP ens.),BMI,0.028161052646450573
+D9,3,212,ANN (top-3 MLP ens.),Pedigree,-0.069269295672935
+D9,3,212,ANN (top-3 MLP ens.),Age,0.04149646466884543
+D9,3,211,Random Forest,Pregnancies,-0.018597485966377964
+D9,3,211,Random Forest,Glucose,0.33425443553099227
+D9,3,211,Random Forest,BloodPressure,0.014254757719066832
+D9,3,211,Random Forest,SkinThickness,0.05237074646398096
+D9,3,211,Random Forest,Insulin,0.004525244249587938
+D9,3,211,Random Forest,BMI,0.09472743726522798
+D9,3,211,Random Forest,Pedigree,-0.030027676730583555
+D9,3,211,Random Forest,Age,-0.061288308709077255
+D9,3,635,Random Forest,Pregnancies,0.07352760309916673
+D9,3,635,Random Forest,Glucose,-0.11602550671208163
+D9,3,635,Random Forest,BloodPressure,0.010556848475952263
+D9,3,635,Random Forest,SkinThickness,0.00448433157009747
+D9,3,635,Random Forest,Insulin,0.0028513432707007705
+D9,3,635,Random Forest,BMI,0.0006256828313552721
+D9,3,635,Random Forest,Pedigree,0.006638082279392727
+D9,3,635,Random Forest,Age,0.048735200843723264
+D9,3,406,Random Forest,Pregnancies,0.010788171196396468
+D9,3,406,Random Forest,Glucose,-0.10766898665554536
+D9,3,406,Random Forest,BloodPressure,-0.01410158646429455
+D9,3,406,Random Forest,SkinThickness,0.009128153795351333
+D9,3,406,Random Forest,Insulin,-0.002957155535627955
+D9,3,406,Random Forest,BMI,0.021012442645889924
+D9,3,406,Random Forest,Pedigree,0.000979450272625785
+D9,3,406,Random Forest,Age,0.06573931352361553
+D9,3,356,Random Forest,Pregnancies,-0.013282529533819615
+D9,3,356,Random Forest,Glucose,0.006440791828936869
+D9,3,356,Random Forest,BloodPressure,-0.004019005910050845
+D9,3,356,Random Forest,SkinThickness,0.05372945701238461
+D9,3,356,Random Forest,Insulin,0.0419990561053821
+D9,3,356,Random Forest,BMI,0.06384960666343827
+D9,3,356,Random Forest,Pedigree,0.05452362533174456
+D9,3,356,Random Forest,Age,-0.03612800001051976
+D9,3,212,Random Forest,Pregnancies,0.07287989286222635
+D9,3,212,Random Forest,Glucose,0.29564625992739013
+D9,3,212,Random Forest,BloodPressure,0.017497780414065352
+D9,3,212,Random Forest,SkinThickness,-0.00875970076759429
+D9,3,212,Random Forest,Insulin,-0.0017391906597326967
+D9,3,212,Random Forest,BMI,0.0609565692159235
+D9,3,212,Random Forest,Pedigree,-0.05822563306241382
+D9,3,212,Random Forest,Age,0.05859012407003696
+D9,4,549,ANN (top-3 MLP ens.),Pregnancies,0.017774807964794782
+D9,4,549,ANN (top-3 MLP ens.),Glucose,0.40315695887786207
+D9,4,549,ANN (top-3 MLP ens.),BloodPressure,0.028462945859832795
+D9,4,549,ANN (top-3 MLP ens.),SkinThickness,-0.0006078425069463295
+D9,4,549,ANN (top-3 MLP ens.),Insulin,0.001511191529062225
+D9,4,549,ANN (top-3 MLP ens.),BMI,-0.043379013051750896
+D9,4,549,ANN (top-3 MLP ens.),Pedigree,0.12221017509167495
+D9,4,549,ANN (top-3 MLP ens.),Age,0.0327763918865812
+D9,4,469,ANN (top-3 MLP ens.),Pregnancies,0.019792650242279386
+D9,4,469,ANN (top-3 MLP ens.),Glucose,0.41774013344801514
+D9,4,469,ANN (top-3 MLP ens.),BloodPressure,0.01959789838587736
+D9,4,469,ANN (top-3 MLP ens.),SkinThickness,0.017663515129012295
+D9,4,469,ANN (top-3 MLP ens.),Insulin,-0.00617669975605273
+D9,4,469,ANN (top-3 MLP ens.),BMI,0.18466714592293057
+D9,4,469,ANN (top-3 MLP ens.),Pedigree,-0.0027791454495332125
+D9,4,469,ANN (top-3 MLP ens.),Age,-0.02627521694669351
+D9,4,165,ANN (top-3 MLP ens.),Pregnancies,0.014382499768572043
+D9,4,165,ANN (top-3 MLP ens.),Glucose,-0.11690685340573423
+D9,4,165,ANN (top-3 MLP ens.),BloodPressure,-0.011375402753583053
+D9,4,165,ANN (top-3 MLP ens.),SkinThickness,-0.0009193486415075303
+D9,4,165,ANN (top-3 MLP ens.),Insulin,-0.007005297725348571
+D9,4,165,ANN (top-3 MLP ens.),BMI,-0.07195814345811641
+D9,4,165,ANN (top-3 MLP ens.),Pedigree,0.10209255505357603
+D9,4,165,ANN (top-3 MLP ens.),Age,0.050707055873578585
+D9,4,678,ANN (top-3 MLP ens.),Pregnancies,-0.043105477563575925
+D9,4,678,ANN (top-3 MLP ens.),Glucose,0.051621130671577795
+D9,4,678,ANN (top-3 MLP ens.),BloodPressure,-0.037525397719435194
+D9,4,678,ANN (top-3 MLP ens.),SkinThickness,-0.018746746576140404
+D9,4,678,ANN (top-3 MLP ens.),Insulin,0.0005449063614795527
+D9,4,678,ANN (top-3 MLP ens.),BMI,0.05027893008221202
+D9,4,678,ANN (top-3 MLP ens.),Pedigree,-0.06294345907130737
+D9,4,678,ANN (top-3 MLP ens.),Age,-0.03462338570378315
+D9,4,129,ANN (top-3 MLP ens.),Pregnancies,-0.05834124495001146
+D9,4,129,ANN (top-3 MLP ens.),Glucose,-0.1280832244301378
+D9,4,129,ANN (top-3 MLP ens.),BloodPressure,0.018180152087828815
+D9,4,129,ANN (top-3 MLP ens.),SkinThickness,-0.00756820889809117
+D9,4,129,ANN (top-3 MLP ens.),Insulin,0.00105535625957006
+D9,4,129,ANN (top-3 MLP ens.),BMI,-0.05132848229456438
+D9,4,129,ANN (top-3 MLP ens.),Pedigree,0.13161410271433052
+D9,4,129,ANN (top-3 MLP ens.),Age,0.08368950933912812
+D9,4,549,Random Forest,Pregnancies,-0.007639761008874506
+D9,4,549,Random Forest,Glucose,0.29905908339929826
+D9,4,549,Random Forest,BloodPressure,0.01975179286779972
+D9,4,549,Random Forest,SkinThickness,0.003868283334170789
+D9,4,549,Random Forest,Insulin,0.030155554547382155
+D9,4,549,Random Forest,BMI,0.0021368301599893435
+D9,4,549,Random Forest,Pedigree,0.08782193072943445
+D9,4,549,Random Forest,Age,0.07405195269477098
+D9,4,469,Random Forest,Pregnancies,-0.0016005052789809366
+D9,4,469,Random Forest,Glucose,0.29335638118855073
+D9,4,469,Random Forest,BloodPressure,0.00964910123720681
+D9,4,469,Random Forest,SkinThickness,0.046433655728765906
+D9,4,469,Random Forest,Insulin,0.04376968688736866
+D9,4,469,Random Forest,BMI,0.10568226213378794
+D9,4,469,Random Forest,Pedigree,0.010983809106002915
+D9,4,469,Random Forest,Age,-0.024990057717140676
+D9,4,165,Random Forest,Pregnancies,-0.0004749931781399139
+D9,4,165,Random Forest,Glucose,-0.10237005909032057
+D9,4,165,Random Forest,BloodPressure,-0.01357843100852412
+D9,4,165,Random Forest,SkinThickness,-0.033756397397877315
+D9,4,165,Random Forest,Insulin,0.04129374803349508
+D9,4,165,Random Forest,BMI,-0.010288906662334354
+D9,4,165,Random Forest,Pedigree,0.08953699244627639
+D9,4,165,Random Forest,Age,0.08837428694031704
+D9,4,678,Random Forest,Pregnancies,-0.028590932758316874
+D9,4,678,Random Forest,Glucose,0.03373421954420463
+D9,4,678,Random Forest,BloodPressure,-0.03506183259751729
+D9,4,678,Random Forest,SkinThickness,-0.017898012728182124
+D9,4,678,Random Forest,Insulin,0.026756993076157542
+D9,4,678,Random Forest,BMI,0.07323736858008494
+D9,4,678,Random Forest,Pedigree,-0.047350573680582896
+D9,4,678,Random Forest,Age,-0.044170568329094564
+D9,4,129,Random Forest,Pregnancies,-0.02137391874800193
+D9,4,129,Random Forest,Glucose,-0.09171658335515125
+D9,4,129,Random Forest,BloodPressure,0.031483897491005525
+D9,4,129,Random Forest,SkinThickness,-0.009417538194184413
+D9,4,129,Random Forest,Insulin,0.02835313089406612
+D9,4,129,Random Forest,BMI,0.0067683484782012126
+D9,4,129,Random Forest,Pedigree,0.09459479029611247
+D9,4,129,Random Forest,Age,0.0788862004426686
+D10,0,15,ANN (top-3 MLP ens.),Age,0.054619913957597875
+D10,0,15,ANN (top-3 MLP ens.),Gender,0.05820585469746687
+D10,0,15,ANN (top-3 MLP ens.),Family_Diabetes,0.15954690536008212
+D10,0,15,ANN (top-3 MLP ens.),highBP,-0.07104489132780697
+D10,0,15,ANN (top-3 MLP ens.),PhysicallyActive,0.055643179867371224
+D10,0,15,ANN (top-3 MLP ens.),BMI,-0.004279557268559102
+D10,0,15,ANN (top-3 MLP ens.),Smoking,-0.030490778059550097
+D10,0,15,ANN (top-3 MLP ens.),Alcohol,-0.017136331775052655
+D10,0,15,ANN (top-3 MLP ens.),Sleep,0.1345488696389122
+D10,0,15,ANN (top-3 MLP ens.),SoundSleep,0.05390817798740004
+D10,0,15,ANN (top-3 MLP ens.),RegularMedicine,-0.19588798345619746
+D10,0,15,ANN (top-3 MLP ens.),JunkFood,-0.05670366503703465
+D10,0,15,ANN (top-3 MLP ens.),Stress,-0.09002881461245088
+D10,0,15,ANN (top-3 MLP ens.),BPLevel,-0.10733689163978583
+D10,0,15,ANN (top-3 MLP ens.),Pregancies,-0.15989406104858223
+D10,0,15,ANN (top-3 MLP ens.),Pdiabetes,-0.14165499405398213
+D10,0,15,ANN (top-3 MLP ens.),UriationFreq,-0.01225084336050352
+D10,0,33,ANN (top-3 MLP ens.),Age,0.03434883672609174
+D10,0,33,ANN (top-3 MLP ens.),Gender,0.06654756627856423
+D10,0,33,ANN (top-3 MLP ens.),Family_Diabetes,-0.16495439003833715
+D10,0,33,ANN (top-3 MLP ens.),highBP,-0.06713504145063683
+D10,0,33,ANN (top-3 MLP ens.),PhysicallyActive,-0.016446722993240865
+D10,0,33,ANN (top-3 MLP ens.),BMI,0.01651982192578882
+D10,0,33,ANN (top-3 MLP ens.),Smoking,-0.05107406709927861
+D10,0,33,ANN (top-3 MLP ens.),Alcohol,0.018287724121170225
+D10,0,33,ANN (top-3 MLP ens.),Sleep,-0.06675581303090067
+D10,0,33,ANN (top-3 MLP ens.),SoundSleep,0.023577278909232904
+D10,0,33,ANN (top-3 MLP ens.),RegularMedicine,0.19775414225414373
+D10,0,33,ANN (top-3 MLP ens.),JunkFood,-0.0595064789443021
+D10,0,33,ANN (top-3 MLP ens.),Stress,-0.0829263332803662
+D10,0,33,ANN (top-3 MLP ens.),BPLevel,-0.10112632269810594
+D10,0,33,ANN (top-3 MLP ens.),Pregancies,-0.11545128324353655
+D10,0,33,ANN (top-3 MLP ens.),Pdiabetes,-0.15173124579644703
+D10,0,33,ANN (top-3 MLP ens.),UriationFreq,-0.007420984221631389
+D10,0,118,ANN (top-3 MLP ens.),Age,0.04436143043621171
+D10,0,118,ANN (top-3 MLP ens.),Gender,-0.08393630162682181
+D10,0,118,ANN (top-3 MLP ens.),Family_Diabetes,0.1544065867383869
+D10,0,118,ANN (top-3 MLP ens.),highBP,0.07054446639670688
+D10,0,118,ANN (top-3 MLP ens.),PhysicallyActive,-0.07491143277630707
+D10,0,118,ANN (top-3 MLP ens.),BMI,0.02139551406679023
+D10,0,118,ANN (top-3 MLP ens.),Smoking,-0.05757303340310592
+D10,0,118,ANN (top-3 MLP ens.),Alcohol,-0.015644870625177554
+D10,0,118,ANN (top-3 MLP ens.),Sleep,-0.017206794119362614
+D10,0,118,ANN (top-3 MLP ens.),SoundSleep,-0.025068887464015935
+D10,0,118,ANN (top-3 MLP ens.),RegularMedicine,-0.1995282144739895
+D10,0,118,ANN (top-3 MLP ens.),JunkFood,-0.05233957418750379
+D10,0,118,ANN (top-3 MLP ens.),Stress,0.024473621926912572
+D10,0,118,ANN (top-3 MLP ens.),BPLevel,0.11757770278410537
+D10,0,118,ANN (top-3 MLP ens.),Pregancies,-0.17149454120441818
+D10,0,118,ANN (top-3 MLP ens.),Pdiabetes,-0.12704779273422406
+D10,0,118,ANN (top-3 MLP ens.),UriationFreq,0.020370457710263478
+D10,0,216,ANN (top-3 MLP ens.),Age,-0.2355880197813901
+D10,0,216,ANN (top-3 MLP ens.),Gender,0.06531848938181942
+D10,0,216,ANN (top-3 MLP ens.),Family_Diabetes,-0.1652113698520888
+D10,0,216,ANN (top-3 MLP ens.),highBP,-0.07213670497089922
+D10,0,216,ANN (top-3 MLP ens.),PhysicallyActive,-0.07447968282267756
+D10,0,216,ANN (top-3 MLP ens.),BMI,-0.006828903328190154
+D10,0,216,ANN (top-3 MLP ens.),Smoking,-0.039355204050361074
+D10,0,216,ANN (top-3 MLP ens.),Alcohol,-0.001897545095632074
+D10,0,216,ANN (top-3 MLP ens.),Sleep,0.0587257191170816
+D10,0,216,ANN (top-3 MLP ens.),SoundSleep,0.024253114491371842
+D10,0,216,ANN (top-3 MLP ens.),RegularMedicine,0.2040862006806316
+D10,0,216,ANN (top-3 MLP ens.),JunkFood,-0.05882370748058073
+D10,0,216,ANN (top-3 MLP ens.),Stress,-0.10044507337430501
+D10,0,216,ANN (top-3 MLP ens.),BPLevel,-0.08363728504567498
+D10,0,216,ANN (top-3 MLP ens.),Pregancies,-0.1397099849035924
+D10,0,216,ANN (top-3 MLP ens.),Pdiabetes,-0.12005429370378361
+D10,0,216,ANN (top-3 MLP ens.),UriationFreq,-0.03367496977372507
+D10,0,222,ANN (top-3 MLP ens.),Age,0.05188410731233435
+D10,0,222,ANN (top-3 MLP ens.),Gender,0.06088033007174586
+D10,0,222,ANN (top-3 MLP ens.),Family_Diabetes,0.17777865082438252
+D10,0,222,ANN (top-3 MLP ens.),highBP,-0.07899337527621661
+D10,0,222,ANN (top-3 MLP ens.),PhysicallyActive,-0.07615913092803797
+D10,0,222,ANN (top-3 MLP ens.),BMI,-0.006188273502738625
+D10,0,222,ANN (top-3 MLP ens.),Smoking,-0.08302567597268631
+D10,0,222,ANN (top-3 MLP ens.),Alcohol,0.010814467090924073
+D10,0,222,ANN (top-3 MLP ens.),Sleep,0.024087266579728112
+D10,0,222,ANN (top-3 MLP ens.),SoundSleep,0.059391749429542395
+D10,0,222,ANN (top-3 MLP ens.),RegularMedicine,-0.17808450071587378
+D10,0,222,ANN (top-3 MLP ens.),JunkFood,-0.05988955072931618
+D10,0,222,ANN (top-3 MLP ens.),Stress,-0.06839307330082389
+D10,0,222,ANN (top-3 MLP ens.),BPLevel,-0.08808970216020197
+D10,0,222,ANN (top-3 MLP ens.),Pregancies,-0.1400116768992327
+D10,0,222,ANN (top-3 MLP ens.),Pdiabetes,-0.16883046399848864
+D10,0,222,ANN (top-3 MLP ens.),UriationFreq,-0.011778925551895813
+D10,0,15,Random Forest,Age,0.06010909439231
+D10,0,15,Random Forest,Gender,-0.0005594531679242144
+D10,0,15,Random Forest,Family_Diabetes,0.08571486751757507
+D10,0,15,Random Forest,highBP,-0.06834751792215965
+D10,0,15,Random Forest,PhysicallyActive,-0.005783681928245524
+D10,0,15,Random Forest,BMI,-0.005699801132802501
+D10,0,15,Random Forest,Smoking,-0.00835076681310626
+D10,0,15,Random Forest,Alcohol,-0.02176917091013946
+D10,0,15,Random Forest,Sleep,0.04850853942024106
+D10,0,15,Random Forest,SoundSleep,0.040227234378741906
+D10,0,15,Random Forest,RegularMedicine,-0.14587406149078652
+D10,0,15,Random Forest,JunkFood,-0.015062191623456452
+D10,0,15,Random Forest,Stress,-0.06582145178871467
+D10,0,15,Random Forest,BPLevel,-0.1385110793402616
+D10,0,15,Random Forest,Pregancies,-0.05996071104216436
+D10,0,15,Random Forest,Pdiabetes,-0.10073584026928131
+D10,0,15,Random Forest,UriationFreq,-0.0009617739664519102
+D10,0,33,Random Forest,Age,0.04639534370259613
+D10,0,33,Random Forest,Gender,0.007419853463512875
+D10,0,33,Random Forest,Family_Diabetes,-0.09677461281897548
+D10,0,33,Random Forest,highBP,-0.05395909738835589
+D10,0,33,Random Forest,PhysicallyActive,-0.0008044364853139263
+D10,0,33,Random Forest,BMI,0.02949348088078284
+D10,0,33,Random Forest,Smoking,-0.02096462431002694
+D10,0,33,Random Forest,Alcohol,0.007648000426069325
+D10,0,33,Random Forest,Sleep,-0.009706205604491279
+D10,0,33,Random Forest,SoundSleep,0.012889134226080722
+D10,0,33,Random Forest,RegularMedicine,0.1354503965378458
+D10,0,33,Random Forest,JunkFood,-0.024235962315756768
+D10,0,33,Random Forest,Stress,-0.06351653339340195
+D10,0,33,Random Forest,BPLevel,-0.1352441381710442
+D10,0,33,Random Forest,Pregancies,-0.04206469613227282
+D10,0,33,Random Forest,Pdiabetes,-0.10429957225305206
+D10,0,33,Random Forest,UriationFreq,-0.0022186968579735464
+D10,0,118,Random Forest,Age,0.05948435710591923
+D10,0,118,Random Forest,Gender,-0.022900729949013376
+D10,0,118,Random Forest,Family_Diabetes,0.08265529775586604
+D10,0,118,Random Forest,highBP,0.0634976780949308
+D10,0,118,Random Forest,PhysicallyActive,-0.03216675505886109
+D10,0,118,Random Forest,BMI,0.022652539478479738
+D10,0,118,Random Forest,Smoking,-0.026105359038797134
+D10,0,118,Random Forest,Alcohol,-0.024358402598689113
+D10,0,118,Random Forest,Sleep,-0.026756555049692037
+D10,0,118,Random Forest,SoundSleep,-0.01618643989980709
+D10,0,118,Random Forest,RegularMedicine,-0.1422802859943774
+D10,0,118,Random Forest,JunkFood,-0.02990398238989665
+D10,0,118,Random Forest,Stress,0.02870314838461312
+D10,0,118,Random Forest,BPLevel,0.14717653283593812
+D10,0,118,Random Forest,Pregancies,-0.07242344498595997
+D10,0,118,Random Forest,Pdiabetes,-0.0835783365087569
+D10,0,118,Random Forest,UriationFreq,0.004855526629822381
+D10,0,216,Random Forest,Age,-0.22203317440635612
+D10,0,216,Random Forest,Gender,0.007562698747586984
+D10,0,216,Random Forest,Family_Diabetes,-0.09077535354490122
+D10,0,216,Random Forest,highBP,-0.06847722854124041
+D10,0,216,Random Forest,PhysicallyActive,-0.03068031590218834
+D10,0,216,Random Forest,BMI,-0.015988746325630136
+D10,0,216,Random Forest,Smoking,-0.010298971963095337
+D10,0,216,Random Forest,Alcohol,0.0021126772480301965
+D10,0,216,Random Forest,Sleep,0.02917747549028526
+D10,0,216,Random Forest,SoundSleep,0.034898205851570815
+D10,0,216,Random Forest,RegularMedicine,0.14144760375087317
+D10,0,216,Random Forest,JunkFood,-0.025419567670947933
+D10,0,216,Random Forest,Stress,-0.06934884629185362
+D10,0,216,Random Forest,BPLevel,-0.12487383910025429
+D10,0,216,Random Forest,Pregancies,-0.06160718177060068
+D10,0,216,Random Forest,Pdiabetes,-0.0910810682354668
+D10,0,216,Random Forest,UriationFreq,-0.002645698639223164
+D10,0,222,Random Forest,Age,0.05371388676305396
+D10,0,222,Random Forest,Gender,0.007740719946992113
+D10,0,222,Random Forest,Family_Diabetes,0.09634973958904046
+D10,0,222,Random Forest,highBP,-0.0790278836664613
+D10,0,222,Random Forest,PhysicallyActive,-0.03494905089579552
+D10,0,222,Random Forest,BMI,-0.007844348824048256
+D10,0,222,Random Forest,Smoking,-0.04160162152910852
+D10,0,222,Random Forest,Alcohol,-0.00026739526365234976
+D10,0,222,Random Forest,Sleep,0.002265546435596231
+D10,0,222,Random Forest,SoundSleep,0.055323335962675114
+D10,0,222,Random Forest,RegularMedicine,-0.12116875556640408
+D10,0,222,Random Forest,JunkFood,-0.02942476929728804
+D10,0,222,Random Forest,Stress,-0.047728482941740036
+D10,0,222,Random Forest,BPLevel,-0.1269605435842843
+D10,0,222,Random Forest,Pregancies,-0.06667250273458851
+D10,0,222,Random Forest,Pdiabetes,-0.07243585620938113
+D10,0,222,Random Forest,UriationFreq,0.004555311184637823
+D10,1,95,ANN (top-3 MLP ens.),Age,0.05222039859439958
+D10,1,95,ANN (top-3 MLP ens.),Gender,-0.062097617663605865
+D10,1,95,ANN (top-3 MLP ens.),Family_Diabetes,0.1150716275095002
+D10,1,95,ANN (top-3 MLP ens.),highBP,-0.03147727411936899
+D10,1,95,ANN (top-3 MLP ens.),PhysicallyActive,-0.06314719312145634
+D10,1,95,ANN (top-3 MLP ens.),BMI,-0.0038785626155019696
+D10,1,95,ANN (top-3 MLP ens.),Smoking,-0.022244847229329394
+D10,1,95,ANN (top-3 MLP ens.),Alcohol,-0.015463988903478606
+D10,1,95,ANN (top-3 MLP ens.),Sleep,-0.016436559165572656
+D10,1,95,ANN (top-3 MLP ens.),SoundSleep,0.02149095922312214
+D10,1,95,ANN (top-3 MLP ens.),RegularMedicine,-0.23816752014946574
+D10,1,95,ANN (top-3 MLP ens.),JunkFood,0.011018548801615078
+D10,1,95,ANN (top-3 MLP ens.),Stress,0.014495331744837962
+D10,1,95,ANN (top-3 MLP ens.),BPLevel,-0.10321574036160679
+D10,1,95,ANN (top-3 MLP ens.),Pregancies,0.059573066075615154
+D10,1,95,ANN (top-3 MLP ens.),Pdiabetes,0.22569159895793448
+D10,1,95,ANN (top-3 MLP ens.),UriationFreq,0.04943475722059682
+D10,1,218,ANN (top-3 MLP ens.),Age,-0.227893006719581
+D10,1,218,ANN (top-3 MLP ens.),Gender,0.08252622805979799
+D10,1,218,ANN (top-3 MLP ens.),Family_Diabetes,0.10912467515494022
+D10,1,218,ANN (top-3 MLP ens.),highBP,-0.054400438969438275
+D10,1,218,ANN (top-3 MLP ens.),PhysicallyActive,-0.020079778898503573
+D10,1,218,ANN (top-3 MLP ens.),BMI,-0.009070514292275044
+D10,1,218,ANN (top-3 MLP ens.),Smoking,-0.0075702557691239535
+D10,1,218,ANN (top-3 MLP ens.),Alcohol,-0.01822660071436215
+D10,1,218,ANN (top-3 MLP ens.),Sleep,0.003765800113081327
+D10,1,218,ANN (top-3 MLP ens.),SoundSleep,0.017254898038226267
+D10,1,218,ANN (top-3 MLP ens.),RegularMedicine,-0.2410349490527068
+D10,1,218,ANN (top-3 MLP ens.),JunkFood,0.004622122409672762
+D10,1,218,ANN (top-3 MLP ens.),Stress,-0.06646886298646972
+D10,1,218,ANN (top-3 MLP ens.),BPLevel,-0.09759670243877655
+D10,1,218,ANN (top-3 MLP ens.),Pregancies,-0.06388066206848202
+D10,1,218,ANN (top-3 MLP ens.),Pdiabetes,-0.23391627876814364
+D10,1,218,ANN (top-3 MLP ens.),UriationFreq,0.03098178148341869
+D10,1,97,ANN (top-3 MLP ens.),Age,0.041806007181214196
+D10,1,97,ANN (top-3 MLP ens.),Gender,-0.08369628452317689
+D10,1,97,ANN (top-3 MLP ens.),Family_Diabetes,0.11581155084914425
+D10,1,97,ANN (top-3 MLP ens.),highBP,-0.04521845535376769
+D10,1,97,ANN (top-3 MLP ens.),PhysicallyActive,-0.07040414071442909
+D10,1,97,ANN (top-3 MLP ens.),BMI,0.00448908746686513
+D10,1,97,ANN (top-3 MLP ens.),Smoking,-0.007049945822902572
+D10,1,97,ANN (top-3 MLP ens.),Alcohol,-0.006697991863966442
+D10,1,97,ANN (top-3 MLP ens.),Sleep,0.014053887178198205
+D10,1,97,ANN (top-3 MLP ens.),SoundSleep,-0.058402067605199275
+D10,1,97,ANN (top-3 MLP ens.),RegularMedicine,0.23001936201445433
+D10,1,97,ANN (top-3 MLP ens.),JunkFood,-0.015541550560622392
+D10,1,97,ANN (top-3 MLP ens.),Stress,0.029623170299757896
+D10,1,97,ANN (top-3 MLP ens.),BPLevel,0.11393882927669022
+D10,1,97,ANN (top-3 MLP ens.),Pregancies,-0.06098310695594413
+D10,1,97,ANN (top-3 MLP ens.),Pdiabetes,-0.24256536594328784
+D10,1,97,ANN (top-3 MLP ens.),UriationFreq,-0.03302904340695712
+D10,1,273,ANN (top-3 MLP ens.),Age,-0.22553448965252637
+D10,1,273,ANN (top-3 MLP ens.),Gender,-0.06253233562387432
+D10,1,273,ANN (top-3 MLP ens.),Family_Diabetes,-0.11193019350724923
+D10,1,273,ANN (top-3 MLP ens.),highBP,-0.03865834639604825
+D10,1,273,ANN (top-3 MLP ens.),PhysicallyActive,-0.08123931001185836
+D10,1,273,ANN (top-3 MLP ens.),BMI,-0.020308931020705318
+D10,1,273,ANN (top-3 MLP ens.),Smoking,-0.020018018023170756
+D10,1,273,ANN (top-3 MLP ens.),Alcohol,-0.03303593132194584
+D10,1,273,ANN (top-3 MLP ens.),Sleep,0.0008586692070008715
+D10,1,273,ANN (top-3 MLP ens.),SoundSleep,0.09722377138312442
+D10,1,273,ANN (top-3 MLP ens.),RegularMedicine,-0.2506567450862761
+D10,1,273,ANN (top-3 MLP ens.),JunkFood,-0.02870403370028999
+D10,1,273,ANN (top-3 MLP ens.),Stress,0.07416302815165918
+D10,1,273,ANN (top-3 MLP ens.),BPLevel,-0.09547110536510313
+D10,1,273,ANN (top-3 MLP ens.),Pregancies,0.06271545627991708
+D10,1,273,ANN (top-3 MLP ens.),Pdiabetes,-0.21600279517029505
+D10,1,273,ANN (top-3 MLP ens.),UriationFreq,0.02163467142432629
+D10,1,221,ANN (top-3 MLP ens.),Age,0.046624941747205904
+D10,1,221,ANN (top-3 MLP ens.),Gender,0.0794433485021104
+D10,1,221,ANN (top-3 MLP ens.),Family_Diabetes,0.11612272727659818
+D10,1,221,ANN (top-3 MLP ens.),highBP,0.02441552653589874
+D10,1,221,ANN (top-3 MLP ens.),PhysicallyActive,-0.07463470795403393
+D10,1,221,ANN (top-3 MLP ens.),BMI,0.008029950269355535
+D10,1,221,ANN (top-3 MLP ens.),Smoking,-0.007330577806864796
+D10,1,221,ANN (top-3 MLP ens.),Alcohol,-0.05321458264307267
+D10,1,221,ANN (top-3 MLP ens.),Sleep,0.0002898212335072382
+D10,1,221,ANN (top-3 MLP ens.),SoundSleep,0.0394220078983503
+D10,1,221,ANN (top-3 MLP ens.),RegularMedicine,0.25459769972260676
+D10,1,221,ANN (top-3 MLP ens.),JunkFood,0.0494699450319089
+D10,1,221,ANN (top-3 MLP ens.),Stress,-0.0871327674658658
+D10,1,221,ANN (top-3 MLP ens.),BPLevel,-0.09668691141080296
+D10,1,221,ANN (top-3 MLP ens.),Pregancies,-0.0471468535326755
+D10,1,221,ANN (top-3 MLP ens.),Pdiabetes,-0.2460063989101893
+D10,1,221,ANN (top-3 MLP ens.),UriationFreq,0.0335289889387245
+D10,1,95,Random Forest,Age,0.04658971014602415
+D10,1,95,Random Forest,Gender,-0.0035184648608633383
+D10,1,95,Random Forest,Family_Diabetes,0.052944583886090295
+D10,1,95,Random Forest,highBP,-0.0542015163729157
+D10,1,95,Random Forest,PhysicallyActive,-0.04267304896706256
+D10,1,95,Random Forest,BMI,-0.02122005986698874
+D10,1,95,Random Forest,Smoking,-0.018410386710994483
+D10,1,95,Random Forest,Alcohol,-0.023757071531391925
+D10,1,95,Random Forest,Sleep,-0.007012759782709154
+D10,1,95,Random Forest,SoundSleep,0.013753253908160498
+D10,1,95,Random Forest,RegularMedicine,-0.17511086282459704
+D10,1,95,Random Forest,JunkFood,0.006728888377500824
+D10,1,95,Random Forest,Stress,0.021953289695913345
+D10,1,95,Random Forest,BPLevel,-0.10354174334724785
+D10,1,95,Random Forest,Pregancies,0.03140111588205867
+D10,1,95,Random Forest,Pdiabetes,0.0743622157119372
+D10,1,95,Random Forest,UriationFreq,0.0250904995109791
+D10,1,218,Random Forest,Age,-0.24475900840098086
+D10,1,218,Random Forest,Gender,0.02380885899472704
+D10,1,218,Random Forest,Family_Diabetes,0.043820927180919435
+D10,1,218,Random Forest,highBP,-0.07463806164099374
+D10,1,218,Random Forest,PhysicallyActive,-0.0006649452324930793
+D10,1,218,Random Forest,BMI,0.015258037809455846
+D10,1,218,Random Forest,Smoking,-0.0019542427091767435
+D10,1,218,Random Forest,Alcohol,-0.03138069146243025
+D10,1,218,Random Forest,Sleep,0.022358448254748593
+D10,1,218,Random Forest,SoundSleep,0.004635699891566579
+D10,1,218,Random Forest,RegularMedicine,-0.17110389376868276
+D10,1,218,Random Forest,JunkFood,-0.0061703829369218035
+D10,1,218,Random Forest,Stress,-0.050486224535677554
+D10,1,218,Random Forest,BPLevel,-0.10220146696595299
+D10,1,218,Random Forest,Pregancies,-0.03276379174388509
+D10,1,218,Random Forest,Pdiabetes,-0.05183512303114658
+D10,1,218,Random Forest,UriationFreq,0.016013078529375266
+D10,1,97,Random Forest,Age,0.09641859045075586
+D10,1,97,Random Forest,Gender,-0.026787297910039372
+D10,1,97,Random Forest,Family_Diabetes,0.04651945535526829
+D10,1,97,Random Forest,highBP,-0.06022138960596227
+D10,1,97,Random Forest,PhysicallyActive,-0.04426131429189088
+D10,1,97,Random Forest,BMI,0.00037401270023145936
+D10,1,97,Random Forest,Smoking,-0.01155038170420995
+D10,1,97,Random Forest,Alcohol,-0.015805732490258368
+D10,1,97,Random Forest,Sleep,-0.01706218341945626
+D10,1,97,Random Forest,SoundSleep,-0.020625891862677666
+D10,1,97,Random Forest,RegularMedicine,0.16798618577549934
+D10,1,97,Random Forest,JunkFood,-0.0010479570519376696
+D10,1,97,Random Forest,Stress,0.024070682837902885
+D10,1,97,Random Forest,BPLevel,0.11047827665734387
+D10,1,97,Random Forest,Pregancies,-0.03620834793755765
+D10,1,97,Random Forest,Pdiabetes,-0.08492988431055898
+D10,1,97,Random Forest,UriationFreq,-0.0019524793240962561
+D10,1,273,Random Forest,Age,-0.23598328623958062
+D10,1,273,Random Forest,Gender,-0.008504908225366663
+D10,1,273,Random Forest,Family_Diabetes,-0.048862250216250014
+D10,1,273,Random Forest,highBP,-0.060647910541217105
+D10,1,273,Random Forest,PhysicallyActive,-0.04628728652257493
+D10,1,273,Random Forest,BMI,0.00657219068944462
+D10,1,273,Random Forest,Smoking,-0.019668497637050045
+D10,1,273,Random Forest,Alcohol,-0.017226713772312736
+D10,1,273,Random Forest,Sleep,0.01712000390709945
+D10,1,273,Random Forest,SoundSleep,0.06440158984491764
+D10,1,273,Random Forest,RegularMedicine,-0.18713239072411736
+D10,1,273,Random Forest,JunkFood,-0.010827373087812358
+D10,1,273,Random Forest,Stress,0.022294860491342293
+D10,1,273,Random Forest,BPLevel,-0.10142402862218337
+D10,1,273,Random Forest,Pregancies,0.0348905828151199
+D10,1,273,Random Forest,Pdiabetes,-0.07232647509134965
+D10,1,273,Random Forest,UriationFreq,0.021678318206660906
+D10,1,221,Random Forest,Age,0.07898183549560077
+D10,1,221,Random Forest,Gender,0.02255012162044692
+D10,1,221,Random Forest,Family_Diabetes,0.046682202172862584
+D10,1,221,Random Forest,highBP,0.04645800284262758
+D10,1,221,Random Forest,PhysicallyActive,-0.040785982857916445
+D10,1,221,Random Forest,BMI,0.0027422622703642046
+D10,1,221,Random Forest,Smoking,-0.008549629576702607
+D10,1,221,Random Forest,Alcohol,-0.04399548715634996
+D10,1,221,Random Forest,Sleep,0.013762552299467254
+D10,1,221,Random Forest,SoundSleep,0.028805800627646764
+D10,1,221,Random Forest,RegularMedicine,0.1880288298918074
+D10,1,221,Random Forest,JunkFood,0.02043861288290496
+D10,1,221,Random Forest,Stress,-0.06578699156247743
+D10,1,221,Random Forest,BPLevel,-0.09209779116133532
+D10,1,221,Random Forest,Pregancies,-0.026906350045719972
+D10,1,221,Random Forest,Pdiabetes,-0.12080730464476186
+D10,1,221,Random Forest,UriationFreq,0.014317680619904061
+D10,2,91,ANN (top-3 MLP ens.),Age,0.09142481026269308
+D10,2,91,ANN (top-3 MLP ens.),Gender,-0.050094804193025415
+D10,2,91,ANN (top-3 MLP ens.),Family_Diabetes,-0.1130505260704545
+D10,2,91,ANN (top-3 MLP ens.),highBP,-0.01589235294272348
+D10,2,91,ANN (top-3 MLP ens.),PhysicallyActive,-0.036620741859605746
+D10,2,91,ANN (top-3 MLP ens.),BMI,0.0065061753085428635
+D10,2,91,ANN (top-3 MLP ens.),Smoking,-0.04484559691926105
+D10,2,91,ANN (top-3 MLP ens.),Alcohol,-0.06569985176431851
+D10,2,91,ANN (top-3 MLP ens.),Sleep,-0.013965412378582174
+D10,2,91,ANN (top-3 MLP ens.),SoundSleep,0.1032169090699085
+D10,2,91,ANN (top-3 MLP ens.),RegularMedicine,-0.3369707288022238
+D10,2,91,ANN (top-3 MLP ens.),JunkFood,-0.03804734457382641
+D10,2,91,ANN (top-3 MLP ens.),Stress,0.12243626147834151
+D10,2,91,ANN (top-3 MLP ens.),BPLevel,-0.10502753570130664
+D10,2,91,ANN (top-3 MLP ens.),Pregancies,0.13540017286675332
+D10,2,91,ANN (top-3 MLP ens.),Pdiabetes,0.3067841108649138
+D10,2,91,ANN (top-3 MLP ens.),UriationFreq,0.04006689276408139
+D10,2,117,ANN (top-3 MLP ens.),Age,0.07304910426332382
+D10,2,117,ANN (top-3 MLP ens.),Gender,0.0545792484601845
+D10,2,117,ANN (top-3 MLP ens.),Family_Diabetes,0.12441192879143069
+D10,2,117,ANN (top-3 MLP ens.),highBP,-0.01187250918793122
+D10,2,117,ANN (top-3 MLP ens.),PhysicallyActive,-0.025141136957720734
+D10,2,117,ANN (top-3 MLP ens.),BMI,0.013718837376245043
+D10,2,117,ANN (top-3 MLP ens.),Smoking,-0.043123535799898985
+D10,2,117,ANN (top-3 MLP ens.),Alcohol,-0.042670654295485
+D10,2,117,ANN (top-3 MLP ens.),Sleep,0.020046080113394982
+D10,2,117,ANN (top-3 MLP ens.),SoundSleep,-0.0862637097195253
+D10,2,117,ANN (top-3 MLP ens.),RegularMedicine,0.3512080014381894
+D10,2,117,ANN (top-3 MLP ens.),JunkFood,-0.05347221559459725
+D10,2,117,ANN (top-3 MLP ens.),Stress,-0.08643505675719425
+D10,2,117,ANN (top-3 MLP ens.),BPLevel,-0.13628468613623448
+D10,2,117,ANN (top-3 MLP ens.),Pregancies,-0.13342661758393087
+D10,2,117,ANN (top-3 MLP ens.),Pdiabetes,-0.30115629250715376
+D10,2,117,ANN (top-3 MLP ens.),UriationFreq,0.02682347485375257
+D10,2,109,ANN (top-3 MLP ens.),Age,0.043509669853559294
+D10,2,109,ANN (top-3 MLP ens.),Gender,0.05628098694490773
+D10,2,109,ANN (top-3 MLP ens.),Family_Diabetes,-0.1349647821063915
+D10,2,109,ANN (top-3 MLP ens.),highBP,-0.004351934286211134
+D10,2,109,ANN (top-3 MLP ens.),PhysicallyActive,-0.0328630927226665
+D10,2,109,ANN (top-3 MLP ens.),BMI,-0.003974518099529857
+D10,2,109,ANN (top-3 MLP ens.),Smoking,-0.0268598395835106
+D10,2,109,ANN (top-3 MLP ens.),Alcohol,0.03862501097423416
+D10,2,109,ANN (top-3 MLP ens.),Sleep,0.020025603836494526
+D10,2,109,ANN (top-3 MLP ens.),SoundSleep,-0.0020028423000966623
+D10,2,109,ANN (top-3 MLP ens.),RegularMedicine,0.34171007501826417
+D10,2,109,ANN (top-3 MLP ens.),JunkFood,-0.04753269413561487
+D10,2,109,ANN (top-3 MLP ens.),Stress,-0.07175035308930404
+D10,2,109,ANN (top-3 MLP ens.),BPLevel,0.1426913828179943
+D10,2,109,ANN (top-3 MLP ens.),Pregancies,-0.13848310449658302
+D10,2,109,ANN (top-3 MLP ens.),Pdiabetes,-0.346100487922563
+D10,2,109,ANN (top-3 MLP ens.),UriationFreq,0.03103026392591981
+D10,2,69,ANN (top-3 MLP ens.),Age,0.3429028754590468
+D10,2,69,ANN (top-3 MLP ens.),Gender,0.06889625902091207
+D10,2,69,ANN (top-3 MLP ens.),Family_Diabetes,-0.13067202816508808
+D10,2,69,ANN (top-3 MLP ens.),highBP,-0.020819975168249353
+D10,2,69,ANN (top-3 MLP ens.),PhysicallyActive,-0.03816398905748816
+D10,2,69,ANN (top-3 MLP ens.),BMI,-0.01054305312820478
+D10,2,69,ANN (top-3 MLP ens.),Smoking,-0.05745642504995681
+D10,2,69,ANN (top-3 MLP ens.),Alcohol,-0.04947276976346346
+D10,2,69,ANN (top-3 MLP ens.),Sleep,0.008215707383291176
+D10,2,69,ANN (top-3 MLP ens.),SoundSleep,0.014545341137028867
+D10,2,69,ANN (top-3 MLP ens.),RegularMedicine,-0.35139609613783274
+D10,2,69,ANN (top-3 MLP ens.),JunkFood,-0.05327571816332565
+D10,2,69,ANN (top-3 MLP ens.),Stress,-0.08206754390407214
+D10,2,69,ANN (top-3 MLP ens.),BPLevel,-0.10182275850985394
+D10,2,69,ANN (top-3 MLP ens.),Pregancies,-0.13561069361381
+D10,2,69,ANN (top-3 MLP ens.),Pdiabetes,-0.3677322512015882
+D10,2,69,ANN (top-3 MLP ens.),UriationFreq,-0.023463973978620437
+D10,2,223,ANN (top-3 MLP ens.),Age,0.07604414724392511
+D10,2,223,ANN (top-3 MLP ens.),Gender,0.06591850159095104
+D10,2,223,ANN (top-3 MLP ens.),Family_Diabetes,0.1333276909666869
+D10,2,223,ANN (top-3 MLP ens.),highBP,0.00552907137234925
+D10,2,223,ANN (top-3 MLP ens.),PhysicallyActive,0.07174048038394615
+D10,2,223,ANN (top-3 MLP ens.),BMI,-0.005597515351890862
+D10,2,223,ANN (top-3 MLP ens.),Smoking,-0.06308089427222253
+D10,2,223,ANN (top-3 MLP ens.),Alcohol,0.04539266146833088
+D10,2,223,ANN (top-3 MLP ens.),Sleep,-0.041042020988868375
+D10,2,223,ANN (top-3 MLP ens.),SoundSleep,0.08074614364329251
+D10,2,223,ANN (top-3 MLP ens.),RegularMedicine,-0.3660634800239674
+D10,2,223,ANN (top-3 MLP ens.),JunkFood,-0.048190916342204154
+D10,2,223,ANN (top-3 MLP ens.),Stress,-0.08416419741879505
+D10,2,223,ANN (top-3 MLP ens.),BPLevel,0.14448450091101375
+D10,2,223,ANN (top-3 MLP ens.),Pregancies,-0.129346703306572
+D10,2,223,ANN (top-3 MLP ens.),Pdiabetes,-0.3355210024412515
+D10,2,223,ANN (top-3 MLP ens.),UriationFreq,0.03322996581946594
+D10,2,91,Random Forest,Age,0.0741562191028589
+D10,2,91,Random Forest,Gender,-0.0003277975615357027
+D10,2,91,Random Forest,Family_Diabetes,-0.055072049982204566
+D10,2,91,Random Forest,highBP,-0.05357144308103712
+D10,2,91,Random Forest,PhysicallyActive,-0.01628495700418312
+D10,2,91,Random Forest,BMI,0.008055809583125378
+D10,2,91,Random Forest,Smoking,-0.00743758863623
+D10,2,91,Random Forest,Alcohol,-0.06525502659900258
+D10,2,91,Random Forest,Sleep,0.011896948808745011
+D10,2,91,Random Forest,SoundSleep,0.02622887191913222
+D10,2,91,Random Forest,RegularMedicine,-0.21741711038544942
+D10,2,91,Random Forest,JunkFood,-0.008834826305102845
+D10,2,91,Random Forest,Stress,0.035319576162498284
+D10,2,91,Random Forest,BPLevel,-0.06077373075086298
+D10,2,91,Random Forest,Pregancies,0.05367477604242865
+D10,2,91,Random Forest,Pdiabetes,0.09693700604371641
+D10,2,91,Random Forest,UriationFreq,0.022993246541337033
+D10,2,117,Random Forest,Age,0.06399864850149348
+D10,2,117,Random Forest,Gender,0.004048586606470308
+D10,2,117,Random Forest,Family_Diabetes,0.06346380544806673
+D10,2,117,Random Forest,highBP,0.030889536137890965
+D10,2,117,Random Forest,PhysicallyActive,-0.002157666755498237
+D10,2,117,Random Forest,BMI,0.0192144291830159
+D10,2,117,Random Forest,Smoking,-0.0020698538582499776
+D10,2,117,Random Forest,Alcohol,-0.02670161871944984
+D10,2,117,Random Forest,Sleep,0.001776044926130853
+D10,2,117,Random Forest,SoundSleep,-0.02329967222187339
+D10,2,117,Random Forest,RegularMedicine,0.2289904639744731
+D10,2,117,Random Forest,JunkFood,-0.015889390673572045
+D10,2,117,Random Forest,Stress,-0.061127945278955605
+D10,2,117,Random Forest,BPLevel,-0.06790963260185313
+D10,2,117,Random Forest,Pregancies,-0.04181586463328507
+D10,2,117,Random Forest,Pdiabetes,-0.099374829638177
+D10,2,117,Random Forest,UriationFreq,0.023839754945991647
+D10,2,109,Random Forest,Age,0.10893863305949193
+D10,2,109,Random Forest,Gender,0.005342717641854983
+D10,2,109,Random Forest,Family_Diabetes,-0.06187187249627804
+D10,2,109,Random Forest,highBP,0.03065349660960227
+D10,2,109,Random Forest,PhysicallyActive,-0.01790047439776449
+D10,2,109,Random Forest,BMI,0.008770492066462318
+D10,2,109,Random Forest,Smoking,0.0012521203676202873
+D10,2,109,Random Forest,Alcohol,0.02667656550564243
+D10,2,109,Random Forest,Sleep,0.0028615429133936865
+D10,2,109,Random Forest,SoundSleep,-0.015987063109873398
+D10,2,109,Random Forest,RegularMedicine,0.2279661439742479
+D10,2,109,Random Forest,JunkFood,-0.015754608487430048
+D10,2,109,Random Forest,Stress,-0.047819994481392306
+D10,2,109,Random Forest,BPLevel,0.07262152281249225
+D10,2,109,Random Forest,Pregancies,-0.055007953732338306
+D10,2,109,Random Forest,Pdiabetes,-0.13975944274802804
+D10,2,109,Random Forest,UriationFreq,0.010758939546675714
+D10,2,69,Random Forest,Age,0.3507708440768809
+D10,2,69,Random Forest,Gender,0.015237264398426204
+D10,2,69,Random Forest,Family_Diabetes,-0.0616023891808606
+D10,2,69,Random Forest,highBP,-0.03118340248592439
+D10,2,69,Random Forest,PhysicallyActive,-0.0033107037190996213
+D10,2,69,Random Forest,BMI,-0.011380132417109855
+D10,2,69,Random Forest,Smoking,-0.019183705865607248
+D10,2,69,Random Forest,Alcohol,-0.030057565013836707
+D10,2,69,Random Forest,Sleep,-0.019115264204917475
+D10,2,69,Random Forest,SoundSleep,0.0017880319609885516
+D10,2,69,Random Forest,RegularMedicine,-0.2338882528372828
+D10,2,69,Random Forest,JunkFood,-0.022196995939330368
+D10,2,69,Random Forest,Stress,-0.06421083038505487
+D10,2,69,Random Forest,BPLevel,-0.059943300864852334
+D10,2,69,Random Forest,Pregancies,-0.04690537073167063
+D10,2,69,Random Forest,Pdiabetes,-0.16477060892539622
+D10,2,69,Random Forest,UriationFreq,-0.005604375781921149
+D10,2,223,Random Forest,Age,0.05761746057487276
+D10,2,223,Random Forest,Gender,0.012526419103772914
+D10,2,223,Random Forest,Family_Diabetes,0.07107812702915568
+D10,2,223,Random Forest,highBP,0.0346501829214862
+D10,2,223,Random Forest,PhysicallyActive,0.04442681321199426
+D10,2,223,Random Forest,BMI,0.02041828900973721
+D10,2,223,Random Forest,Smoking,-0.027492556012121746
+D10,2,223,Random Forest,Alcohol,0.03464747033892788
+D10,2,223,Random Forest,Sleep,-0.010963312413145717
+D10,2,223,Random Forest,SoundSleep,0.02186813239052131
+D10,2,223,Random Forest,RegularMedicine,-0.23763041372769922
+D10,2,223,Random Forest,JunkFood,-0.0253514702610304
+D10,2,223,Random Forest,Stress,-0.05783242477715168
+D10,2,223,Random Forest,BPLevel,0.07786967905742143
+D10,2,223,Random Forest,Pregancies,-0.03891209867446739
+D10,2,223,Random Forest,Pdiabetes,-0.10556857498230136
+D10,2,223,Random Forest,UriationFreq,0.010891422917977683
+D10,3,90,ANN (top-3 MLP ens.),Age,-0.18325398976510734
+D10,3,90,ANN (top-3 MLP ens.),Gender,-0.09911187508525941
+D10,3,90,ANN (top-3 MLP ens.),Family_Diabetes,-0.14522425806932984
+D10,3,90,ANN (top-3 MLP ens.),highBP,-0.023404998630927012
+D10,3,90,ANN (top-3 MLP ens.),PhysicallyActive,-0.07514490254206227
+D10,3,90,ANN (top-3 MLP ens.),BMI,-0.0149915412904378
+D10,3,90,ANN (top-3 MLP ens.),Smoking,0.03430630095671058
+D10,3,90,ANN (top-3 MLP ens.),Alcohol,-0.022038245158446823
+D10,3,90,ANN (top-3 MLP ens.),Sleep,0.04506199902055328
+D10,3,90,ANN (top-3 MLP ens.),SoundSleep,0.05922730948666332
+D10,3,90,ANN (top-3 MLP ens.),RegularMedicine,-0.2743764624743742
+D10,3,90,ANN (top-3 MLP ens.),JunkFood,-0.031416409155828065
+D10,3,90,ANN (top-3 MLP ens.),Stress,0.0193459537132142
+D10,3,90,ANN (top-3 MLP ens.),BPLevel,-0.06721669430779986
+D10,3,90,ANN (top-3 MLP ens.),Pregancies,0.1666964871646095
+D10,3,90,ANN (top-3 MLP ens.),Pdiabetes,0.2435897416516925
+D10,3,90,ANN (top-3 MLP ens.),UriationFreq,-0.025358208623406653
+D10,3,30,ANN (top-3 MLP ens.),Age,0.05356780905714512
+D10,3,30,ANN (top-3 MLP ens.),Gender,-0.12327300374904229
+D10,3,30,ANN (top-3 MLP ens.),Family_Diabetes,0.14162073615937257
+D10,3,30,ANN (top-3 MLP ens.),highBP,-0.045162618935753296
+D10,3,30,ANN (top-3 MLP ens.),PhysicallyActive,0.021288843602142764
+D10,3,30,ANN (top-3 MLP ens.),BMI,0.02744779423055293
+D10,3,30,ANN (top-3 MLP ens.),Smoking,0.04652048816036113
+D10,3,30,ANN (top-3 MLP ens.),Alcohol,-0.03879546965702361
+D10,3,30,ANN (top-3 MLP ens.),Sleep,0.051870280852881055
+D10,3,30,ANN (top-3 MLP ens.),SoundSleep,-0.011918998723315853
+D10,3,30,ANN (top-3 MLP ens.),RegularMedicine,0.2674606931195607
+D10,3,30,ANN (top-3 MLP ens.),JunkFood,-0.03289730228112602
+D10,3,30,ANN (top-3 MLP ens.),Stress,0.036663784564802
+D10,3,30,ANN (top-3 MLP ens.),BPLevel,-0.10089152534315038
+D10,3,30,ANN (top-3 MLP ens.),Pregancies,0.13600230272820843
+D10,3,30,ANN (top-3 MLP ens.),Pdiabetes,-0.2650983622213013
+D10,3,30,ANN (top-3 MLP ens.),UriationFreq,-0.02228313368279971
+D10,3,66,ANN (top-3 MLP ens.),Age,0.034750017902302435
+D10,3,66,ANN (top-3 MLP ens.),Gender,0.12197343860990367
+D10,3,66,ANN (top-3 MLP ens.),Family_Diabetes,0.14703002912361365
+D10,3,66,ANN (top-3 MLP ens.),highBP,-0.05253837351969924
+D10,3,66,ANN (top-3 MLP ens.),PhysicallyActive,-0.0823402835111433
+D10,3,66,ANN (top-3 MLP ens.),BMI,-0.0016902802881283898
+D10,3,66,ANN (top-3 MLP ens.),Smoking,0.050601640700863974
+D10,3,66,ANN (top-3 MLP ens.),Alcohol,-0.04836792453107877
+D10,3,66,ANN (top-3 MLP ens.),Sleep,0.0004121556116531485
+D10,3,66,ANN (top-3 MLP ens.),SoundSleep,0.04626621148580604
+D10,3,66,ANN (top-3 MLP ens.),RegularMedicine,0.28614203066423916
+D10,3,66,ANN (top-3 MLP ens.),JunkFood,-0.0427905223491518
+D10,3,66,ANN (top-3 MLP ens.),Stress,-0.0727793058907725
+D10,3,66,ANN (top-3 MLP ens.),BPLevel,-0.08858112480104144
+D10,3,66,ANN (top-3 MLP ens.),Pregancies,-0.1261905670186121
+D10,3,66,ANN (top-3 MLP ens.),Pdiabetes,-0.2879067942380703
+D10,3,66,ANN (top-3 MLP ens.),UriationFreq,-0.02063561022564643
+D10,3,276,ANN (top-3 MLP ens.),Age,0.01904657579036888
+D10,3,276,ANN (top-3 MLP ens.),Gender,-0.11182746205032192
+D10,3,276,ANN (top-3 MLP ens.),Family_Diabetes,-0.1437936688709358
+D10,3,276,ANN (top-3 MLP ens.),highBP,0.023534558981722294
+D10,3,276,ANN (top-3 MLP ens.),PhysicallyActive,0.013685773899795507
+D10,3,276,ANN (top-3 MLP ens.),BMI,-0.02175540994052887
+D10,3,276,ANN (top-3 MLP ens.),Smoking,0.04333180608254183
+D10,3,276,ANN (top-3 MLP ens.),Alcohol,-0.0372114041809041
+D10,3,276,ANN (top-3 MLP ens.),Sleep,0.0012897114750655698
+D10,3,276,ANN (top-3 MLP ens.),SoundSleep,-0.03979071806299888
+D10,3,276,ANN (top-3 MLP ens.),RegularMedicine,0.2525856770905311
+D10,3,276,ANN (top-3 MLP ens.),JunkFood,-0.04362677564685924
+D10,3,276,ANN (top-3 MLP ens.),Stress,0.02571107039633705
+D10,3,276,ANN (top-3 MLP ens.),BPLevel,0.07905342326623128
+D10,3,276,ANN (top-3 MLP ens.),Pregancies,-0.1574436697278059
+D10,3,276,ANN (top-3 MLP ens.),Pdiabetes,-0.29689405963585835
+D10,3,276,ANN (top-3 MLP ens.),UriationFreq,-0.007139070904180703
+D10,3,274,ANN (top-3 MLP ens.),Age,-0.0006949030895862076
+D10,3,274,ANN (top-3 MLP ens.),Gender,0.10670854936192842
+D10,3,274,ANN (top-3 MLP ens.),Family_Diabetes,0.16203632002473337
+D10,3,274,ANN (top-3 MLP ens.),highBP,-0.024446748289467357
+D10,3,274,ANN (top-3 MLP ens.),PhysicallyActive,0.01648760837792857
+D10,3,274,ANN (top-3 MLP ens.),BMI,0.02622555426234539
+D10,3,274,ANN (top-3 MLP ens.),Smoking,0.033660302109368476
+D10,3,274,ANN (top-3 MLP ens.),Alcohol,-0.025207561600116397
+D10,3,274,ANN (top-3 MLP ens.),Sleep,0.0040084283398429
+D10,3,274,ANN (top-3 MLP ens.),SoundSleep,0.06715246968366718
+D10,3,274,ANN (top-3 MLP ens.),RegularMedicine,-0.27607290026038206
+D10,3,274,ANN (top-3 MLP ens.),JunkFood,0.003368012436343606
+D10,3,274,ANN (top-3 MLP ens.),Stress,0.041934257167764194
+D10,3,274,ANN (top-3 MLP ens.),BPLevel,-0.08164592696360636
+D10,3,274,ANN (top-3 MLP ens.),Pregancies,-0.11663903364138717
+D10,3,274,ANN (top-3 MLP ens.),Pdiabetes,-0.22242438450265684
+D10,3,274,ANN (top-3 MLP ens.),UriationFreq,-0.02362689570463647
+D10,3,90,Random Forest,Age,-0.20019176537093203
+D10,3,90,Random Forest,Gender,-0.015641203502790607
+D10,3,90,Random Forest,Family_Diabetes,-0.05272393265129735
+D10,3,90,Random Forest,highBP,-0.053085557728446114
+D10,3,90,Random Forest,PhysicallyActive,-0.03510408719246785
+D10,3,90,Random Forest,BMI,0.011088166855733663
+D10,3,90,Random Forest,Smoking,-0.005765564001266469
+D10,3,90,Random Forest,Alcohol,-0.015635526798393907
+D10,3,90,Random Forest,Sleep,0.05365171917018828
+D10,3,90,Random Forest,SoundSleep,0.050775715737156404
+D10,3,90,Random Forest,RegularMedicine,-0.21463231435475927
+D10,3,90,Random Forest,JunkFood,-0.010842726199531758
+D10,3,90,Random Forest,Stress,0.022131092936865014
+D10,3,90,Random Forest,BPLevel,-0.11851734205222524
+D10,3,90,Random Forest,Pregancies,0.06250264357508287
+D10,3,90,Random Forest,Pdiabetes,0.09269829542103486
+D10,3,90,Random Forest,UriationFreq,-0.008003291204026193
+D10,3,30,Random Forest,Age,0.03803218453449254
+D10,3,30,Random Forest,Gender,-0.04436766478160694
+D10,3,30,Random Forest,Family_Diabetes,0.047146476685508656
+D10,3,30,Random Forest,highBP,-0.06394079104224619
+D10,3,30,Random Forest,PhysicallyActive,-0.0006987011688262178
+D10,3,30,Random Forest,BMI,-0.006729132961962989
+D10,3,30,Random Forest,Smoking,0.011188844717215747
+D10,3,30,Random Forest,Alcohol,-0.023246875534291604
+D10,3,30,Random Forest,Sleep,0.04742285895626639
+D10,3,30,Random Forest,SoundSleep,-0.02359456795169597
+D10,3,30,Random Forest,RegularMedicine,0.1952629823173457
+D10,3,30,Random Forest,JunkFood,-0.005558331283122321
+D10,3,30,Random Forest,Stress,0.08006034880923472
+D10,3,30,Random Forest,BPLevel,-0.13694279210404722
+D10,3,30,Random Forest,Pregancies,0.05917451232748556
+D10,3,30,Random Forest,Pdiabetes,-0.03820382830389272
+D10,3,30,Random Forest,UriationFreq,-0.011172296240390032
+D10,3,66,Random Forest,Age,0.07100945187808702
+D10,3,66,Random Forest,Gender,0.04210512529528203
+D10,3,66,Random Forest,Family_Diabetes,0.053561505733119165
+D10,3,66,Random Forest,highBP,-0.0655623696352143
+D10,3,66,Random Forest,PhysicallyActive,-0.03871220414125156
+D10,3,66,Random Forest,BMI,-0.00863813023661024
+D10,3,66,Random Forest,Smoking,6.263530017756919e-05
+D10,3,66,Random Forest,Alcohol,-0.027961928531696184
+D10,3,66,Random Forest,Sleep,-0.03364001298356124
+D10,3,66,Random Forest,SoundSleep,0.05029866470125803
+D10,3,66,Random Forest,RegularMedicine,0.21393706572274798
+D10,3,66,Random Forest,JunkFood,-0.011396960833842425
+D10,3,66,Random Forest,Stress,-0.05568508364680277
+D10,3,66,Random Forest,BPLevel,-0.1210503222414798
+D10,3,66,Random Forest,Pregancies,-0.025459221339081652
+D10,3,66,Random Forest,Pdiabetes,-0.08410959171567092
+D10,3,66,Random Forest,UriationFreq,-0.004234206316936776
+D10,3,276,Random Forest,Age,0.05475964038435377
+D10,3,276,Random Forest,Gender,-0.02162812197524424
+D10,3,276,Random Forest,Family_Diabetes,-0.0425233332031346
+D10,3,276,Random Forest,highBP,0.0526015805657168
+D10,3,276,Random Forest,PhysicallyActive,-0.0076821196712508625
+D10,3,276,Random Forest,BMI,-0.01802128228610465
+D10,3,276,Random Forest,Smoking,-0.0035833198598791013
+D10,3,276,Random Forest,Alcohol,-0.009913092226496535
+D10,3,276,Random Forest,Sleep,-0.0360205308850759
+D10,3,276,Random Forest,SoundSleep,-0.02004778784809223
+D10,3,276,Random Forest,RegularMedicine,0.2022612437650998
+D10,3,276,Random Forest,JunkFood,-0.020147771785655418
+D10,3,276,Random Forest,Stress,0.045556870015774235
+D10,3,276,Random Forest,BPLevel,0.11506594255689351
+D10,3,276,Random Forest,Pregancies,-0.05942032685311097
+D10,3,276,Random Forest,Pdiabetes,-0.08550990497070722
+D10,3,276,Random Forest,UriationFreq,0.003843176541298203
+D10,3,274,Random Forest,Age,0.05092227266220286
+D10,3,274,Random Forest,Gender,0.010110859913161203
+D10,3,274,Random Forest,Family_Diabetes,0.06513281357998424
+D10,3,274,Random Forest,highBP,-0.056810451221744364
+D10,3,274,Random Forest,PhysicallyActive,0.00772127388093398
+D10,3,274,Random Forest,BMI,-0.013734863768436712
+D10,3,274,Random Forest,Smoking,-0.007733097213446347
+D10,3,274,Random Forest,Alcohol,-0.02110161359607029
+D10,3,274,Random Forest,Sleep,-0.036489822202454586
+D10,3,274,Random Forest,SoundSleep,0.06321975262396683
+D10,3,274,Random Forest,RegularMedicine,-0.20394986938075374
+D10,3,274,Random Forest,JunkFood,0.010870431791598209
+D10,3,274,Random Forest,Stress,0.007332973735241757
+D10,3,274,Random Forest,BPLevel,-0.11425210091157448
+D10,3,274,Random Forest,Pregancies,-0.03852680907834337
+D10,3,274,Random Forest,Pdiabetes,-0.026654883667629733
+D10,3,274,Random Forest,UriationFreq,0.004292855692403104
+D10,4,1,ANN (top-3 MLP ens.),Age,0.03300078831429166
+D10,4,1,ANN (top-3 MLP ens.),Gender,0.06351417061768425
+D10,4,1,ANN (top-3 MLP ens.),Family_Diabetes,-0.12288418049852527
+D10,4,1,ANN (top-3 MLP ens.),highBP,0.02825878478027114
+D10,4,1,ANN (top-3 MLP ens.),PhysicallyActive,-0.05056449929780125
+D10,4,1,ANN (top-3 MLP ens.),BMI,7.994064761970963e-06
+D10,4,1,ANN (top-3 MLP ens.),Smoking,0.005012989459924828
+D10,4,1,ANN (top-3 MLP ens.),Alcohol,-0.009318864616890752
+D10,4,1,ANN (top-3 MLP ens.),Sleep,0.032775083876478026
+D10,4,1,ANN (top-3 MLP ens.),SoundSleep,0.017781057252824722
+D10,4,1,ANN (top-3 MLP ens.),RegularMedicine,0.24568052679825805
+D10,4,1,ANN (top-3 MLP ens.),JunkFood,0.08688513566597898
+D10,4,1,ANN (top-3 MLP ens.),Stress,-0.03397227679440962
+D10,4,1,ANN (top-3 MLP ens.),BPLevel,-0.1369022000285773
+D10,4,1,ANN (top-3 MLP ens.),Pregancies,-0.17005945424478988
+D10,4,1,ANN (top-3 MLP ens.),Pdiabetes,-0.23420784929810975
+D10,4,1,ANN (top-3 MLP ens.),UriationFreq,0.05715299204500257
+D10,4,101,ANN (top-3 MLP ens.),Age,-0.20690319976574123
+D10,4,101,ANN (top-3 MLP ens.),Gender,0.06818917662791452
+D10,4,101,ANN (top-3 MLP ens.),Family_Diabetes,-0.11610517997506996
+D10,4,101,ANN (top-3 MLP ens.),highBP,-0.038541729309576514
+D10,4,101,ANN (top-3 MLP ens.),PhysicallyActive,0.04731114610194886
+D10,4,101,ANN (top-3 MLP ens.),BMI,0.00020093143749336814
+D10,4,101,ANN (top-3 MLP ens.),Smoking,0.0013351999750484999
+D10,4,101,ANN (top-3 MLP ens.),Alcohol,-0.01250440585672361
+D10,4,101,ANN (top-3 MLP ens.),Sleep,0.03828975728747887
+D10,4,101,ANN (top-3 MLP ens.),SoundSleep,-0.044837412194658935
+D10,4,101,ANN (top-3 MLP ens.),RegularMedicine,-0.24597355461761322
+D10,4,101,ANN (top-3 MLP ens.),JunkFood,0.07092294911373546
+D10,4,101,ANN (top-3 MLP ens.),Stress,0.06437228390761984
+D10,4,101,ANN (top-3 MLP ens.),BPLevel,0.1296576444440001
+D10,4,101,ANN (top-3 MLP ens.),Pregancies,-0.14503989601845602
+D10,4,101,ANN (top-3 MLP ens.),Pdiabetes,0.3086491265369595
+D10,4,101,ANN (top-3 MLP ens.),UriationFreq,-0.03804234600544608
+D10,4,114,ANN (top-3 MLP ens.),Age,0.025366688141076146
+D10,4,114,ANN (top-3 MLP ens.),Gender,-0.0837904408909193
+D10,4,114,ANN (top-3 MLP ens.),Family_Diabetes,0.12089839779895423
+D10,4,114,ANN (top-3 MLP ens.),highBP,-0.014036865798060114
+D10,4,114,ANN (top-3 MLP ens.),PhysicallyActive,-0.044462381294070256
+D10,4,114,ANN (top-3 MLP ens.),BMI,0.025291933567256522
+D10,4,114,ANN (top-3 MLP ens.),Smoking,-0.0003244090221007773
+D10,4,114,ANN (top-3 MLP ens.),Alcohol,0.003068918597155482
+D10,4,114,ANN (top-3 MLP ens.),Sleep,0.028490339045297484
+D10,4,114,ANN (top-3 MLP ens.),SoundSleep,-0.029618453167889865
+D10,4,114,ANN (top-3 MLP ens.),RegularMedicine,0.2731582045951197
+D10,4,114,ANN (top-3 MLP ens.),JunkFood,-0.0969313179425713
+D10,4,114,ANN (top-3 MLP ens.),Stress,-0.042358090465163506
+D10,4,114,ANN (top-3 MLP ens.),BPLevel,-0.12373439410568285
+D10,4,114,ANN (top-3 MLP ens.),Pregancies,0.17144865376742752
+D10,4,114,ANN (top-3 MLP ens.),Pdiabetes,-0.27519930478192944
+D10,4,114,ANN (top-3 MLP ens.),UriationFreq,0.05897588144034458
+D10,4,204,ANN (top-3 MLP ens.),Age,0.03636070396725542
+D10,4,204,ANN (top-3 MLP ens.),Gender,-0.07538210469041846
+D10,4,204,ANN (top-3 MLP ens.),Family_Diabetes,0.13580988700002378
+D10,4,204,ANN (top-3 MLP ens.),highBP,-0.026561521660799822
+D10,4,204,ANN (top-3 MLP ens.),PhysicallyActive,0.022257568262008906
+D10,4,204,ANN (top-3 MLP ens.),BMI,0.00020912193982143497
+D10,4,204,ANN (top-3 MLP ens.),Smoking,0.031966262874111126
+D10,4,204,ANN (top-3 MLP ens.),Alcohol,-0.020861045825447077
+D10,4,204,ANN (top-3 MLP ens.),Sleep,-0.055124006924411606
+D10,4,204,ANN (top-3 MLP ens.),SoundSleep,-0.007164141813910403
+D10,4,204,ANN (top-3 MLP ens.),RegularMedicine,-0.2528273972482579
+D10,4,204,ANN (top-3 MLP ens.),JunkFood,-0.10072663103460215
+D10,4,204,ANN (top-3 MLP ens.),Stress,-0.02389400628341013
+D10,4,204,ANN (top-3 MLP ens.),BPLevel,0.13766241852087205
+D10,4,204,ANN (top-3 MLP ens.),Pregancies,0.12832735672647388
+D10,4,204,ANN (top-3 MLP ens.),Pdiabetes,-0.4372297180990165
+D10,4,204,ANN (top-3 MLP ens.),UriationFreq,0.04514625660350452
+D10,4,50,ANN (top-3 MLP ens.),Age,0.029438618083520423
+D10,4,50,ANN (top-3 MLP ens.),Gender,-0.06298890045632463
+D10,4,50,ANN (top-3 MLP ens.),Family_Diabetes,0.11046149864056701
+D10,4,50,ANN (top-3 MLP ens.),highBP,-0.03699963337537928
+D10,4,50,ANN (top-3 MLP ens.),PhysicallyActive,0.028190795480641014
+D10,4,50,ANN (top-3 MLP ens.),BMI,-0.02684516192201839
+D10,4,50,ANN (top-3 MLP ens.),Smoking,0.015176316765705633
+D10,4,50,ANN (top-3 MLP ens.),Alcohol,0.004841228806347787
+D10,4,50,ANN (top-3 MLP ens.),Sleep,0.049407097205638184
+D10,4,50,ANN (top-3 MLP ens.),SoundSleep,0.06622526042392413
+D10,4,50,ANN (top-3 MLP ens.),RegularMedicine,0.26298660209829916
+D10,4,50,ANN (top-3 MLP ens.),JunkFood,-0.10599128750094913
+D10,4,50,ANN (top-3 MLP ens.),Stress,-0.014065069885150341
+D10,4,50,ANN (top-3 MLP ens.),BPLevel,-0.13465678434822217
+D10,4,50,ANN (top-3 MLP ens.),Pregancies,-0.13521090014242337
+D10,4,50,ANN (top-3 MLP ens.),Pdiabetes,-0.30935822618601416
+D10,4,50,ANN (top-3 MLP ens.),UriationFreq,-0.029835090094025355
+D10,4,1,Random Forest,Age,0.06386361737105128
+D10,4,1,Random Forest,Gender,0.015214375148309969
+D10,4,1,Random Forest,Family_Diabetes,-0.054705680469956754
+D10,4,1,Random Forest,highBP,0.04233775848411008
+D10,4,1,Random Forest,PhysicallyActive,-0.021558288317961593
+D10,4,1,Random Forest,BMI,0.00021226579594428179
+D10,4,1,Random Forest,Smoking,-0.007388263765977601
+D10,4,1,Random Forest,Alcohol,-0.024581857180545074
+D10,4,1,Random Forest,Sleep,0.01719988629479851
+D10,4,1,Random Forest,SoundSleep,0.014273622753735619
+D10,4,1,Random Forest,RegularMedicine,0.19964082230112726
+D10,4,1,Random Forest,JunkFood,0.05840109837154731
+D10,4,1,Random Forest,Stress,-0.04404094187131086
+D10,4,1,Random Forest,BPLevel,-0.12686469044125123
+D10,4,1,Random Forest,Pregancies,-0.08007353645444211
+D10,4,1,Random Forest,Pdiabetes,-0.09039206911044043
+D10,4,1,Random Forest,UriationFreq,0.022850544648579253
+D10,4,101,Random Forest,Age,-0.2221905070206558
+D10,4,101,Random Forest,Gender,0.022831857093067325
+D10,4,101,Random Forest,Family_Diabetes,-0.04874299856849151
+D10,4,101,Random Forest,highBP,-0.0573352691298548
+D10,4,101,Random Forest,PhysicallyActive,0.0054205233912428185
+D10,4,101,Random Forest,BMI,0.012229792402321818
+D10,4,101,Random Forest,Smoking,-0.0003456109901646323
+D10,4,101,Random Forest,Alcohol,-0.017602571640155093
+D10,4,101,Random Forest,Sleep,0.019915269870084334
+D10,4,101,Random Forest,SoundSleep,-0.03111382749959085
+D10,4,101,Random Forest,RegularMedicine,-0.19676871091618417
+D10,4,101,Random Forest,JunkFood,0.016709515458286753
+D10,4,101,Random Forest,Stress,0.063986325253603
+D10,4,101,Random Forest,BPLevel,0.12226114427456511
+D10,4,101,Random Forest,Pregancies,-0.060817874367455116
+D10,4,101,Random Forest,Pdiabetes,0.13980380435248752
+D10,4,101,Random Forest,UriationFreq,-0.012667151583152859
+D10,4,114,Random Forest,Age,0.05967955277702523
+D10,4,114,Random Forest,Gender,-0.027678453446401283
+D10,4,114,Random Forest,Family_Diabetes,0.05100822956575269
+D10,4,114,Random Forest,highBP,-0.03359376625637619
+D10,4,114,Random Forest,PhysicallyActive,-0.01770261104716794
+D10,4,114,Random Forest,BMI,0.014688550232228627
+D10,4,114,Random Forest,Smoking,-0.019158764877739987
+D10,4,114,Random Forest,Alcohol,-0.0046472123744729895
+D10,4,114,Random Forest,Sleep,0.01599016333681693
+D10,4,114,Random Forest,SoundSleep,-0.051623702467932554
+D10,4,114,Random Forest,RegularMedicine,0.21292628180718523
+D10,4,114,Random Forest,JunkFood,-0.03890680581666315
+D10,4,114,Random Forest,Stress,-0.038511818758067945
+D10,4,114,Random Forest,BPLevel,-0.11006855101780391
+D10,4,114,Random Forest,Pregancies,0.06908582953528114
+D10,4,114,Random Forest,Pdiabetes,-0.12836385592765265
+D10,4,114,Random Forest,UriationFreq,0.026387567188083272
+D10,4,204,Random Forest,Age,0.06570745763426794
+D10,4,204,Random Forest,Gender,-0.023033226659469677
+D10,4,204,Random Forest,Family_Diabetes,0.07269933015227883
+D10,4,204,Random Forest,highBP,-0.040775832362794744
+D10,4,204,Random Forest,PhysicallyActive,-0.011676371149312933
+D10,4,204,Random Forest,BMI,-0.011918430348734306
+D10,4,204,Random Forest,Smoking,0.011574419691960498
+D10,4,204,Random Forest,Alcohol,-0.031292195682007966
+D10,4,204,Random Forest,Sleep,-0.009763128044618626
+D10,4,204,Random Forest,SoundSleep,-0.03347730148606191
+D10,4,204,Random Forest,RegularMedicine,-0.2002692332708598
+D10,4,204,Random Forest,JunkFood,-0.03395008030864789
+D10,4,204,Random Forest,Stress,-0.02614196636625052
+D10,4,204,Random Forest,BPLevel,0.11537486809672044
+D10,4,204,Random Forest,Pregancies,0.052707863261061326
+D10,4,204,Random Forest,Pdiabetes,-0.16162339927425282
+D10,4,204,Random Forest,UriationFreq,0.01597332616580533
+D10,4,50,Random Forest,Age,0.06663959742341459
+D10,4,50,Random Forest,Gender,-0.018278771249664913
+D10,4,50,Random Forest,Family_Diabetes,0.053170774803075305
+D10,4,50,Random Forest,highBP,-0.052707127799126306
+D10,4,50,Random Forest,PhysicallyActive,0.035267529166284145
+D10,4,50,Random Forest,BMI,-0.0017662788798062672
+D10,4,50,Random Forest,Smoking,-0.004329309611140868
+D10,4,50,Random Forest,Alcohol,-0.003393228825086968
+D10,4,50,Random Forest,Sleep,0.02557844407628936
+D10,4,50,Random Forest,SoundSleep,0.06721846863470056
+D10,4,50,Random Forest,RegularMedicine,0.2145417353651653
+D10,4,50,Random Forest,JunkFood,-0.04445114521104777
+D10,4,50,Random Forest,Stress,0.014969664326955652
+D10,4,50,Random Forest,BPLevel,-0.1293857396717227
+D10,4,50,Random Forest,Pregancies,-0.06625622819337719
+D10,4,50,Random Forest,Pdiabetes,-0.15122093818461904
+D10,4,50,Random Forest,UriationFreq,-0.003740713800299955
+D11,0,550,ANN (top-3 MLP ens.),f0,0.0
+D11,0,550,ANN (top-3 MLP ens.),f1,0.0
+D11,0,550,ANN (top-3 MLP ens.),f2,0.6150100082103483
+D11,0,550,ANN (top-3 MLP ens.),f3,-0.007680766351536654
+D11,0,550,ANN (top-3 MLP ens.),f4,-0.24139872940438067
+D11,0,550,ANN (top-3 MLP ens.),f5,-0.15525569286777585
+D11,0,550,ANN (top-3 MLP ens.),f6,-0.10236261863221521
+D11,0,550,ANN (top-3 MLP ens.),f7,0.01486935105811109
+D11,0,550,ANN (top-3 MLP ens.),f8,-0.008712579433522837
+D11,0,550,ANN (top-3 MLP ens.),f9,0.01342399532968652
+D11,0,550,ANN (top-3 MLP ens.),f10,-0.021146120863148703
+D11,0,550,ANN (top-3 MLP ens.),f11,-0.09175339279728846
+D11,0,550,ANN (top-3 MLP ens.),f12,0.04121711098290659
+D11,0,550,ANN (top-3 MLP ens.),f13,-0.0005848003785981575
+D11,0,550,ANN (top-3 MLP ens.),f14,0.09840275045990064
+D11,0,550,ANN (top-3 MLP ens.),f15,-0.012661783406914527
+D11,0,550,ANN (top-3 MLP ens.),f16,0.015561403132577211
+D11,0,550,ANN (top-3 MLP ens.),f17,-0.02079791891448618
+D11,0,550,ANN (top-3 MLP ens.),f18,-0.004948297463275878
+D11,0,766,ANN (top-3 MLP ens.),f0,0.0
+D11,0,766,ANN (top-3 MLP ens.),f1,0.0
+D11,0,766,ANN (top-3 MLP ens.),f2,-0.3152957489204447
+D11,0,766,ANN (top-3 MLP ens.),f3,0.015880750593113457
+D11,0,766,ANN (top-3 MLP ens.),f4,0.040808201480270874
+D11,0,766,ANN (top-3 MLP ens.),f5,0.052715085538829726
+D11,0,766,ANN (top-3 MLP ens.),f6,0.11529644574638984
+D11,0,766,ANN (top-3 MLP ens.),f7,0.020978435167429837
+D11,0,766,ANN (top-3 MLP ens.),f8,-0.007807152873455838
+D11,0,766,ANN (top-3 MLP ens.),f9,-0.03287331401053347
+D11,0,766,ANN (top-3 MLP ens.),f10,0.01943943698195944
+D11,0,766,ANN (top-3 MLP ens.),f11,0.05084091824653839
+D11,0,766,ANN (top-3 MLP ens.),f12,-0.012072219524210623
+D11,0,766,ANN (top-3 MLP ens.),f13,0.023165350291851617
+D11,0,766,ANN (top-3 MLP ens.),f14,-0.054238594931034424
+D11,0,766,ANN (top-3 MLP ens.),f15,0.02926588947123631
+D11,0,766,ANN (top-3 MLP ens.),f16,-0.032875745759042674
+D11,0,766,ANN (top-3 MLP ens.),f17,9.528114808422962e-05
+D11,0,766,ANN (top-3 MLP ens.),f18,-0.02394284307931641
+D11,0,514,ANN (top-3 MLP ens.),f0,0.0
+D11,0,514,ANN (top-3 MLP ens.),f1,0.0
+D11,0,514,ANN (top-3 MLP ens.),f2,0.3220089557372847
+D11,0,514,ANN (top-3 MLP ens.),f3,0.010047694169138699
+D11,0,514,ANN (top-3 MLP ens.),f4,0.0022204713320081175
+D11,0,514,ANN (top-3 MLP ens.),f5,-0.04086678882969055
+D11,0,514,ANN (top-3 MLP ens.),f6,-0.11720865569051878
+D11,0,514,ANN (top-3 MLP ens.),f7,-0.03009336495358634
+D11,0,514,ANN (top-3 MLP ens.),f8,-0.03115058419223477
+D11,0,514,ANN (top-3 MLP ens.),f9,0.0003807957164618522
+D11,0,514,ANN (top-3 MLP ens.),f10,0.0009632852871765956
+D11,0,514,ANN (top-3 MLP ens.),f11,0.04505775414967186
+D11,0,514,ANN (top-3 MLP ens.),f12,-0.018364432808606175
+D11,0,514,ANN (top-3 MLP ens.),f13,-0.024344741200704834
+D11,0,514,ANN (top-3 MLP ens.),f14,-0.014645537843694713
+D11,0,514,ANN (top-3 MLP ens.),f15,-0.015607411305672544
+D11,0,514,ANN (top-3 MLP ens.),f16,0.00779279473568258
+D11,0,514,ANN (top-3 MLP ens.),f17,0.0092172396654345
+D11,0,514,ANN (top-3 MLP ens.),f18,0.01978848474414936
+D11,0,345,ANN (top-3 MLP ens.),f0,0.0
+D11,0,345,ANN (top-3 MLP ens.),f1,0.0
+D11,0,345,ANN (top-3 MLP ens.),f2,-0.6439648987166088
+D11,0,345,ANN (top-3 MLP ens.),f3,0.008124463734020515
+D11,0,345,ANN (top-3 MLP ens.),f4,0.17933026553182418
+D11,0,345,ANN (top-3 MLP ens.),f5,0.11771382211510842
+D11,0,345,ANN (top-3 MLP ens.),f6,0.05842166157158254
+D11,0,345,ANN (top-3 MLP ens.),f7,-0.030523250177534624
+D11,0,345,ANN (top-3 MLP ens.),f8,-0.01743530022067687
+D11,0,345,ANN (top-3 MLP ens.),f9,0.010958410304330339
+D11,0,345,ANN (top-3 MLP ens.),f10,0.00278592184173263
+D11,0,345,ANN (top-3 MLP ens.),f11,0.0034362578522524278
+D11,0,345,ANN (top-3 MLP ens.),f12,0.032114920724777035
+D11,0,345,ANN (top-3 MLP ens.),f13,0.0022590806156741155
+D11,0,345,ANN (top-3 MLP ens.),f14,-0.026063246287884537
+D11,0,345,ANN (top-3 MLP ens.),f15,0.028655969172637196
+D11,0,345,ANN (top-3 MLP ens.),f16,-0.016076614631587993
+D11,0,345,ANN (top-3 MLP ens.),f17,-0.006308801313439027
+D11,0,345,ANN (top-3 MLP ens.),f18,-0.009637375839757446
+D11,0,238,ANN (top-3 MLP ens.),f0,0.0
+D11,0,238,ANN (top-3 MLP ens.),f1,0.0
+D11,0,238,ANN (top-3 MLP ens.),f2,-0.5955055497669102
+D11,0,238,ANN (top-3 MLP ens.),f3,-0.011524042686055417
+D11,0,238,ANN (top-3 MLP ens.),f4,0.18368619070555256
+D11,0,238,ANN (top-3 MLP ens.),f5,0.12887174011868824
+D11,0,238,ANN (top-3 MLP ens.),f6,0.07998669664615585
+D11,0,238,ANN (top-3 MLP ens.),f7,0.014338836951328615
+D11,0,238,ANN (top-3 MLP ens.),f8,0.06435066504235716
+D11,0,238,ANN (top-3 MLP ens.),f9,0.04864376210561843
+D11,0,238,ANN (top-3 MLP ens.),f10,-0.003214033428924042
+D11,0,238,ANN (top-3 MLP ens.),f11,0.0833741967241839
+D11,0,238,ANN (top-3 MLP ens.),f12,-0.02083219275271011
+D11,0,238,ANN (top-3 MLP ens.),f13,-0.00713905384188391
+D11,0,238,ANN (top-3 MLP ens.),f14,0.011562803590958766
+D11,0,238,ANN (top-3 MLP ens.),f15,-0.009686909644636898
+D11,0,238,ANN (top-3 MLP ens.),f16,0.023789325955842162
+D11,0,238,ANN (top-3 MLP ens.),f17,0.015157764934428235
+D11,0,238,ANN (top-3 MLP ens.),f18,0.022088414803187368
+D11,0,550,Random Forest,f0,0.0
+D11,0,550,Random Forest,f1,0.0
+D11,0,550,Random Forest,f2,0.12632764298250831
+D11,0,550,Random Forest,f3,0.058453144344976275
+D11,0,550,Random Forest,f4,0.003997234322397154
+D11,0,550,Random Forest,f5,-0.03211679101715899
+D11,0,550,Random Forest,f6,-0.047523079363815966
+D11,0,550,Random Forest,f7,-0.050578802946259535
+D11,0,550,Random Forest,f8,-0.0267820101627131
+D11,0,550,Random Forest,f9,-0.020272392487653983
+D11,0,550,Random Forest,f10,-0.017445366314785316
+D11,0,550,Random Forest,f11,-0.024061269260579464
+D11,0,550,Random Forest,f12,0.026455168034604962
+D11,0,550,Random Forest,f13,0.02809575677902322
+D11,0,550,Random Forest,f14,0.0919821162237439
+D11,0,550,Random Forest,f15,-0.04180017013002923
+D11,0,550,Random Forest,f16,0.0015170636948169313
+D11,0,550,Random Forest,f17,-0.01305311383996761
+D11,0,550,Random Forest,f18,0.005810143577210823
+D11,0,766,Random Forest,f0,0.0
+D11,0,766,Random Forest,f1,0.0
+D11,0,766,Random Forest,f2,-0.03853904660607728
+D11,0,766,Random Forest,f3,-0.024309832751152102
+D11,0,766,Random Forest,f4,-0.01096762013727856
+D11,0,766,Random Forest,f5,0.016892834773040124
+D11,0,766,Random Forest,f6,0.03618200703209898
+D11,0,766,Random Forest,f7,0.04345204491813431
+D11,0,766,Random Forest,f8,-0.025124506179913454
+D11,0,766,Random Forest,f9,0.0028999169050408116
+D11,0,766,Random Forest,f10,0.0024168920444853047
+D11,0,766,Random Forest,f11,0.0182317336945387
+D11,0,766,Random Forest,f12,-0.005926770665939733
+D11,0,766,Random Forest,f13,-0.013485652647126678
+D11,0,766,Random Forest,f14,-0.05998804696991912
+D11,0,766,Random Forest,f15,-0.04341727489326655
+D11,0,766,Random Forest,f16,-0.00745661219838807
+D11,0,766,Random Forest,f17,-0.008400868440629582
+D11,0,766,Random Forest,f18,-0.010466913706933487
+D11,0,514,Random Forest,f0,0.0
+D11,0,514,Random Forest,f1,0.0
+D11,0,514,Random Forest,f2,0.025913642402728535
+D11,0,514,Random Forest,f3,0.008353462394144332
+D11,0,514,Random Forest,f4,0.007388065741436072
+D11,0,514,Random Forest,f5,-0.002852762315363578
+D11,0,514,Random Forest,f6,-0.050687830166074685
+D11,0,514,Random Forest,f7,-0.053902579691989694
+D11,0,514,Random Forest,f8,-0.013431903613756875
+D11,0,514,Random Forest,f9,0.011138006109982067
+D11,0,514,Random Forest,f10,0.005911787830588956
+D11,0,514,Random Forest,f11,0.028765790977817673
+D11,0,514,Random Forest,f12,-0.02042134090449168
+D11,0,514,Random Forest,f13,-0.017426559221419922
+D11,0,514,Random Forest,f14,-0.05277180040404163
+D11,0,514,Random Forest,f15,-0.044579913137292586
+D11,0,514,Random Forest,f16,0.0021051904556146773
+D11,0,514,Random Forest,f17,0.009795205790131944
+D11,0,514,Random Forest,f18,0.004331408114178891
+D11,0,345,Random Forest,f0,0.0
+D11,0,345,Random Forest,f1,0.0
+D11,0,345,Random Forest,f2,-0.1134612967598172
+D11,0,345,Random Forest,f3,-0.05433338731110681
+D11,0,345,Random Forest,f4,-0.003369632529717727
+D11,0,345,Random Forest,f5,0.012968651405806645
+D11,0,345,Random Forest,f6,0.019238335007895183
+D11,0,345,Random Forest,f7,0.03596308474249457
+D11,0,345,Random Forest,f8,-0.026166069209022983
+D11,0,345,Random Forest,f9,0.006648307213174494
+D11,0,345,Random Forest,f10,0.01127411603086929
+D11,0,345,Random Forest,f11,0.0019130196778473188
+D11,0,345,Random Forest,f12,-0.0072788224479752184
+D11,0,345,Random Forest,f13,-0.00495194243432865
+D11,0,345,Random Forest,f14,-0.02550088849447828
+D11,0,345,Random Forest,f15,0.05503160173766174
+D11,0,345,Random Forest,f16,0.0015012145086009676
+D11,0,345,Random Forest,f17,-0.009218064484923969
+D11,0,345,Random Forest,f18,-0.010010490479901588
+D11,0,238,Random Forest,f0,0.0
+D11,0,238,Random Forest,f1,0.0
+D11,0,238,Random Forest,f2,-0.11032231951638022
+D11,0,238,Random Forest,f3,-0.05138839199863302
+D11,0,238,Random Forest,f4,-0.004330105068423777
+D11,0,238,Random Forest,f5,0.022037861237838248
+D11,0,238,Random Forest,f6,0.031455034442908904
+D11,0,238,Random Forest,f7,0.03545497734381237
+D11,0,238,Random Forest,f8,0.059763013300563085
+D11,0,238,Random Forest,f9,-0.011903724325726853
+D11,0,238,Random Forest,f10,-0.015557496928349566
+D11,0,238,Random Forest,f11,0.019083354331129013
+D11,0,238,Random Forest,f12,-0.004884912086799387
+D11,0,238,Random Forest,f13,-0.014503816550694925
+D11,0,238,Random Forest,f14,-0.01459493770837443
+D11,0,238,Random Forest,f15,0.048052671424773236
+D11,0,238,Random Forest,f16,0.0067689034151550325
+D11,0,238,Random Forest,f17,0.012852943856747978
+D11,0,238,Random Forest,f18,-0.0027136077547782024
+D11,1,193,ANN (top-3 MLP ens.),f0,0.0
+D11,1,193,ANN (top-3 MLP ens.),f1,0.0
+D11,1,193,ANN (top-3 MLP ens.),f2,0.600886007241298
+D11,1,193,ANN (top-3 MLP ens.),f3,0.05804898162537848
+D11,1,193,ANN (top-3 MLP ens.),f4,-0.19953341005587816
+D11,1,193,ANN (top-3 MLP ens.),f5,-0.20937761551951795
+D11,1,193,ANN (top-3 MLP ens.),f6,-0.15280591654026202
+D11,1,193,ANN (top-3 MLP ens.),f7,-0.024184525567151848
+D11,1,193,ANN (top-3 MLP ens.),f8,-0.010021933870739068
+D11,1,193,ANN (top-3 MLP ens.),f9,0.02805995764093241
+D11,1,193,ANN (top-3 MLP ens.),f10,-0.01296548372230393
+D11,1,193,ANN (top-3 MLP ens.),f11,0.005807624913939831
+D11,1,193,ANN (top-3 MLP ens.),f12,-0.030731333468341834
+D11,1,193,ANN (top-3 MLP ens.),f13,-0.0019391105262478833
+D11,1,193,ANN (top-3 MLP ens.),f14,-0.0867637189787262
+D11,1,193,ANN (top-3 MLP ens.),f15,-0.0066309962511502405
+D11,1,193,ANN (top-3 MLP ens.),f16,0.013462656169220969
+D11,1,193,ANN (top-3 MLP ens.),f17,-0.022609390981104455
+D11,1,193,ANN (top-3 MLP ens.),f18,0.0017685450302706662
+D11,1,805,ANN (top-3 MLP ens.),f0,0.0
+D11,1,805,ANN (top-3 MLP ens.),f1,0.0
+D11,1,805,ANN (top-3 MLP ens.),f2,-0.23270364530810017
+D11,1,805,ANN (top-3 MLP ens.),f3,-0.058622242518251225
+D11,1,805,ANN (top-3 MLP ens.),f4,0.15941769325541427
+D11,1,805,ANN (top-3 MLP ens.),f5,0.20034373386833168
+D11,1,805,ANN (top-3 MLP ens.),f6,0.10333236504056695
+D11,1,805,ANN (top-3 MLP ens.),f7,0.041421394122816015
+D11,1,805,ANN (top-3 MLP ens.),f8,0.10056248464976715
+D11,1,805,ANN (top-3 MLP ens.),f9,-0.04198412825465448
+D11,1,805,ANN (top-3 MLP ens.),f10,-0.022007286980908133
+D11,1,805,ANN (top-3 MLP ens.),f11,0.009256867471465544
+D11,1,805,ANN (top-3 MLP ens.),f12,-0.019926182065990904
+D11,1,805,ANN (top-3 MLP ens.),f13,0.011159592522310233
+D11,1,805,ANN (top-3 MLP ens.),f14,-0.04780947427068207
+D11,1,805,ANN (top-3 MLP ens.),f15,0.007712686277599583
+D11,1,805,ANN (top-3 MLP ens.),f16,0.009999542781144033
+D11,1,805,ANN (top-3 MLP ens.),f17,-0.04776015672203504
+D11,1,805,ANN (top-3 MLP ens.),f18,-0.006736203013625969
+D11,1,495,ANN (top-3 MLP ens.),f0,0.0
+D11,1,495,ANN (top-3 MLP ens.),f1,0.0
+D11,1,495,ANN (top-3 MLP ens.),f2,-0.5872817297296439
+D11,1,495,ANN (top-3 MLP ens.),f3,-0.04485135151913983
+D11,1,495,ANN (top-3 MLP ens.),f4,0.14151606330320168
+D11,1,495,ANN (top-3 MLP ens.),f5,0.15321667574278688
+D11,1,495,ANN (top-3 MLP ens.),f6,0.10784585119397493
+D11,1,495,ANN (top-3 MLP ens.),f7,0.0064021403587064775
+D11,1,495,ANN (top-3 MLP ens.),f8,-0.052290576988578204
+D11,1,495,ANN (top-3 MLP ens.),f9,-0.0008297556345286874
+D11,1,495,ANN (top-3 MLP ens.),f10,-0.027154302020923456
+D11,1,495,ANN (top-3 MLP ens.),f11,0.01587304007548382
+D11,1,495,ANN (top-3 MLP ens.),f12,-0.028517332908867512
+D11,1,495,ANN (top-3 MLP ens.),f13,-0.01928619435699084
+D11,1,495,ANN (top-3 MLP ens.),f14,-0.12329873173487468
+D11,1,495,ANN (top-3 MLP ens.),f15,-0.02193796714440159
+D11,1,495,ANN (top-3 MLP ens.),f16,-0.0020386782003090588
+D11,1,495,ANN (top-3 MLP ens.),f17,0.030306307750812875
+D11,1,495,ANN (top-3 MLP ens.),f18,0.01098968562862087
+D11,1,62,ANN (top-3 MLP ens.),f0,0.0
+D11,1,62,ANN (top-3 MLP ens.),f1,0.0
+D11,1,62,ANN (top-3 MLP ens.),f2,-0.2813298322288791
+D11,1,62,ANN (top-3 MLP ens.),f3,0.021676232341411715
+D11,1,62,ANN (top-3 MLP ens.),f4,0.09354613364688535
+D11,1,62,ANN (top-3 MLP ens.),f5,0.05261262359794117
+D11,1,62,ANN (top-3 MLP ens.),f6,0.07986550878209212
+D11,1,62,ANN (top-3 MLP ens.),f7,-0.0263274526256367
+D11,1,62,ANN (top-3 MLP ens.),f8,-0.07269134327561695
+D11,1,62,ANN (top-3 MLP ens.),f9,0.005258949569042194
+D11,1,62,ANN (top-3 MLP ens.),f10,0.007358193305392456
+D11,1,62,ANN (top-3 MLP ens.),f11,0.0041838346729752875
+D11,1,62,ANN (top-3 MLP ens.),f12,0.013620023508550138
+D11,1,62,ANN (top-3 MLP ens.),f13,-0.048385694486327985
+D11,1,62,ANN (top-3 MLP ens.),f14,-0.09611556808903317
+D11,1,62,ANN (top-3 MLP ens.),f15,-0.07083437221625592
+D11,1,62,ANN (top-3 MLP ens.),f16,-0.02186281075936058
+D11,1,62,ANN (top-3 MLP ens.),f17,0.05239554572078464
+D11,1,62,ANN (top-3 MLP ens.),f18,-0.029545329470499284
+D11,1,155,ANN (top-3 MLP ens.),f0,0.0
+D11,1,155,ANN (top-3 MLP ens.),f1,0.0
+D11,1,155,ANN (top-3 MLP ens.),f2,0.24951550470644604
+D11,1,155,ANN (top-3 MLP ens.),f3,-0.019729996981236272
+D11,1,155,ANN (top-3 MLP ens.),f4,-0.1002615884650235
+D11,1,155,ANN (top-3 MLP ens.),f5,-0.024412067647263353
+D11,1,155,ANN (top-3 MLP ens.),f6,-0.07824261567334075
+D11,1,155,ANN (top-3 MLP ens.),f7,-0.015350895024930459
+D11,1,155,ANN (top-3 MLP ens.),f8,-0.0411685905552068
+D11,1,155,ANN (top-3 MLP ens.),f9,0.01588078186458185
+D11,1,155,ANN (top-3 MLP ens.),f10,-0.01060958801951974
+D11,1,155,ANN (top-3 MLP ens.),f11,0.04810730577617951
+D11,1,155,ANN (top-3 MLP ens.),f12,-0.005265533782462986
+D11,1,155,ANN (top-3 MLP ens.),f13,-0.012849132834737736
+D11,1,155,ANN (top-3 MLP ens.),f14,-0.042819096104496086
+D11,1,155,ANN (top-3 MLP ens.),f15,-0.020870726952581808
+D11,1,155,ANN (top-3 MLP ens.),f16,0.0014720573998305692
+D11,1,155,ANN (top-3 MLP ens.),f17,0.015240772733360424
+D11,1,155,ANN (top-3 MLP ens.),f18,-0.011426497457256699
+D11,1,193,Random Forest,f0,0.0
+D11,1,193,Random Forest,f1,0.0
+D11,1,193,Random Forest,f2,0.12975364474602408
+D11,1,193,Random Forest,f3,0.05967808275023018
+D11,1,193,Random Forest,f4,0.005495053146017295
+D11,1,193,Random Forest,f5,-0.04671292059619063
+D11,1,193,Random Forest,f6,-0.042885112417697664
+D11,1,193,Random Forest,f7,-0.04638634328941349
+D11,1,193,Random Forest,f8,-0.026021308420253183
+D11,1,193,Random Forest,f9,0.013521409379950338
+D11,1,193,Random Forest,f10,-0.005106613071156431
+D11,1,193,Random Forest,f11,0.008117600255069794
+D11,1,193,Random Forest,f12,-0.01622293231180761
+D11,1,193,Random Forest,f13,-0.008596347342590564
+D11,1,193,Random Forest,f14,-0.06124844430778574
+D11,1,193,Random Forest,f15,-0.04631643288123012
+D11,1,193,Random Forest,f16,-0.022648092361879913
+D11,1,193,Random Forest,f17,0.0021091525535702578
+D11,1,193,Random Forest,f18,-0.0053759447655796645
+D11,1,805,Random Forest,f0,0.0
+D11,1,805,Random Forest,f1,0.0
+D11,1,805,Random Forest,f2,-0.04952332234759063
+D11,1,805,Random Forest,f3,-0.04093692872521213
+D11,1,805,Random Forest,f4,-0.007850656396966329
+D11,1,805,Random Forest,f5,0.026445847193012576
+D11,1,805,Random Forest,f6,0.030152594216523533
+D11,1,805,Random Forest,f7,0.0419528758091203
+D11,1,805,Random Forest,f8,0.0688514751423822
+D11,1,805,Random Forest,f9,-0.020460881472530293
+D11,1,805,Random Forest,f10,-0.01981008698136298
+D11,1,805,Random Forest,f11,0.001586123502684697
+D11,1,805,Random Forest,f12,-0.0069558212163676175
+D11,1,805,Random Forest,f13,-0.012037802932706596
+D11,1,805,Random Forest,f14,-0.06819165386710971
+D11,1,805,Random Forest,f15,-0.05024593513045399
+D11,1,805,Random Forest,f16,0.00028242900285913784
+D11,1,805,Random Forest,f17,-0.004627548026247398
+D11,1,805,Random Forest,f18,-0.011117032249740626
+D11,1,495,Random Forest,f0,0.0
+D11,1,495,Random Forest,f1,0.0
+D11,1,495,Random Forest,f2,-0.09638262406692553
+D11,1,495,Random Forest,f3,-0.04072094919630414
+D11,1,495,Random Forest,f4,-0.0050929438471649865
+D11,1,495,Random Forest,f5,0.025061231798000398
+D11,1,495,Random Forest,f6,0.025282112667396574
+D11,1,495,Random Forest,f7,0.03545940464218288
+D11,1,495,Random Forest,f8,-0.014714448894004618
+D11,1,495,Random Forest,f9,0.00833593270830333
+D11,1,495,Random Forest,f10,0.014428407541034664
+D11,1,495,Random Forest,f11,0.01626206812178665
+D11,1,495,Random Forest,f12,-0.01510841467754538
+D11,1,495,Random Forest,f13,-0.019738083599920755
+D11,1,495,Random Forest,f14,-0.08163597070500211
+D11,1,495,Random Forest,f15,-0.04561598519924862
+D11,1,495,Random Forest,f16,0.008176027299997451
+D11,1,495,Random Forest,f17,0.013072333594837799
+D11,1,495,Random Forest,f18,0.004025737643616572
+D11,1,62,Random Forest,f0,0.0
+D11,1,62,Random Forest,f1,0.0
+D11,1,62,Random Forest,f2,-0.041546542357322976
+D11,1,62,Random Forest,f3,-0.014707288132434751
+D11,1,62,Random Forest,f4,-0.00016708504169340082
+D11,1,62,Random Forest,f5,0.009318933356320272
+D11,1,62,Random Forest,f6,0.022977005722392113
+D11,1,62,Random Forest,f7,0.022968058242076494
+D11,1,62,Random Forest,f8,-0.03976287251715131
+D11,1,62,Random Forest,f9,-0.015338046292849426
+D11,1,62,Random Forest,f10,-0.004606184302849305
+D11,1,62,Random Forest,f11,0.0038723129720250543
+D11,1,62,Random Forest,f12,0.01858890705698367
+D11,1,62,Random Forest,f13,-0.01102236707574641
+D11,1,62,Random Forest,f14,-0.06872106443422225
+D11,1,62,Random Forest,f15,-0.06732383339843448
+D11,1,62,Random Forest,f16,-0.019902669993353255
+D11,1,62,Random Forest,f17,0.017264562705679432
+D11,1,62,Random Forest,f18,-0.009775792729169916
+D11,1,155,Random Forest,f0,0.0
+D11,1,155,Random Forest,f1,0.0
+D11,1,155,Random Forest,f2,0.009052193162925297
+D11,1,155,Random Forest,f3,0.0015804987620522653
+D11,1,155,Random Forest,f4,-0.008456038947129959
+D11,1,155,Random Forest,f5,0.005180874054110453
+D11,1,155,Random Forest,f6,-0.012822496996866797
+D11,1,155,Random Forest,f7,-0.03910982393646993
+D11,1,155,Random Forest,f8,-0.029981601511762945
+D11,1,155,Random Forest,f9,0.017512866143211975
+D11,1,155,Random Forest,f10,0.004036536744582833
+D11,1,155,Random Forest,f11,0.021808440639739676
+D11,1,155,Random Forest,f12,-0.010898595262121478
+D11,1,155,Random Forest,f13,-0.013620075285592625
+D11,1,155,Random Forest,f14,-0.07331338563463766
+D11,1,155,Random Forest,f15,-0.052200170385813635
+D11,1,155,Random Forest,f16,0.0012094000762966745
+D11,1,155,Random Forest,f17,-0.0049505107348092854
+D11,1,155,Random Forest,f18,-0.009743154808808824
+D11,2,172,ANN (top-3 MLP ens.),f0,0.0
+D11,2,172,ANN (top-3 MLP ens.),f1,0.0
+D11,2,172,ANN (top-3 MLP ens.),f2,-0.5848684905759629
+D11,2,172,ANN (top-3 MLP ens.),f3,-0.047206939394398684
+D11,2,172,ANN (top-3 MLP ens.),f4,0.19635129823923247
+D11,2,172,ANN (top-3 MLP ens.),f5,0.07130340740557131
+D11,2,172,ANN (top-3 MLP ens.),f6,0.10088197350592601
+D11,2,172,ANN (top-3 MLP ens.),f7,0.008053212408034995
+D11,2,172,ANN (top-3 MLP ens.),f8,-0.025958917888590578
+D11,2,172,ANN (top-3 MLP ens.),f9,0.0035878075123021726
+D11,2,172,ANN (top-3 MLP ens.),f10,-0.0027735050859728633
+D11,2,172,ANN (top-3 MLP ens.),f11,0.05418613210864823
+D11,2,172,ANN (top-3 MLP ens.),f12,-0.03199236037309199
+D11,2,172,ANN (top-3 MLP ens.),f13,0.008608205369084647
+D11,2,172,ANN (top-3 MLP ens.),f14,-0.07517755116685677
+D11,2,172,ANN (top-3 MLP ens.),f15,-0.03466194427021345
+D11,2,172,ANN (top-3 MLP ens.),f16,-0.01865949839793898
+D11,2,172,ANN (top-3 MLP ens.),f17,-0.0012909197946682448
+D11,2,172,ANN (top-3 MLP ens.),f18,-0.011979972605133223
+D11,2,73,ANN (top-3 MLP ens.),f0,0.0
+D11,2,73,ANN (top-3 MLP ens.),f1,0.0
+D11,2,73,ANN (top-3 MLP ens.),f2,0.6085711109146308
+D11,2,73,ANN (top-3 MLP ens.),f3,0.02441153144157285
+D11,2,73,ANN (top-3 MLP ens.),f4,-0.20852771791622826
+D11,2,73,ANN (top-3 MLP ens.),f5,-0.1841272268863613
+D11,2,73,ANN (top-3 MLP ens.),f6,-0.08363275466321961
+D11,2,73,ANN (top-3 MLP ens.),f7,0.0006659019729681196
+D11,2,73,ANN (top-3 MLP ens.),f8,-0.0035831551586146767
+D11,2,73,ANN (top-3 MLP ens.),f9,-0.025975633237895257
+D11,2,73,ANN (top-3 MLP ens.),f10,-0.019584330808850695
+D11,2,73,ANN (top-3 MLP ens.),f11,0.004458001083546042
+D11,2,73,ANN (top-3 MLP ens.),f12,0.08157199661333067
+D11,2,73,ANN (top-3 MLP ens.),f13,0.01096378596947784
+D11,2,73,ANN (top-3 MLP ens.),f14,-0.058028814345360294
+D11,2,73,ANN (top-3 MLP ens.),f15,-0.012529424779417408
+D11,2,73,ANN (top-3 MLP ens.),f16,-0.0042572251344650276
+D11,2,73,ANN (top-3 MLP ens.),f17,0.010483417263288154
+D11,2,73,ANN (top-3 MLP ens.),f18,0.01566300945176201
+D11,2,560,ANN (top-3 MLP ens.),f0,0.0
+D11,2,560,ANN (top-3 MLP ens.),f1,0.0
+D11,2,560,ANN (top-3 MLP ens.),f2,-0.2874233673165476
+D11,2,560,ANN (top-3 MLP ens.),f3,0.01623254822758674
+D11,2,560,ANN (top-3 MLP ens.),f4,0.06035575457359333
+D11,2,560,ANN (top-3 MLP ens.),f5,0.08782703428424098
+D11,2,560,ANN (top-3 MLP ens.),f6,0.04062184439254778
+D11,2,560,ANN (top-3 MLP ens.),f7,0.04432351339853406
+D11,2,560,ANN (top-3 MLP ens.),f8,0.0716315271788346
+D11,2,560,ANN (top-3 MLP ens.),f9,-0.020227929097758196
+D11,2,560,ANN (top-3 MLP ens.),f10,-0.038199417134624276
+D11,2,560,ANN (top-3 MLP ens.),f11,-0.10620285233213816
+D11,2,560,ANN (top-3 MLP ens.),f12,0.07310456187837258
+D11,2,560,ANN (top-3 MLP ens.),f13,-0.013446178648174743
+D11,2,560,ANN (top-3 MLP ens.),f14,-0.03607172855311338
+D11,2,560,ANN (top-3 MLP ens.),f15,-0.023849519814559756
+D11,2,560,ANN (top-3 MLP ens.),f16,0.034205735028097387
+D11,2,560,ANN (top-3 MLP ens.),f17,0.01722107883124365
+D11,2,560,ANN (top-3 MLP ens.),f18,-0.004836416302946283
+D11,2,634,ANN (top-3 MLP ens.),f0,0.0
+D11,2,634,ANN (top-3 MLP ens.),f1,0.0
+D11,2,634,ANN (top-3 MLP ens.),f2,-0.31573444101185866
+D11,2,634,ANN (top-3 MLP ens.),f3,0.031124831524692857
+D11,2,634,ANN (top-3 MLP ens.),f4,0.04480940438035681
+D11,2,634,ANN (top-3 MLP ens.),f5,0.06027157596723237
+D11,2,634,ANN (top-3 MLP ens.),f6,0.011485189119620145
+D11,2,634,ANN (top-3 MLP ens.),f7,-0.03846810489349312
+D11,2,634,ANN (top-3 MLP ens.),f8,-0.019521580413309914
+D11,2,634,ANN (top-3 MLP ens.),f9,-0.01910697317014028
+D11,2,634,ANN (top-3 MLP ens.),f10,0.018089943660228487
+D11,2,634,ANN (top-3 MLP ens.),f11,0.03134725478628433
+D11,2,634,ANN (top-3 MLP ens.),f12,-0.015165478789470723
+D11,2,634,ANN (top-3 MLP ens.),f13,-0.015726809655804537
+D11,2,634,ANN (top-3 MLP ens.),f14,-0.04419812400243908
+D11,2,634,ANN (top-3 MLP ens.),f15,0.003540253778425562
+D11,2,634,ANN (top-3 MLP ens.),f16,-0.00828898241548648
+D11,2,634,ANN (top-3 MLP ens.),f17,-0.033767007664009696
+D11,2,634,ANN (top-3 MLP ens.),f18,0.02534613045385904
+D11,2,450,ANN (top-3 MLP ens.),f0,0.0
+D11,2,450,ANN (top-3 MLP ens.),f1,0.0
+D11,2,450,ANN (top-3 MLP ens.),f2,-0.588328967161362
+D11,2,450,ANN (top-3 MLP ens.),f3,-0.05178434563373166
+D11,2,450,ANN (top-3 MLP ens.),f4,0.1716399923275466
+D11,2,450,ANN (top-3 MLP ens.),f5,0.1489774847984057
+D11,2,450,ANN (top-3 MLP ens.),f6,0.09599939140004984
+D11,2,450,ANN (top-3 MLP ens.),f7,-0.004714025271494809
+D11,2,450,ANN (top-3 MLP ens.),f8,-0.02447358799666443
+D11,2,450,ANN (top-3 MLP ens.),f9,-0.0003441106537865396
+D11,2,450,ANN (top-3 MLP ens.),f10,-0.001898485723716553
+D11,2,450,ANN (top-3 MLP ens.),f11,0.06188957908802399
+D11,2,450,ANN (top-3 MLP ens.),f12,-0.06580775622284661
+D11,2,450,ANN (top-3 MLP ens.),f13,0.044170266998434245
+D11,2,450,ANN (top-3 MLP ens.),f14,-0.04786873246277216
+D11,2,450,ANN (top-3 MLP ens.),f15,-0.017846739666158865
+D11,2,450,ANN (top-3 MLP ens.),f16,0.05890186964504678
+D11,2,450,ANN (top-3 MLP ens.),f17,-0.011817916042364637
+D11,2,450,ANN (top-3 MLP ens.),f18,-0.005790001075692007
+D11,2,172,Random Forest,f0,0.0
+D11,2,172,Random Forest,f1,0.0
+D11,2,172,Random Forest,f2,-0.1050751018082007
+D11,2,172,Random Forest,f3,-0.047691598714136973
+D11,2,172,Random Forest,f4,-0.007942279924310814
+D11,2,172,Random Forest,f5,0.014480885472516847
+D11,2,172,Random Forest,f6,0.028495108936606808
+D11,2,172,Random Forest,f7,0.03782857512443616
+D11,2,172,Random Forest,f8,-0.011100738066109958
+D11,2,172,Random Forest,f9,-0.008810540250747078
+D11,2,172,Random Forest,f10,0.000800531400261436
+D11,2,172,Random Forest,f11,0.013645120377431628
+D11,2,172,Random Forest,f12,-0.002950850898166626
+D11,2,172,Random Forest,f13,-0.020184515846096387
+D11,2,172,Random Forest,f14,-0.07371072227108777
+D11,2,172,Random Forest,f15,-0.045262683431759314
+D11,2,172,Random Forest,f16,-0.0049953147736661015
+D11,2,172,Random Forest,f17,0.009591206467049638
+D11,2,172,Random Forest,f18,0.0020145311545985587
+D11,2,73,Random Forest,f0,0.0
+D11,2,73,Random Forest,f1,0.0
+D11,2,73,Random Forest,f2,0.14327436752686262
+D11,2,73,Random Forest,f3,0.049453705086122075
+D11,2,73,Random Forest,f4,0.002443629511598657
+D11,2,73,Random Forest,f5,-0.021481517143070138
+D11,2,73,Random Forest,f6,-0.04766497831875447
+D11,2,73,Random Forest,f7,-0.041027947506844166
+D11,2,73,Random Forest,f8,-0.0260191006696682
+D11,2,73,Random Forest,f9,-0.019932397802497615
+D11,2,73,Random Forest,f10,0.003110970589569466
+D11,2,73,Random Forest,f11,-0.003906246005173714
+D11,2,73,Random Forest,f12,0.011054976298747307
+D11,2,73,Random Forest,f13,0.035444547677786646
+D11,2,73,Random Forest,f14,-0.07353879484725
+D11,2,73,Random Forest,f15,-0.04119783470924077
+D11,2,73,Random Forest,f16,0.0001838337395435668
+D11,2,73,Random Forest,f17,0.011123091812164953
+D11,2,73,Random Forest,f18,0.004073774045768505
+D11,2,560,Random Forest,f0,0.0
+D11,2,560,Random Forest,f1,0.0
+D11,2,560,Random Forest,f2,-0.04163319094379113
+D11,2,560,Random Forest,f3,-0.013625020013731299
+D11,2,560,Random Forest,f4,0.00531858627643815
+D11,2,560,Random Forest,f5,0.013760780577944788
+D11,2,560,Random Forest,f6,0.029924769366950658
+D11,2,560,Random Forest,f7,0.020783715586232047
+D11,2,560,Random Forest,f8,0.05285579900989744
+D11,2,560,Random Forest,f9,-0.015097163208801376
+D11,2,560,Random Forest,f10,-0.020494769675579835
+D11,2,560,Random Forest,f11,-0.034261541716130786
+D11,2,560,Random Forest,f12,0.00990805598124635
+D11,2,560,Random Forest,f13,-0.023288199949827084
+D11,2,560,Random Forest,f14,-0.061814198675483545
+D11,2,560,Random Forest,f15,-0.042370596373569866
+D11,2,560,Random Forest,f16,0.009171954912366224
+D11,2,560,Random Forest,f17,0.010123587500786613
+D11,2,560,Random Forest,f18,-0.012240449473314242
+D11,2,634,Random Forest,f0,0.0
+D11,2,634,Random Forest,f1,0.0
+D11,2,634,Random Forest,f2,-0.05317532798549969
+D11,2,634,Random Forest,f3,-0.0042752126255196305
+D11,2,634,Random Forest,f4,-0.0069606274648243895
+D11,2,634,Random Forest,f5,0.010393419494926085
+D11,2,634,Random Forest,f6,0.0003137677266433439
+D11,2,634,Random Forest,f7,-0.028195920990274882
+D11,2,634,Random Forest,f8,0.00795491349229092
+D11,2,634,Random Forest,f9,0.026001953297405917
+D11,2,634,Random Forest,f10,-0.0021156969297808493
+D11,2,634,Random Forest,f11,0.007582985661909208
+D11,2,634,Random Forest,f12,-0.0006525552538349784
+D11,2,634,Random Forest,f13,-0.024956450657937994
+D11,2,634,Random Forest,f14,-0.05869028835888887
+D11,2,634,Random Forest,f15,-0.037968892291642645
+D11,2,634,Random Forest,f16,-0.0027908046746189853
+D11,2,634,Random Forest,f17,0.0026438993562456236
+D11,2,634,Random Forest,f18,-0.000148376685841931
+D11,2,450,Random Forest,f0,0.0
+D11,2,450,Random Forest,f1,0.0
+D11,2,450,Random Forest,f2,-0.10791677424046817
+D11,2,450,Random Forest,f3,-0.04819286316938453
+D11,2,450,Random Forest,f4,-0.005751627215927056
+D11,2,450,Random Forest,f5,0.01116973767007801
+D11,2,450,Random Forest,f6,0.024345017482172857
+D11,2,450,Random Forest,f7,0.038711654091941626
+D11,2,450,Random Forest,f8,-0.032286789636256884
+D11,2,450,Random Forest,f9,-0.004487364727293204
+D11,2,450,Random Forest,f10,0.0024347352203818668
+D11,2,450,Random Forest,f11,0.020492918060398334
+D11,2,450,Random Forest,f12,-0.020204591658523494
+D11,2,450,Random Forest,f13,0.0072704491689637284
+D11,2,450,Random Forest,f14,-0.05891025237668358
+D11,2,450,Random Forest,f15,-0.05008972073026498
+D11,2,450,Random Forest,f16,-0.00012766376739749256
+D11,2,450,Random Forest,f17,-0.00434414752708288
+D11,2,450,Random Forest,f18,-0.006868011114151045
+D11,3,216,ANN (top-3 MLP ens.),f0,0.0
+D11,3,216,ANN (top-3 MLP ens.),f1,0.0
+D11,3,216,ANN (top-3 MLP ens.),f2,-0.5749142351236358
+D11,3,216,ANN (top-3 MLP ens.),f3,0.00430041570658751
+D11,3,216,ANN (top-3 MLP ens.),f4,0.1705054135271765
+D11,3,216,ANN (top-3 MLP ens.),f5,0.1307316213118823
+D11,3,216,ANN (top-3 MLP ens.),f6,0.06284408636688733
+D11,3,216,ANN (top-3 MLP ens.),f7,0.0562810978610697
+D11,3,216,ANN (top-3 MLP ens.),f8,0.022345086692612533
+D11,3,216,ANN (top-3 MLP ens.),f9,-0.012251137911975024
+D11,3,216,ANN (top-3 MLP ens.),f10,-0.0368574768424997
+D11,3,216,ANN (top-3 MLP ens.),f11,0.04707312198320486
+D11,3,216,ANN (top-3 MLP ens.),f12,-0.014085424020569665
+D11,3,216,ANN (top-3 MLP ens.),f13,0.024694959723975413
+D11,3,216,ANN (top-3 MLP ens.),f14,-0.08898543123522794
+D11,3,216,ANN (top-3 MLP ens.),f15,-0.03384168220262264
+D11,3,216,ANN (top-3 MLP ens.),f16,0.02976583974587016
+D11,3,216,ANN (top-3 MLP ens.),f17,0.047111495318917646
+D11,3,216,ANN (top-3 MLP ens.),f18,0.012816551340131295
+D11,3,1134,ANN (top-3 MLP ens.),f0,0.0
+D11,3,1134,ANN (top-3 MLP ens.),f1,0.0
+D11,3,1134,ANN (top-3 MLP ens.),f2,-0.5818667931981011
+D11,3,1134,ANN (top-3 MLP ens.),f3,0.030004563047167775
+D11,3,1134,ANN (top-3 MLP ens.),f4,0.1673685944183853
+D11,3,1134,ANN (top-3 MLP ens.),f5,0.11887034600860981
+D11,3,1134,ANN (top-3 MLP ens.),f6,0.0818438527843659
+D11,3,1134,ANN (top-3 MLP ens.),f7,0.0401831187070272
+D11,3,1134,ANN (top-3 MLP ens.),f8,0.006433069691749757
+D11,3,1134,ANN (top-3 MLP ens.),f9,0.009883856666204543
+D11,3,1134,ANN (top-3 MLP ens.),f10,-0.011420250379819938
+D11,3,1134,ANN (top-3 MLP ens.),f11,0.031696120484599896
+D11,3,1134,ANN (top-3 MLP ens.),f12,-0.04689757427229066
+D11,3,1134,ANN (top-3 MLP ens.),f13,-0.003615922161706758
+D11,3,1134,ANN (top-3 MLP ens.),f14,-0.05135661685851229
+D11,3,1134,ANN (top-3 MLP ens.),f15,-0.02968730332084983
+D11,3,1134,ANN (top-3 MLP ens.),f16,-0.0011838095514081239
+D11,3,1134,ANN (top-3 MLP ens.),f17,-0.006549886304097308
+D11,3,1134,ANN (top-3 MLP ens.),f18,0.02850042334128744
+D11,3,303,ANN (top-3 MLP ens.),f0,0.0
+D11,3,303,ANN (top-3 MLP ens.),f1,0.0
+D11,3,303,ANN (top-3 MLP ens.),f2,0.6127413097233102
+D11,3,303,ANN (top-3 MLP ens.),f3,-0.04050341639315296
+D11,3,303,ANN (top-3 MLP ens.),f4,-0.23370252807849726
+D11,3,303,ANN (top-3 MLP ens.),f5,-0.14657023916359022
+D11,3,303,ANN (top-3 MLP ens.),f6,-0.14513699565044194
+D11,3,303,ANN (top-3 MLP ens.),f7,-0.026627728907599714
+D11,3,303,ANN (top-3 MLP ens.),f8,0.01198446516098481
+D11,3,303,ANN (top-3 MLP ens.),f9,0.02546349171544414
+D11,3,303,ANN (top-3 MLP ens.),f10,0.013499437646648143
+D11,3,303,ANN (top-3 MLP ens.),f11,0.004336265043336284
+D11,3,303,ANN (top-3 MLP ens.),f12,0.0403198291098068
+D11,3,303,ANN (top-3 MLP ens.),f13,0.017644355856892228
+D11,3,303,ANN (top-3 MLP ens.),f14,-0.08037328741407941
+D11,3,303,ANN (top-3 MLP ens.),f15,-0.0031379093523884816
+D11,3,303,ANN (top-3 MLP ens.),f16,-0.02456254619668407
+D11,3,303,ANN (top-3 MLP ens.),f17,-0.0012642363689964221
+D11,3,303,ANN (top-3 MLP ens.),f18,0.03478980683899393
+D11,3,570,ANN (top-3 MLP ens.),f0,0.0
+D11,3,570,ANN (top-3 MLP ens.),f1,0.0
+D11,3,570,ANN (top-3 MLP ens.),f2,-0.6043481663027707
+D11,3,570,ANN (top-3 MLP ens.),f3,0.001519518027964433
+D11,3,570,ANN (top-3 MLP ens.),f4,0.17569837005605507
+D11,3,570,ANN (top-3 MLP ens.),f5,0.14952626762715474
+D11,3,570,ANN (top-3 MLP ens.),f6,0.0838523710716846
+D11,3,570,ANN (top-3 MLP ens.),f7,0.009227529008418599
+D11,3,570,ANN (top-3 MLP ens.),f8,0.037620154507357846
+D11,3,570,ANN (top-3 MLP ens.),f9,-0.032708487235733635
+D11,3,570,ANN (top-3 MLP ens.),f10,0.018249706591080515
+D11,3,570,ANN (top-3 MLP ens.),f11,0.03528102832977069
+D11,3,570,ANN (top-3 MLP ens.),f12,-0.045664627738456226
+D11,3,570,ANN (top-3 MLP ens.),f13,0.02206220945698716
+D11,3,570,ANN (top-3 MLP ens.),f14,-0.07893176716215697
+D11,3,570,ANN (top-3 MLP ens.),f15,-0.01730285980048879
+D11,3,570,ANN (top-3 MLP ens.),f16,-0.004695053054272992
+D11,3,570,ANN (top-3 MLP ens.),f17,-0.012782539202561213
+D11,3,570,ANN (top-3 MLP ens.),f18,0.013183863412166768
+D11,3,716,ANN (top-3 MLP ens.),f0,0.0
+D11,3,716,ANN (top-3 MLP ens.),f1,0.0
+D11,3,716,ANN (top-3 MLP ens.),f2,0.280087746404366
+D11,3,716,ANN (top-3 MLP ens.),f3,-0.043651921630695326
+D11,3,716,ANN (top-3 MLP ens.),f4,-0.020132809465910798
+D11,3,716,ANN (top-3 MLP ens.),f5,0.0341582607908041
+D11,3,716,ANN (top-3 MLP ens.),f6,-0.07279967300261805
+D11,3,716,ANN (top-3 MLP ens.),f7,-0.05100921859363196
+D11,3,716,ANN (top-3 MLP ens.),f8,-0.020595659525354797
+D11,3,716,ANN (top-3 MLP ens.),f9,0.0016996300337638582
+D11,3,716,ANN (top-3 MLP ens.),f10,-0.018302710930851458
+D11,3,716,ANN (top-3 MLP ens.),f11,0.041132071925840646
+D11,3,716,ANN (top-3 MLP ens.),f12,0.0027393259087865737
+D11,3,716,ANN (top-3 MLP ens.),f13,0.06028128664253306
+D11,3,716,ANN (top-3 MLP ens.),f14,-0.11820191138248427
+D11,3,716,ANN (top-3 MLP ens.),f15,-0.01393706962507508
+D11,3,716,ANN (top-3 MLP ens.),f16,-0.005812894303185189
+D11,3,716,ANN (top-3 MLP ens.),f17,0.03051243873787253
+D11,3,716,ANN (top-3 MLP ens.),f18,0.01982591163009057
+D11,3,216,Random Forest,f0,0.0
+D11,3,216,Random Forest,f1,0.0
+D11,3,216,Random Forest,f2,-0.10171750224910073
+D11,3,216,Random Forest,f3,-0.03776917558272486
+D11,3,216,Random Forest,f4,-0.007172668773888351
+D11,3,216,Random Forest,f5,0.020400738049558307
+D11,3,216,Random Forest,f6,0.030355433370229962
+D11,3,216,Random Forest,f7,0.03531887833600559
+D11,3,216,Random Forest,f8,0.06966467333496687
+D11,3,216,Random Forest,f9,-0.01353379161311368
+D11,3,216,Random Forest,f10,-0.01590393642257126
+D11,3,216,Random Forest,f11,0.01482826799729198
+D11,3,216,Random Forest,f12,-0.0006949095865315623
+D11,3,216,Random Forest,f13,-0.01692010327763563
+D11,3,216,Random Forest,f14,-0.054776799118335974
+D11,3,216,Random Forest,f15,-0.039847115240320224
+D11,3,216,Random Forest,f16,-0.004138402808890518
+D11,3,216,Random Forest,f17,0.0016851326290849653
+D11,3,216,Random Forest,f18,0.0033667858726225365
+D11,3,1134,Random Forest,f0,0.0
+D11,3,1134,Random Forest,f1,0.0
+D11,3,1134,Random Forest,f2,-0.09452293794640658
+D11,3,1134,Random Forest,f3,-0.03752353480598861
+D11,3,1134,Random Forest,f4,-0.009738225394785605
+D11,3,1134,Random Forest,f5,0.012246052144363377
+D11,3,1134,Random Forest,f6,0.03533919840635287
+D11,3,1134,Random Forest,f7,0.03459892757579657
+D11,3,1134,Random Forest,f8,-0.03523881504404793
+D11,3,1134,Random Forest,f9,-0.006388916103210862
+D11,3,1134,Random Forest,f10,0.003957144093940889
+D11,3,1134,Random Forest,f11,-0.000630259177914879
+D11,3,1134,Random Forest,f12,-0.011264952313133276
+D11,3,1134,Random Forest,f13,-0.017879303179423083
+D11,3,1134,Random Forest,f14,-0.0449623031820232
+D11,3,1134,Random Forest,f15,-0.04519579041178284
+D11,3,1134,Random Forest,f16,-0.000851440310025225
+D11,3,1134,Random Forest,f17,0.005473229228380511
+D11,3,1134,Random Forest,f18,0.00230128996995754
+D11,3,303,Random Forest,f0,0.0
+D11,3,303,Random Forest,f1,0.0
+D11,3,303,Random Forest,f2,0.11581531077658007
+D11,3,303,Random Forest,f3,0.0418421602154506
+D11,3,303,Random Forest,f4,0.0013301229299402147
+D11,3,303,Random Forest,f5,-0.016875530579138463
+D11,3,303,Random Forest,f6,-0.050390053684786364
+D11,3,303,Random Forest,f7,-0.015846135691319305
+D11,3,303,Random Forest,f8,-0.024791391082047722
+D11,3,303,Random Forest,f9,0.009545158615917216
+D11,3,303,Random Forest,f10,0.005735328228760753
+D11,3,303,Random Forest,f11,0.0035515442196303077
+D11,3,303,Random Forest,f12,0.013311933016647823
+D11,3,303,Random Forest,f13,-0.012951297592921131
+D11,3,303,Random Forest,f14,-0.06433640080195642
+D11,3,303,Random Forest,f15,-0.04621707226921099
+D11,3,303,Random Forest,f16,-0.00608405953795521
+D11,3,303,Random Forest,f17,0.01235838273758048
+D11,3,303,Random Forest,f18,0.004484643116701595
+D11,3,570,Random Forest,f0,0.0
+D11,3,570,Random Forest,f1,0.0
+D11,3,570,Random Forest,f2,-0.09579017714440646
+D11,3,570,Random Forest,f3,-0.04200503547976786
+D11,3,570,Random Forest,f4,-0.00509044347450152
+D11,3,570,Random Forest,f5,0.013958439133222415
+D11,3,570,Random Forest,f6,0.03209114999898346
+D11,3,570,Random Forest,f7,0.026804668911496687
+D11,3,570,Random Forest,f8,0.05827833240864177
+D11,3,570,Random Forest,f9,-0.026483144401162163
+D11,3,570,Random Forest,f10,-0.019987229831715258
+D11,3,570,Random Forest,f11,0.014634793736800971
+D11,3,570,Random Forest,f12,-0.013216019318257326
+D11,3,570,Random Forest,f13,-0.01937760175763254
+D11,3,570,Random Forest,f14,-0.058248196891040493
+D11,3,570,Random Forest,f15,-0.045257899349237726
+D11,3,570,Random Forest,f16,-0.003506431095005808
+D11,3,570,Random Forest,f17,-0.009604221252177919
+D11,3,570,Random Forest,f18,0.008584994302773508
+D11,3,716,Random Forest,f0,0.0
+D11,3,716,Random Forest,f1,0.0
+D11,3,716,Random Forest,f2,0.009316577240641406
+D11,3,716,Random Forest,f3,0.0046704512102055075
+D11,3,716,Random Forest,f4,0.007910149650696849
+D11,3,716,Random Forest,f5,0.006392011056902942
+D11,3,716,Random Forest,f6,-0.014282792287255321
+D11,3,716,Random Forest,f7,-0.022521644550500264
+D11,3,716,Random Forest,f8,-0.004219005458619685
+D11,3,716,Random Forest,f9,0.02511035772720313
+D11,3,716,Random Forest,f10,0.010467763227292889
+D11,3,716,Random Forest,f11,0.006468174561267533
+D11,3,716,Random Forest,f12,-0.009145643799739957
+D11,3,716,Random Forest,f13,-0.01165971037261631
+D11,3,716,Random Forest,f14,-0.06480462122832338
+D11,3,716,Random Forest,f15,-0.04055563811937879
+D11,3,716,Random Forest,f16,-0.005157760499949989
+D11,3,716,Random Forest,f17,0.006981928122547872
+D11,3,716,Random Forest,f18,-0.0010561996048513633
+D11,4,439,ANN (top-3 MLP ens.),f0,0.0
+D11,4,439,ANN (top-3 MLP ens.),f1,0.0
+D11,4,439,ANN (top-3 MLP ens.),f2,0.60174778077359
+D11,4,439,ANN (top-3 MLP ens.),f3,-0.04340037922058101
+D11,4,439,ANN (top-3 MLP ens.),f4,-0.19685427930338464
+D11,4,439,ANN (top-3 MLP ens.),f5,-0.14483629929751082
+D11,4,439,ANN (top-3 MLP ens.),f6,-0.12865810776007147
+D11,4,439,ANN (top-3 MLP ens.),f7,-0.056493029548113055
+D11,4,439,ANN (top-3 MLP ens.),f8,-0.04212457596136091
+D11,4,439,ANN (top-3 MLP ens.),f9,0.04475562300927495
+D11,4,439,ANN (top-3 MLP ens.),f10,0.015538040490108658
+D11,4,439,ANN (top-3 MLP ens.),f11,0.0023779816412843715
+D11,4,439,ANN (top-3 MLP ens.),f12,0.0011741528403168206
+D11,4,439,ANN (top-3 MLP ens.),f13,-0.007096519120654762
+D11,4,439,ANN (top-3 MLP ens.),f14,-0.0583245087509916
+D11,4,439,ANN (top-3 MLP ens.),f15,-0.013576106081235483
+D11,4,439,ANN (top-3 MLP ens.),f16,-0.0013305414213803971
+D11,4,439,ANN (top-3 MLP ens.),f17,-0.005135192934009372
+D11,4,439,ANN (top-3 MLP ens.),f18,-0.013543137291742162
+D11,4,938,ANN (top-3 MLP ens.),f0,0.0
+D11,4,938,ANN (top-3 MLP ens.),f1,0.0
+D11,4,938,ANN (top-3 MLP ens.),f2,0.35848408842451396
+D11,4,938,ANN (top-3 MLP ens.),f3,-0.017238923304803182
+D11,4,938,ANN (top-3 MLP ens.),f4,-0.030283112799761702
+D11,4,938,ANN (top-3 MLP ens.),f5,-0.036873760906539876
+D11,4,938,ANN (top-3 MLP ens.),f6,-0.042059526678418224
+D11,4,938,ANN (top-3 MLP ens.),f7,0.04283545579871855
+D11,4,938,ANN (top-3 MLP ens.),f8,-0.011650812413181335
+D11,4,938,ANN (top-3 MLP ens.),f9,0.03510032280466173
+D11,4,938,ANN (top-3 MLP ens.),f10,0.05495893257433705
+D11,4,938,ANN (top-3 MLP ens.),f11,0.020231135356896558
+D11,4,938,ANN (top-3 MLP ens.),f12,-0.029882506179587768
+D11,4,938,ANN (top-3 MLP ens.),f13,0.023462576296074907
+D11,4,938,ANN (top-3 MLP ens.),f14,-0.06170874031304517
+D11,4,938,ANN (top-3 MLP ens.),f15,-0.04965745784098034
+D11,4,938,ANN (top-3 MLP ens.),f16,0.02180122671511022
+D11,4,938,ANN (top-3 MLP ens.),f17,-0.00954489686613463
+D11,4,938,ANN (top-3 MLP ens.),f18,-0.019194549748152646
+D11,4,1058,ANN (top-3 MLP ens.),f0,0.0
+D11,4,1058,ANN (top-3 MLP ens.),f1,0.0
+D11,4,1058,ANN (top-3 MLP ens.),f2,-0.3022844235662389
+D11,4,1058,ANN (top-3 MLP ens.),f3,0.014495258053531834
+D11,4,1058,ANN (top-3 MLP ens.),f4,0.06105993851582487
+D11,4,1058,ANN (top-3 MLP ens.),f5,0.022446444605823505
+D11,4,1058,ANN (top-3 MLP ens.),f6,0.04118273920701756
+D11,4,1058,ANN (top-3 MLP ens.),f7,0.01128787898195931
+D11,4,1058,ANN (top-3 MLP ens.),f8,0.04764488686211864
+D11,4,1058,ANN (top-3 MLP ens.),f9,0.02158589132114033
+D11,4,1058,ANN (top-3 MLP ens.),f10,-0.018424476153663886
+D11,4,1058,ANN (top-3 MLP ens.),f11,-0.13119423988474668
+D11,4,1058,ANN (top-3 MLP ens.),f12,0.012737201551398939
+D11,4,1058,ANN (top-3 MLP ens.),f13,-0.025314987620768375
+D11,4,1058,ANN (top-3 MLP ens.),f14,-0.012519378370246376
+D11,4,1058,ANN (top-3 MLP ens.),f15,-0.0215823603116673
+D11,4,1058,ANN (top-3 MLP ens.),f16,-0.012329809859702685
+D11,4,1058,ANN (top-3 MLP ens.),f17,0.000656338927325916
+D11,4,1058,ANN (top-3 MLP ens.),f18,-0.0017889779047210515
+D11,4,60,ANN (top-3 MLP ens.),f0,0.0
+D11,4,60,ANN (top-3 MLP ens.),f1,0.0
+D11,4,60,ANN (top-3 MLP ens.),f2,-0.26531638964296117
+D11,4,60,ANN (top-3 MLP ens.),f3,0.011876413193016532
+D11,4,60,ANN (top-3 MLP ens.),f4,0.051932982532694454
+D11,4,60,ANN (top-3 MLP ens.),f5,0.04702766130361175
+D11,4,60,ANN (top-3 MLP ens.),f6,0.008725658766021622
+D11,4,60,ANN (top-3 MLP ens.),f7,0.02318207538875992
+D11,4,60,ANN (top-3 MLP ens.),f8,-0.012273259715728768
+D11,4,60,ANN (top-3 MLP ens.),f9,-0.028245645557843275
+D11,4,60,ANN (top-3 MLP ens.),f10,0.030559691322223845
+D11,4,60,ANN (top-3 MLP ens.),f11,0.04140654474283393
+D11,4,60,ANN (top-3 MLP ens.),f12,0.028539879138917108
+D11,4,60,ANN (top-3 MLP ens.),f13,-0.007099445280781777
+D11,4,60,ANN (top-3 MLP ens.),f14,-0.059384088374243915
+D11,4,60,ANN (top-3 MLP ens.),f15,-0.02118783554511685
+D11,4,60,ANN (top-3 MLP ens.),f16,0.003868240645179336
+D11,4,60,ANN (top-3 MLP ens.),f17,-0.010214282235183201
+D11,4,60,ANN (top-3 MLP ens.),f18,0.013222837479630233
+D11,4,992,ANN (top-3 MLP ens.),f0,0.0
+D11,4,992,ANN (top-3 MLP ens.),f1,0.0
+D11,4,992,ANN (top-3 MLP ens.),f2,-0.5928643829413608
+D11,4,992,ANN (top-3 MLP ens.),f3,0.035621276731486476
+D11,4,992,ANN (top-3 MLP ens.),f4,0.14641080898939585
+D11,4,992,ANN (top-3 MLP ens.),f5,0.107091049336224
+D11,4,992,ANN (top-3 MLP ens.),f6,0.07582642208508222
+D11,4,992,ANN (top-3 MLP ens.),f7,0.039154931266701505
+D11,4,992,ANN (top-3 MLP ens.),f8,-0.023094040522049858
+D11,4,992,ANN (top-3 MLP ens.),f9,0.029380460288669454
+D11,4,992,ANN (top-3 MLP ens.),f10,-0.0028200307172571424
+D11,4,992,ANN (top-3 MLP ens.),f11,0.022631825733339397
+D11,4,992,ANN (top-3 MLP ens.),f12,-0.003977136068512858
+D11,4,992,ANN (top-3 MLP ens.),f13,-0.05167338501325493
+D11,4,992,ANN (top-3 MLP ens.),f14,-0.04627291503527836
+D11,4,992,ANN (top-3 MLP ens.),f15,0.021019772083164162
+D11,4,992,ANN (top-3 MLP ens.),f16,-0.0617819714678147
+D11,4,992,ANN (top-3 MLP ens.),f17,-0.0034230176076381824
+D11,4,992,ANN (top-3 MLP ens.),f18,-0.011191723680365081
+D11,4,439,Random Forest,f0,0.0
+D11,4,439,Random Forest,f1,0.0
+D11,4,439,Random Forest,f2,0.14581299279874158
+D11,4,439,Random Forest,f3,0.051264165890592135
+D11,4,439,Random Forest,f4,-0.0008213361109656231
+D11,4,439,Random Forest,f5,-0.028866194180332094
+D11,4,439,Random Forest,f6,-0.0435049664493852
+D11,4,439,Random Forest,f7,-0.03419713031485463
+D11,4,439,Random Forest,f8,-0.015543435138467567
+D11,4,439,Random Forest,f9,-0.009717367738894013
+D11,4,439,Random Forest,f10,0.01839472013089726
+D11,4,439,Random Forest,f11,0.014687324222889604
+D11,4,439,Random Forest,f12,-0.012849821147721971
+D11,4,439,Random Forest,f13,-0.007603518358543128
+D11,4,439,Random Forest,f14,-0.06410379019478148
+D11,4,439,Random Forest,f15,-0.03839965295030887
+D11,4,439,Random Forest,f16,0.007186563888429262
+D11,4,439,Random Forest,f17,0.014273604794065435
+D11,4,439,Random Forest,f18,-0.0012096265690779897
+D11,4,938,Random Forest,f0,0.0
+D11,4,938,Random Forest,f1,0.0
+D11,4,938,Random Forest,f2,0.016078944923849068
+D11,4,938,Random Forest,f3,0.012357115389003002
+D11,4,938,Random Forest,f4,0.009137792174623627
+D11,4,938,Random Forest,f5,-0.004970187944801249
+D11,4,938,Random Forest,f6,-0.005845450379417261
+D11,4,938,Random Forest,f7,-0.01309977545235193
+D11,4,938,Random Forest,f8,-0.02785901568627854
+D11,4,938,Random Forest,f9,-0.003195005559893706
+D11,4,938,Random Forest,f10,0.003054404079649121
+D11,4,938,Random Forest,f11,-0.0014402699385294678
+D11,4,938,Random Forest,f12,-0.0004392947244652244
+D11,4,938,Random Forest,f13,0.0003822765024397676
+D11,4,938,Random Forest,f14,-0.060899227167519276
+D11,4,938,Random Forest,f15,-0.035968412082219924
+D11,4,938,Random Forest,f16,0.0023638036578738602
+D11,4,938,Random Forest,f17,-0.013078909370119886
+D11,4,938,Random Forest,f18,-0.016703915000966487
+D11,4,1058,Random Forest,f0,0.0
+D11,4,1058,Random Forest,f1,0.0
+D11,4,1058,Random Forest,f2,-0.04069405320866072
+D11,4,1058,Random Forest,f3,-0.01184297831219503
+D11,4,1058,Random Forest,f4,-0.007240467670282512
+D11,4,1058,Random Forest,f5,0.0036932130123004062
+D11,4,1058,Random Forest,f6,0.025099663298891857
+D11,4,1058,Random Forest,f7,0.011519862843148489
+D11,4,1058,Random Forest,f8,0.04554989427876545
+D11,4,1058,Random Forest,f9,-0.015157559283290828
+D11,4,1058,Random Forest,f10,-0.02065494474801113
+D11,4,1058,Random Forest,f11,-0.034636246160380274
+D11,4,1058,Random Forest,f12,-0.0017587041434429238
+D11,4,1058,Random Forest,f13,-0.004011442982646956
+D11,4,1058,Random Forest,f14,-0.05537786694722458
+D11,4,1058,Random Forest,f15,-0.024717197748318643
+D11,4,1058,Random Forest,f16,-0.002815488107490206
+D11,4,1058,Random Forest,f17,-0.005197473642731161
+D11,4,1058,Random Forest,f18,-0.0076484881077422484
+D11,4,60,Random Forest,f0,0.0
+D11,4,60,Random Forest,f1,0.0
+D11,4,60,Random Forest,f2,-0.03940243435804179
+D11,4,60,Random Forest,f3,-0.017146424511519934
+D11,4,60,Random Forest,f4,-0.0017030298333568534
+D11,4,60,Random Forest,f5,0.014164026739961696
+D11,4,60,Random Forest,f6,-0.004961211458524804
+D11,4,60,Random Forest,f7,0.014765330600537533
+D11,4,60,Random Forest,f8,-0.02845381343176138
+D11,4,60,Random Forest,f9,-0.012016341100314628
+D11,4,60,Random Forest,f10,0.0007108996484138242
+D11,4,60,Random Forest,f11,0.0002979225776163779
+D11,4,60,Random Forest,f12,-0.0002970509662143188
+D11,4,60,Random Forest,f13,-0.005983882537298077
+D11,4,60,Random Forest,f14,-0.0631859438311132
+D11,4,60,Random Forest,f15,-0.0284131004509276
+D11,4,60,Random Forest,f16,0.0016394160891567932
+D11,4,60,Random Forest,f17,-0.01882603873878052
+D11,4,60,Random Forest,f18,-0.0029100415416280358
+D11,4,992,Random Forest,f0,0.0
+D11,4,992,Random Forest,f1,0.0
+D11,4,992,Random Forest,f2,-0.09347472813218292
+D11,4,992,Random Forest,f3,-0.04098449110860427
+D11,4,992,Random Forest,f4,0.004860087013761057
+D11,4,992,Random Forest,f5,0.008772376564680743
+D11,4,992,Random Forest,f6,0.023536966510416923
+D11,4,992,Random Forest,f7,0.032117942384819624
+D11,4,992,Random Forest,f8,-0.024566150483068448
+D11,4,992,Random Forest,f9,-0.005213576692424457
+D11,4,992,Random Forest,f10,0.0024804405228485028
+D11,4,992,Random Forest,f11,0.010721294012771483
+D11,4,992,Random Forest,f12,0.0007387021533611251
+D11,4,992,Random Forest,f13,-0.011202491683190251
+D11,4,992,Random Forest,f14,-0.0351558369310834
+D11,4,992,Random Forest,f15,-0.009249705818528998
+D11,4,992,Random Forest,f16,-0.009351378334451885
+D11,4,992,Random Forest,f17,0.017762817215715366
+D11,4,992,Random Forest,f18,0.0052172535830990905

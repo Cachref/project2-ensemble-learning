@@ -1,0 +1,201 @@
+dataset,fold,row,model,spearman,sign_agree_top3_lime,top1_same
+D10,0,15,ANN (top-3 MLP ens.),0.863,1.0,False
+D10,0,15,Random Forest,0.882,0.667,False
+D10,0,33,ANN (top-3 MLP ens.),0.831,0.667,False
+D10,0,33,Random Forest,0.772,0.667,True
+D10,0,118,ANN (top-3 MLP ens.),0.897,1.0,False
+D10,0,118,Random Forest,0.814,0.667,True
+D10,0,216,ANN (top-3 MLP ens.),0.877,1.0,True
+D10,0,216,Random Forest,0.85,1.0,True
+D10,0,222,ANN (top-3 MLP ens.),0.797,0.667,True
+D10,0,222,Random Forest,0.855,1.0,False
+D10,1,95,ANN (top-3 MLP ens.),0.941,1.0,False
+D10,1,95,Random Forest,0.6,1.0,True
+D10,1,97,ANN (top-3 MLP ens.),0.824,0.667,False
+D10,1,97,Random Forest,0.633,1.0,True
+D10,1,218,ANN (top-3 MLP ens.),0.806,0.667,False
+D10,1,218,Random Forest,0.781,1.0,True
+D10,1,221,ANN (top-3 MLP ens.),0.907,0.667,True
+D10,1,221,Random Forest,0.647,0.667,False
+D10,1,273,ANN (top-3 MLP ens.),0.884,0.667,False
+D10,1,273,Random Forest,0.841,1.0,True
+D10,2,69,ANN (top-3 MLP ens.),0.735,0.667,False
+D10,2,69,Random Forest,0.725,0.667,True
+D10,2,91,ANN (top-3 MLP ens.),0.968,1.0,False
+D10,2,91,Random Forest,0.676,0.667,False
+D10,2,109,ANN (top-3 MLP ens.),0.85,0.667,False
+D10,2,109,Random Forest,0.794,0.667,True
+D10,2,117,ANN (top-3 MLP ens.),0.811,0.667,True
+D10,2,117,Random Forest,0.762,0.667,True
+D10,2,223,ANN (top-3 MLP ens.),0.858,0.667,True
+D10,2,223,Random Forest,0.716,0.667,False
+D10,3,30,ANN (top-3 MLP ens.),0.831,0.667,True
+D10,3,30,Random Forest,0.848,1.0,True
+D10,3,66,ANN (top-3 MLP ens.),0.779,0.667,False
+D10,3,66,Random Forest,0.836,0.667,True
+D10,3,90,ANN (top-3 MLP ens.),0.777,0.667,False
+D10,3,90,Random Forest,0.819,0.667,False
+D10,3,274,ANN (top-3 MLP ens.),0.836,0.667,False
+D10,3,274,Random Forest,0.949,1.0,False
+D10,3,276,ANN (top-3 MLP ens.),0.708,0.667,False
+D10,3,276,Random Forest,0.539,0.667,True
+D10,4,1,ANN (top-3 MLP ens.),0.789,0.667,True
+D10,4,1,Random Forest,0.88,0.667,True
+D10,4,50,ANN (top-3 MLP ens.),0.801,0.667,False
+D10,4,50,Random Forest,0.877,0.667,True
+D10,4,101,ANN (top-3 MLP ens.),0.892,1.0,True
+D10,4,101,Random Forest,0.831,1.0,False
+D10,4,114,ANN (top-3 MLP ens.),0.885,0.667,False
+D10,4,114,Random Forest,0.848,0.667,True
+D10,4,204,ANN (top-3 MLP ens.),0.787,0.667,False
+D10,4,204,Random Forest,0.806,0.667,False
+D11,0,238,ANN (top-3 MLP ens.),0.746,1.0,True
+D11,0,238,Random Forest,0.393,0.667,True
+D11,0,345,ANN (top-3 MLP ens.),0.594,1.0,True
+D11,0,345,Random Forest,0.705,0.667,True
+D11,0,514,ANN (top-3 MLP ens.),0.458,1.0,True
+D11,0,514,Random Forest,0.853,1.0,False
+D11,0,550,ANN (top-3 MLP ens.),0.704,1.0,True
+D11,0,550,Random Forest,0.932,1.0,True
+D11,0,766,ANN (top-3 MLP ens.),0.842,1.0,True
+D11,0,766,Random Forest,0.429,1.0,False
+D11,1,62,ANN (top-3 MLP ens.),0.396,1.0,True
+D11,1,62,Random Forest,0.521,1.0,False
+D11,1,155,ANN (top-3 MLP ens.),0.731,1.0,True
+D11,1,155,Random Forest,0.643,1.0,False
+D11,1,193,ANN (top-3 MLP ens.),0.608,1.0,True
+D11,1,193,Random Forest,0.892,1.0,True
+D11,1,495,ANN (top-3 MLP ens.),0.789,1.0,True
+D11,1,495,Random Forest,0.871,1.0,True
+D11,1,805,ANN (top-3 MLP ens.),0.873,1.0,True
+D11,1,805,Random Forest,0.501,0.667,False
+D11,2,73,ANN (top-3 MLP ens.),0.693,1.0,True
+D11,2,73,Random Forest,0.922,1.0,True
+D11,2,172,ANN (top-3 MLP ens.),0.73,1.0,True
+D11,2,172,Random Forest,0.851,1.0,True
+D11,2,450,ANN (top-3 MLP ens.),0.739,1.0,True
+D11,2,450,Random Forest,0.766,1.0,True
+D11,2,560,ANN (top-3 MLP ens.),0.707,1.0,True
+D11,2,560,Random Forest,0.864,1.0,False
+D11,2,634,ANN (top-3 MLP ens.),0.556,1.0,True
+D11,2,634,Random Forest,0.476,1.0,False
+D11,3,216,ANN (top-3 MLP ens.),0.688,1.0,True
+D11,3,216,Random Forest,0.682,0.667,False
+D11,3,303,ANN (top-3 MLP ens.),0.338,0.667,True
+D11,3,303,Random Forest,0.54,1.0,False
+D11,3,570,ANN (top-3 MLP ens.),0.632,1.0,True
+D11,3,570,Random Forest,0.742,1.0,True
+D11,3,716,ANN (top-3 MLP ens.),0.469,1.0,True
+D11,3,716,Random Forest,0.496,1.0,False
+D11,3,1134,ANN (top-3 MLP ens.),0.731,1.0,True
+D11,3,1134,Random Forest,0.689,1.0,True
+D11,4,60,ANN (top-3 MLP ens.),0.724,1.0,True
+D11,4,60,Random Forest,0.577,1.0,False
+D11,4,439,ANN (top-3 MLP ens.),0.59,1.0,True
+D11,4,439,Random Forest,0.871,0.667,True
+D11,4,938,ANN (top-3 MLP ens.),0.392,0.667,False
+D11,4,938,Random Forest,0.408,1.0,False
+D11,4,992,ANN (top-3 MLP ens.),0.562,1.0,True
+D11,4,992,Random Forest,0.606,1.0,True
+D11,4,1058,ANN (top-3 MLP ens.),0.801,1.0,True
+D11,4,1058,Random Forest,0.824,1.0,False
+D8,0,32,ANN (top-3 MLP ens.),0.932,1.0,True
+D8,0,32,Random Forest,0.915,1.0,True
+D8,0,55,ANN (top-3 MLP ens.),0.841,1.0,False
+D8,0,55,Random Forest,0.788,1.0,False
+D8,0,135,ANN (top-3 MLP ens.),0.941,1.0,True
+D8,0,135,Random Forest,0.832,1.0,True
+D8,0,176,ANN (top-3 MLP ens.),0.935,1.0,True
+D8,0,176,Random Forest,0.953,1.0,True
+D8,0,207,ANN (top-3 MLP ens.),0.879,1.0,True
+D8,0,207,Random Forest,0.756,1.0,True
+D8,1,1,ANN (top-3 MLP ens.),0.979,1.0,True
+D8,1,1,Random Forest,0.897,1.0,True
+D8,1,3,ANN (top-3 MLP ens.),0.994,1.0,True
+D8,1,3,Random Forest,0.932,1.0,True
+D8,1,68,ANN (top-3 MLP ens.),0.95,1.0,False
+D8,1,68,Random Forest,0.897,1.0,True
+D8,1,109,ANN (top-3 MLP ens.),0.974,1.0,True
+D8,1,109,Random Forest,0.932,1.0,True
+D8,1,234,ANN (top-3 MLP ens.),0.962,1.0,True
+D8,1,234,Random Forest,0.853,1.0,False
+D8,2,2,ANN (top-3 MLP ens.),0.903,1.0,True
+D8,2,2,Random Forest,0.876,1.0,True
+D8,2,88,ANN (top-3 MLP ens.),0.979,1.0,True
+D8,2,88,Random Forest,0.747,1.0,False
+D8,2,163,ANN (top-3 MLP ens.),0.968,1.0,True
+D8,2,163,Random Forest,0.926,1.0,False
+D8,2,167,ANN (top-3 MLP ens.),0.953,1.0,True
+D8,2,167,Random Forest,0.944,1.0,False
+D8,2,228,ANN (top-3 MLP ens.),0.965,1.0,True
+D8,2,228,Random Forest,0.953,1.0,False
+D8,3,134,ANN (top-3 MLP ens.),0.891,1.0,False
+D8,3,134,Random Forest,0.85,1.0,True
+D8,3,138,ANN (top-3 MLP ens.),0.9,1.0,True
+D8,3,138,Random Forest,0.765,0.667,False
+D8,3,180,ANN (top-3 MLP ens.),0.829,1.0,True
+D8,3,180,Random Forest,0.818,1.0,True
+D8,3,226,ANN (top-3 MLP ens.),0.885,1.0,False
+D8,3,226,Random Forest,0.765,1.0,False
+D8,3,227,ANN (top-3 MLP ens.),0.782,1.0,True
+D8,3,227,Random Forest,0.597,1.0,True
+D8,4,0,ANN (top-3 MLP ens.),0.985,1.0,False
+D8,4,0,Random Forest,0.876,1.0,False
+D8,4,154,ANN (top-3 MLP ens.),0.944,1.0,False
+D8,4,154,Random Forest,0.685,1.0,False
+D8,4,198,ANN (top-3 MLP ens.),0.915,1.0,False
+D8,4,198,Random Forest,0.918,1.0,False
+D8,4,217,ANN (top-3 MLP ens.),0.976,1.0,False
+D8,4,217,Random Forest,0.841,1.0,False
+D8,4,249,ANN (top-3 MLP ens.),0.935,1.0,False
+D8,4,249,Random Forest,0.924,1.0,True
+D9,0,54,ANN (top-3 MLP ens.),0.905,1.0,True
+D9,0,54,Random Forest,0.81,1.0,True
+D9,0,126,ANN (top-3 MLP ens.),0.333,0.333,True
+D9,0,126,Random Forest,0.381,1.0,True
+D9,0,228,ANN (top-3 MLP ens.),0.929,1.0,True
+D9,0,228,Random Forest,0.786,1.0,True
+D9,0,414,ANN (top-3 MLP ens.),0.857,1.0,False
+D9,0,414,Random Forest,0.595,1.0,True
+D9,0,437,ANN (top-3 MLP ens.),0.619,1.0,True
+D9,0,437,Random Forest,0.476,0.667,True
+D9,1,38,ANN (top-3 MLP ens.),0.952,1.0,True
+D9,1,38,Random Forest,0.714,0.667,True
+D9,1,124,ANN (top-3 MLP ens.),0.738,1.0,True
+D9,1,124,Random Forest,0.905,1.0,True
+D9,1,266,ANN (top-3 MLP ens.),0.833,1.0,False
+D9,1,266,Random Forest,0.31,1.0,False
+D9,1,387,ANN (top-3 MLP ens.),0.976,1.0,False
+D9,1,387,Random Forest,0.905,1.0,True
+D9,1,699,ANN (top-3 MLP ens.),0.5,0.667,True
+D9,1,699,Random Forest,0.619,0.667,False
+D9,2,167,ANN (top-3 MLP ens.),0.976,1.0,True
+D9,2,167,Random Forest,0.762,1.0,False
+D9,2,243,ANN (top-3 MLP ens.),0.548,1.0,False
+D9,2,243,Random Forest,0.81,1.0,True
+D9,2,281,ANN (top-3 MLP ens.),0.881,1.0,True
+D9,2,281,Random Forest,0.857,0.667,False
+D9,2,515,ANN (top-3 MLP ens.),0.333,0.667,True
+D9,2,515,Random Forest,0.881,1.0,True
+D9,2,542,ANN (top-3 MLP ens.),0.929,1.0,True
+D9,2,542,Random Forest,0.833,1.0,True
+D9,3,211,ANN (top-3 MLP ens.),0.929,1.0,True
+D9,3,211,Random Forest,0.667,1.0,False
+D9,3,212,ANN (top-3 MLP ens.),0.714,1.0,True
+D9,3,212,Random Forest,0.833,1.0,True
+D9,3,356,ANN (top-3 MLP ens.),0.738,1.0,True
+D9,3,356,Random Forest,0.738,1.0,True
+D9,3,406,ANN (top-3 MLP ens.),0.595,1.0,True
+D9,3,406,Random Forest,0.429,1.0,False
+D9,3,635,ANN (top-3 MLP ens.),0.929,1.0,False
+D9,3,635,Random Forest,0.667,1.0,True
+D9,4,129,ANN (top-3 MLP ens.),0.929,1.0,False
+D9,4,129,Random Forest,0.81,0.667,False
+D9,4,165,ANN (top-3 MLP ens.),0.929,1.0,True
+D9,4,165,Random Forest,0.857,1.0,False
+D9,4,469,ANN (top-3 MLP ens.),0.81,1.0,False
+D9,4,469,Random Forest,0.762,1.0,False
+D9,4,549,ANN (top-3 MLP ens.),0.952,1.0,True
+D9,4,549,Random Forest,0.976,1.0,True
+D9,4,678,ANN (top-3 MLP ens.),0.429,0.667,False
+D9,4,678,Random Forest,0.476,1.0,False

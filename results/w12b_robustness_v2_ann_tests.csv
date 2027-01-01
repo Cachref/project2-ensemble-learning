@@ -1,0 +1,33 @@
+scenario,level,vs,n,mean_extra_drop_v2,p_wilcoxon,p_holm
+frac,0.25,ANN (MLP ens.),20,-0.0041,0.1789,1.0
+frac,0.25,HistGradientBoosting,20,-0.0214,0.0042,0.1266
+frac,0.25,Logistic Regression,20,0.0118,0.0006,0.02
+frac,0.25,Random Forest,20,0.0031,0.3603,1.0
+frac,0.5,ANN (MLP ens.),20,0.0004,0.9273,1.0
+frac,0.5,HistGradientBoosting,20,-0.0062,0.4749,1.0
+frac,0.5,Logistic Regression,20,0.0009,0.9273,1.0
+frac,0.5,Random Forest,20,-0.0016,0.8721,1.0
+label,0.1,ANN (MLP ens.),20,-0.0199,0.0251,0.6019
+label,0.1,HistGradientBoosting,20,-0.0061,0.3118,1.0
+label,0.1,Logistic Regression,20,0.0077,0.0089,0.2493
+label,0.1,Random Forest,20,-0.0081,0.0583,1.0
+label,0.2,ANN (MLP ens.),20,-0.0415,0.0017,0.0524
+label,0.2,HistGradientBoosting,20,-0.0206,0.0826,1.0
+label,0.2,Logistic Regression,20,0.0102,0.3683,1.0
+label,0.2,Random Forest,20,-0.0334,0.0107,0.2886
+miss,0.1,ANN (MLP ens.),20,-0.0066,0.1429,1.0
+miss,0.1,HistGradientBoosting,20,0.0101,0.2943,1.0
+miss,0.1,Logistic Regression,20,-0.001,0.3118,1.0
+miss,0.1,Random Forest,20,0.0134,0.2162,1.0
+miss,0.3,ANN (MLP ens.),20,-0.0118,0.1978,1.0
+miss,0.3,HistGradientBoosting,20,0.0119,0.4091,1.0
+miss,0.3,Logistic Regression,20,0.0074,0.0136,0.354
+miss,0.3,Random Forest,20,0.014,0.2943,1.0
+noise,0.5,ANN (MLP ens.),15,-0.0207,0.0067,0.1947
+noise,0.5,HistGradientBoosting,15,0.0284,0.2078,1.0
+noise,0.5,Logistic Regression,15,0.0156,0.0215,0.5386
+noise,0.5,Random Forest,15,0.0338,0.2293,1.0
+noise,1.0,ANN (MLP ens.),15,-0.0113,0.2078,1.0
+noise,1.0,HistGradientBoosting,15,0.0403,0.0637,1.0
+noise,1.0,Logistic Regression,15,0.0105,0.2293,1.0
+noise,1.0,Random Forest,15,0.0381,0.2078,1.0

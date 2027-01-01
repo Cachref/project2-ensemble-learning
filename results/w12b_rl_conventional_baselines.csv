@@ -1,0 +1,33 @@
+dataset,budget_frac,agent,K,regret_auc,p_near_best,compute_used,best_model
+D10,0.02,random_search,25,0.0111,0.37,0.0158,Random Forest
+D10,0.02,grid_search,25,0.0064,0.0,0.0199,Random Forest
+D10,0.05,random_search,25,0.01,0.55,0.0451,Random Forest
+D10,0.05,grid_search,25,0.0053,0.0,0.0377,Random Forest
+D10,0.1,random_search,25,0.007,0.655,0.0949,Random Forest
+D10,0.1,grid_search,25,0.0084,0.0,0.0912,Random Forest
+D10,0.25,random_search,25,0.0057,0.765,0.2439,Random Forest
+D10,0.25,grid_search,25,0.0053,0.0,0.2394,Random Forest
+D11,0.02,random_search,25,0.0292,0.185,0.0168,MLP top-3 ensemble (tuned v2)
+D11,0.02,grid_search,25,0.0265,0.0,0.0198,MLP top-3 ensemble (tuned v2)
+D11,0.05,random_search,25,0.0211,0.23,0.0451,MLP top-3 ensemble (tuned v2)
+D11,0.05,grid_search,25,0.0258,0.0,0.0465,MLP top-3 ensemble (tuned v2)
+D11,0.1,random_search,25,0.0141,0.305,0.0944,MLP top-3 ensemble (tuned v2)
+D11,0.1,grid_search,25,0.0224,0.0,0.0977,MLP top-3 ensemble (tuned v2)
+D11,0.25,random_search,25,0.0101,0.495,0.2425,MLP top-3 ensemble (tuned v2)
+D11,0.25,grid_search,25,0.0225,0.0,0.2279,MLP top-3 ensemble (tuned v2)
+D8,0.02,random_search,25,0.0087,0.395,0.0162,Extra Trees
+D8,0.02,grid_search,25,0.0027,1.0,0.0197,Extra Trees
+D8,0.05,random_search,25,0.0071,0.43,0.0462,Extra Trees
+D8,0.05,grid_search,25,0.0,1.0,0.0422,Extra Trees
+D8,0.1,random_search,25,0.0057,0.55,0.0954,Extra Trees
+D8,0.1,grid_search,25,0.0046,0.72,0.0867,Extra Trees
+D8,0.25,random_search,25,0.0048,0.67,0.2444,Extra Trees
+D8,0.25,grid_search,25,0.0005,0.97,0.2403,Extra Trees
+D9,0.02,random_search,25,0.0108,0.185,0.0164,MLP top-3 ensemble (tuned v2)
+D9,0.02,grid_search,25,0.0112,0.0,0.0198,MLP top-3 ensemble (tuned v2)
+D9,0.05,random_search,25,0.0099,0.27,0.0459,MLP top-3 ensemble (tuned v2)
+D9,0.05,grid_search,25,0.0109,0.0,0.0331,MLP top-3 ensemble (tuned v2)
+D9,0.1,random_search,25,0.01,0.39,0.0941,MLP top-3 ensemble (tuned v2)
+D9,0.1,grid_search,25,0.0161,0.0,0.0944,MLP top-3 ensemble (tuned v2)
+D9,0.25,random_search,25,0.0078,0.43,0.2398,MLP top-3 ensemble (tuned v2)
+D9,0.25,grid_search,25,0.0112,0.0,0.2263,MLP top-3 ensemble (tuned v2)

@@ -1,0 +1,5 @@
+scenario,ANN (MLP ens.),ANN (top-3 tuned v2),HistGradientBoosting,Logistic Regression,Random Forest
+frac,0.0218,0.02,0.0338,0.0136,0.0192
+label,0.058,0.0273,0.0407,0.0184,0.0481
+miss,0.0686,0.0594,0.0485,0.0562,0.0458
+noise,0.1214,0.1054,0.071,0.0923,0.0694

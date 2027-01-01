@@ -1,0 +1,25 @@
+120 fold-tasks x 19 models
+5/120 done, 29s
+10/120 done, 48s
+15/120 done, 77s
+20/120 done, 94s
+25/120 done, 118s
+30/120 done, 135s
+35/120 done, 169s
+40/120 done, 194s
+45/120 done, 225s
+50/120 done, 249s
+55/120 done, 283s
+60/120 done, 307s
+65/120 done, 341s
+70/120 done, 365s
+75/120 done, 397s
+80/120 done, 417s
+85/120 done, 438s
+90/120 done, 457s
+95/120 done, 512s
+100/120 done, 551s
+105/120 done, 608s
+110/120 done, 648s
+115/120 done, 707s
+120/120 done, 749s

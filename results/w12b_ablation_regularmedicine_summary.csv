@@ -1,0 +1,5 @@
+model,auc_full,auc_without,mean_auc_loss,sd,p_paired_t
+ANN (MLP ens.),0.9312,0.8932,0.038,0.0229,0.0
+HistGradientBoosting,0.9174,0.896,0.0214,0.0303,0.0158
+Logistic Regression,0.9204,0.8887,0.0316,0.0198,0.0
+Random Forest,0.9391,0.9198,0.0193,0.0154,0.0003

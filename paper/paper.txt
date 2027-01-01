@@ -1,0 +1,1015 @@
+Health and Technology (2024) 14:597–613
+https://doi.org/10.1007/s12553-024-00835-w
+
+    ORIGINAL PAPER
+
+
+
+A comparative evaluation of machine learning ensemble approaches
+for disease prediction using multiple datasets
+Palak Mahajan1 · Shahadat Uddin2               · Farshid Hajati3 · Mohammad Ali Moni4 · Ergun Gide5
+
+Received: 16 January 2024 / Accepted: 26 February 2024 / Published online: 27 March 2024
+© The Author(s) 2024, corrected publication 2024
+
+
+Abstract
+Purpose Machine learning models are used to develop and improve various disease prediction systems. Ensemble learning
+is a machine learning technique that combines many classifiers to increase performance by making more accurate predic-
+tions than a single classifier. Although several researchers have employed ensemble techniques for disease prediction, a
+comprehensive comparative study of these techniques still needs to be provided.
+Methods Using 16 disease datasets from Kaggle and the UCI Machine Learning Repository, this study compares the perfor-
+mance of 15 variants of ensemble techniques for disease prediction. The comparison was performed using six performance
+measures: accuracy, precision, recall, F1 score, AUC (Area Under the receiver operating characteristics Curve) and AUPRC
+(Area Under the Precision-Recall Curve).
+Results Stacking variant of Multi-level stacking showed superior disease prediction performance compared with other
+bagging and boosting variants, followed by another stacking variant (Classical stacking). Overall, stacking outperformed
+bagging and boosting for disease prediction. Logit Boost showed the worst performance.
+Conclusion The findings of this study can help researchers select an appropriate ensemble approach for future studies focus-
+ing on accurate disease prediction.
+
+Keywords Bagging · Boosting · Stacking · Disease prediction · Subvariants · Performance measure
+
+
+
+Highlights:
+                                                                            1 Introduction
+• Our research examines 15 variations of ensemble approaches
+  for disease prediction, providing useful insights into their              Disease diagnosis is a critical step in treating and man-
+  performance.                                                              aging various medical conditions. However, it can be
+• We evaluate the performance of these approaches using six
+                                                                            challenging due to the complexity and variability of
+  commonly accepted performance measures: accuracy, precision,
+  recall, F1-score, AUC (Area Under the receiver operating                  symptoms and signs. Correct disease diagnosis is essen-
+  characteristics Curve) and AUPRC (Area Under the Precision-               tial for effective intervention and patient care [1]. Many
+  Recall Curve).                                                            scientists have developed machine learning algorithms
+• Our findings show that stacking variants, notably classical and
+                                                                            that accurately identify a broad spectrum of diseases
+  multi-level stacking, outperform other Bagging and boosting
+  variations in disease prediction.                                         [2–5]. These algorithms can create disease prediction
+                                                                            models, enabling early detection and intervention, which
+* Shahadat Uddin                                                            are crucial in reducing disease-related mortality [6]. As
+  shahadat.uddin@sydney.edu.au                                              a result, most medical scientists are drawn to emerging
+1
+     Victoria University (Sydney Campus), Sydney, Australia                 machine learning-based predictive model technologies
+2                                                                           for disease prediction.
+     School of Project Management, Faculty of Engineering, The
+     University of Sydney, New South Wales, Australia                          Diabetes, skin disease, kidney disease, liver disease
+3                                                                           and heart disease are all major chronic diseases that sub-
+     University of New England, Armidale, Australia
+                                                                            stantially impact health and, if left untreated, can lead to
+4
+     AI & Digital Health Technology, Artificial Intelligence                death [7]. Therefore, accurate disease prediction becomes
+     and Cyber Futures Institute, Charles Sturt University,
+     Bathurst 2795, Australia                                               vital in improving patient care and minimising the bur-
+5                                                                           den of these chronic conditions. By identifying hidden
+     Central Queensland University, Sydney, Australia
+
+
+                                                                                                                         Vol.:(0123456789)
+598                                                                                    Health and Technology (2024) 14:597–613
+
+
+patterns and relationships in vast healthcare databases,      comprehensive performance analysis of various ensem-
+machine learning techniques can assist healthcare pro-        ble learning techniques by implementing and conducting
+fessionals in making informed decisions and delivering        experiments on 16 machine learning datasets obtained
+timely interventions [8]. Ensemble learning is a machine      from reputable sources, including Kaggle and the UCI
+learning technique that aims to improve prediction perfor-    Machine Learning Repository.
+mance by combining forecasts from several models [1].            For analyses, we considered 15 ensemble algorithms:
+Ensemble models reduce the generalisation error in the        classical bagging, decision tree, random forest (RF), extra
+forecast. The ensemble method reduces model predic-           trees, dagging, random subspace, classical boosting, Ada-
+tion error when the fundamental models are diverse and        Boost, CatBoost, XGBoost, LightGBM, Logit Boost, Clas-
+independent [9].                                              sical stacking, Two-level stacking and Multi-level stacking
+   Bagging, also known as bootstrap aggregating, reduces      for disease prediction. Table 1 provides the basic idea, pros
+overfitting and variance by combining predictions from        and cons for each of these 15 ensemble variants.
+multiple models trained on different subsets of the data
+[10]. On the other hand, boosting adjusts the weights of
+misclassified samples iteratively, focusing on difficult-
+to-classify instances and improving the accuracy of the       2 Materials and methods
+overall ensemble model. Stacking combines the predic-
+tions of multiple models using a meta-learner, which          2.1 Data source
+can outperform individual models and other ensemble
+techniques in various applications [11]. While research-      This study examines 16 datasets from Kaggle and the
+ers have used machine learning algorithms extensively         UCI Machine Learning Repository that are associated
+for disease prediction, there is a lack of comprehensive      with five primary chronic diseases: heart disease, renal
+studies comparing the performance measures of ensem-          disease, liver disease, diabetes and skin cancer. The
+ble learning techniques, such as bagging, boosting, and       details of all 16 datasets are provided in Table 2. This
+stacking and their variants, against different significant    table details each dataset’s source, number of attributes,
+chronic disease datasets.                                     total instances, and positive and negative instances. Of
+   A comparative analysis of different ensemble tech-         these 16 datasets, four are for heart disease, three for
+niques and their variants for disease prediction is crucial   liver disease, four for diabetes, three for chronic kid-
+in understanding the strengths and limitations of these       ney disease, and two for skin cancer. Data cleaning and
+ensemble approaches. It can help researchers identify         preprocessing were performed before conducting the
+the most effective methods for disease prediction [12].       analysis to ensure the quality and integrity of the data.
+Researchers compared supervised [13, 14] and unsuper-         Normalisation was a critical step followed in this pro-
+vised [15] machine learning algorithms for disease pre-       cedure since it kept all the data on the same scale and
+diction. Mahajan et al. [16] conducted a literature review    improved the accuracy of the results. While building the
+on applying ensemble approaches for disease prediction.       model, hyperparameter tuning was performed for all the
+However, no study in the current literature compares          classifiers to attain better performance.
+and contrasts ensemble approaches using multiple data-
+sets. Therefore, the primary objective of this study is to
+uncover critical trends in disease prediction models based    2.2 Relative performance index
+on ensemble learning techniques, specifically bagging,
+boosting and stacking, and their variants, using perfor-      The relative performance index (RPI) is an assessor that
+mance measures such as accuracy, precision, recall and        collects data results of any performance measure and pro-
+F1 score. By comparing and evaluating these approaches        duces a comparative result for the final assessment [43].
+across various chronic disease datasets, this research pro-   For a given set of performance values, the RPI value is cal-
+vides insights into the effectiveness of different ensemble   culated by summing up the difference between each data
+learning methods for disease prediction.                      instance and the minimum value of that dataset. A higher
+   The datasets used in this study encompass major            RPI value for an algorithm indicates its superior predictive
+chronic diseases, including diabetes, chronic kidney          power compared with other candidates and vice versa [44].
+disease, liver disease, heart disease, and skin cancer.       RPI is useful for researchers and practitioners looking to
+These diseases were selected due to their prevalence and      optimise their models for specific datasets. By analysing
+impact on health outcomes. This study will conduct a          different variants and calculating their RPI values, it is
+Table 1  Basic idea, pros and cons of different ensemble approaches and variants
+Algorithm               Basic Idea                                                 Pros                                                       Cons
+
+Bagging                 Training multiple models on different data subsets         • It reduces overfitting, improves stability, and can• It requires training in multiple models, increases
+                         and combining their predictions through averaging           handle large datasets [1].                           computational cost and may lead to bias [2].
+                         or voting                                                                                                      • It may not be effective if base models are highly
+                                                                                   • It is robust against noisy data and parallelisable for
+                                                                                     efficient computation [2].                           correlated and have limited interpretability compared
+                                                                                                                                          to a single decision tree [6, 7].
+Decision Tree           A Decision Tree is a tree-based model that works         • Easy to interpret and visualise, handles numerical   • It is susceptible to overfitting and may not capture
+                          using if-else rules                                      and categorical data [8].                              complex relationships [9].
+                                                                                 • It captures nonlinear relationships and is robust    • It also lacks smooth decision boundaries and handles
+                                                                                   against outliers.                                      missing values with additional preprocessing.
+                                                                                                                                                                                                        Health and Technology (2024) 14:597–613
+
+
+
+
+Random Forest           Random Forest is a robust decision tree ensemble with • Capable of handling high-dimensional data,              • It is slower to train, less interpretable, requires careful
+                          random feature selection.                                numerical and categorical features [9].                tuning, and increases memory usage [10].
+                                                                                 • Provide estimates of feature importance.             • May struggle with datasets with imbalanced class
+                                                                                                                                          distributions.
+Extra Trees             Extra Trees are decision tree construction methods       • It can handle high-dimensional data and imbalanced • It requires more memory, may be sensitive to noisy
+                          that use randomised feature selection and splitting to   datasets well [11].                                    data, and may have reduced interpretability [11].
+                          improve performance.                                   • Fast training, prediction, and robustness against    • Randomisation may result in decreased model
+                                                                                   irrelevant features                                    variance but may also loss essential features.
+Dagging                 Combines predictions from various models to increase • Decorrelated aggregation improves accuracy by            • It requires training in multiple models, increasing
+                          accuracy by lowering model correlation.                  reducing correlation between models, increasing        computational cost, memory usage, and complexity
+                                                                                   robustness [12].                                       [17].
+                                                                                 • It can handle complex datasets, reduce overfitting   • Aggregation may not improve performance if
+                                                                                   risk, and capture different problem aspects.           individual models are already highly accurate.
+Random Subspace         Combining the predictions of various models trained • It can handle high-dimensional datasets effectively       • It can be sensitive to noise, increase complexity,
+                          on different feature subsets randomly                    and be less prone to overfitting [18].                 require training, and have limited interpretability [18].
+                                                                                 • Parallelisable is so efficient for computation.      • It may not constantly improve performance through
+                                                                                                                                          random feature selection.
+AdaBoost                AdaBoost trains models in a sequence by modifying        • This model offers good generalisation and            • It is sensitive to outliers, noisy data, and increased
+                          sample weights.                                          automatically improves weak learners’ performance      computational cost [18].
+                                                                                   [19].                                                • It requires careful hyperparameter tuning.
+                                                                                 • It selects essential features and handles imbalanced
+                                                                                   datasets.
+Cat Boost               Algorithm for gradient boosting that supports            • Effective handling of categorical features provides  • It can be memory-intensive, slow, require tuning, and
+                          categorical features                                     good performance and accuracy [20].                    increase complexity.
+                                                                                 • Automatically handles missing values and can         • Potentially overfit if hyperparameters are not
+                                                                                   handle large datasets.                                 adequately tuned [20].
+LogitBoost              It is a Boosting algorithm that is based on logistic     • Effectively handles complex feature interactions and • It may require careful tuning of hyperparameters and
+                          regression.                                              produces interpretable models [21].                    overfit if weak learners are too complex.
+                                                                                 • Handles high-dimensional data and performs well      • Limited handling of missing values requires
+                                                                                   in noise.                                              additional preprocessing [21].
+                                                                                                                                                                                                        599
+  600                                                                                                                                                                                                                                                                                                                                                                                Health and Technology (2024) 14:597–613
+
+                                                                                                                                                                                                                                                                                                                                                    possible to identify which ones are most effective for a
+
+                                                                                              • It has a longer trained time, memory-intensive nature,
+
+
+
+
+                                                                                                                                                                                                                       • Training multiple models at different levels increases
+                                                                                                                                                         • It is more prone to overfitting and memory intensive.
+
+
+
+
+                                                                                                                                                                                                                       • It requires complex implementation, which increases
+                                                                                              • Increases complexity and may not perform well with
+
+
+
+
+                                                                                                                                                         • It requires careful tuning, is less interpretable, and is
+
+
+                                                                                                                                                                                                                       • It requires training in multiple models and increases
+                                                                                                                                                                                                                                                                                                                                                    given task or application, improving the overall quality of
+
+
+
+
+                                                                                                                                                                                                                       • It suffers complexity while modelling, which may
+                                                                                                                                                                                                                                                                                                                                                    the data analysis and decision-making processes. This is
+                                                                                                                                                                                                                                                                                                                                                    the formula for RPI:
+
+
+
+
+                                                                                                                                                                                                                         interpretation and analysis complexity [23].
+                                                                                                                                                                                                                                                                                                                                                            d
+                                                                                                                                                                                                                                                                                                                                                                      ai − a∗i
+                                                                                                                                                                                                                                                                                                                                                                  (              )
+                                                                                                                                                                                                                                                                                                                                                            ∑
+                                                                                                                                                                                                                                                                                                                                                    RPI =
+
+
+                                                                                                                                                           unsuitable for small datasets [22].
+                                                                                                                                                                                                                                                                                                                                                                         d
+
+
+
+
+                                                                                                                                                                                                                         cause potential overfitting [24].
+                                                                                                                                                                                                                                                                                                                                                            i=1
+                                                                                                small or sparse datasets [21].
+                                                                                                and requires careful tuning.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    where, a∗i is the minimum value of the list, ai is the value
+                                                                                                                                                                                                                                                                                                                                                    for the variant under consideration for dataset i , and d is the
+
+                                                                                                                                                                                                                         computational cost.
+
+
+
+
+                                                                                                                                                                                                                         computational cost.
+                                                                                                                                                                                                                                                                                                                                                    number of the datasets in the analyses.
+
+
+                                                                                                                                                                                                                                                                                                                                                    2.3 Performance measures
+                       Cons
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    2.3.1 Confusion matrix
+                                    • It supports parallel processing for faster training and
+
+
+
+
+                                                                                                                                                         • Enhance predictive power and flexibility by models
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    A confusion matrix is a method for measuring perfor-
+                                                                                                                                                         • Can handle complex relationships, capture diverse
+                                      regularisation and can handle imbalanced datasets
+
+
+
+
+                                                                                                                                                         • Provides good performance accuracy and handles
+                                                                                                                                                         • This boosting algorithm offers fast training speed
+
+
+
+                                                                                                                                                         • It combines strengths from different models and
+                                    • This model offers good performance, accuracy,
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    mance used in statistics and machine learning to evaluate
+                                                                                                                                                         • It provides flexibility in model selection and
+                                                                                                                                                           and efficient handling of large datasets [22].
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    the precision of a classification model [8]. In a confu-
+                                                                                                                                                           handles high-dimensional datasets [23].
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    sion matrix, columns correspond to the anticipated class
+                                                                                                                                                           information, and improve performance.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    labels, and rows correspond to the true class labels. A
+                                      is robust against overfitting [19].
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    confusion matrix is made up of four basic parts (Fig. 1):
+                                                                                                                                                                                                                                                                                                                                                    (a) true positive (TP) is the number of instances that have
+                                                                                                                                                                                                                                                                                                                                                    been correctly predicted as positive from the positive
+                                                                                                                                                                                                                                                                                                                                                    class; (b) true negative (TN) is the number of instances
+                                                                                                                                                                                                                                                                                                                                                    that have been correctly predicted as negative from the
+                                                                                                                                                           missing values.
+
+
+
+                                                                                                                                                           customisation.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    negative class; (c) false positive (FP) is the number of
+                                                                                                                                                                                                                                                                                                                                                    instances that have been incorrectly predicted as positive
+                                                                                                                                                                                                                                                                                                                                                    from the negative class; and (d) false negative (FN) is the
+                                                                                                                                                           [25].
+                                      [22].
+                       Pros
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    number of instances that have been incorrectly predicted
+                                                                                                                                                                                                                                                                                                                                                    as negative from the positive class.
+                                                                                                                                                                                                                                                                                                                                                       Four performance measures considered in this study (i.e.,
+                                                                                                                                                         It is a gradient-boosting framework with efficient tree
+
+
+
+
+                                                                                                                                                                                                                                                                          Multi-Level Stacking This stacking approach combines predictions from a
+                                                                                                                                                                                                                       This stacking approach combines predictions from
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    accuracy, precision, recall, and F1 score) are calculated
+                                    This approach gives a scalable gradient-boosting
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    using these confusion matrix values [45]. These metrics can
+                                                                                                                                                                                                                                                                                                combination of models at different levels.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    be calculated using the formulas mentioned below:
+                                                                                                                                                                                                                                                                                                                                                                           TP + TN                                TP
+                                                                                                                                                                                                                                                                                                                                                    Accuracy =                                    Precision =
+                                                                                                                                                                                                                                                                                                                                                                      TP + TN + FP + FN                         TP + FP
+
+                                                                                                                                                                                                                                                                                                                                                                 TP                           2 × Precision × Recall
+                                                                                                                                                                                                                                                                                                                                                    Recall =                     F1score =
+                                                                                                                                                                                                                        two levels of models
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                               TP + FN                          Precision + Recall
+                                                                                                                                                                                                                                                                                                                                                       This study also considered two other commonly used
+                                     framework
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    performance measures. They are AUC (Area Under the
+                       Basic Idea
+
+
+
+
+                                                                                                                                                           growth.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    receiver operating characteristics Curve) and AUPRC
+                                                                                                                                                                                                                                                                                                                                                    (Area Under the Precision-Recall Curve). AUC focuses
+                                                                                                                                                                                                                                                                                                                                                    on the trade-off between the true-positive rate (sensitiv-
+                                                                                                                                                                                                                                                                                                                                                    ity) and the false-positive rate, making it appropriate for
+                                                                                                                                                                                                                       Two-Level Stacking
+Table 1  (continued)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    well-balanced datasets with equally distributed positive
+                                                                                                                                                                                                                                                                                                                                                    and negative examples [42]. AUPRC, on the other hand,
+                                                                                                                                                         Light GBM
+                       Algorithm
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    focuses more on the precision-recall trade-off, making
+                                    XG Boost
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                    it appropriate for imbalanced datasets with few positive
+                                                                                                                                                                                                                                                                                                                                                    cases [43].
+Health and Technology (2024) 14:597–613                                                                                                  601
+
+Table 2  Dataset description
+Dataset          Reference     Dataset                                          Type of Dataset    No. of       No. of instances   Positive/
+                                                                                                   attributes                      Negative
+
+D1               [26]          Heart Disease Dataset (Comprehensive)            Kaggle             11           1190               629/561
+D2               [27]          Health care: Heart attack possibility            Kaggle             13           303                165/138
+D3               [28]          Heart Disease Dataset                            Kaggle             13           1025               526/499
+D4               [29]          Heart Failure Prediction                         Kaggle             12           299                96/203
+D5               [30]          Liver Disorders                                  UCI                7            345                200/145
+D6               [31]          Indian liver patient dataset                     UCI                10           583                167/416
+D7               [32]          COVID-19 Effect on Liver Cancer Prediction       UCI                25           450                310/140
+D8               [33]          Early-stage diabetes risk prediction dataset     UCI                16           520                320/200
+D9               [34]          Diabetes prediction with the KNN algorithm       Kaggle             7            768                268/500
+D10              [35]          Diabetes Dataset 2019                            Kaggle             17           952                267/685
+D11              [36]          Diabetic Retinopathy Debrecen Data Set           UCI                18           1151               611/540
+D12              [37]          Chronic Kidney Dataset                           Kaggle             25           400                150/250
+D13              [38]          Chronic Kidney Disease                           Kaggle             13           400                250/150
+D14              [39]          Kidney Stone Dataset                             Kaggle             7            90                 45/45
+D15              [40]          Skin Cancer MNIST: HAM10000                      Kaggle             6            10015              Multiclass
+D16              [41]          Skin Cancer                                      UCI                35           366                Multiclass
+
+
+
+
+2.4 Experiment setup                                                         from several base classifiers to increase performance. The
+                                                                              process entails loading a dataset, labelling categorical
+The experimental setting for using ensemble approaches                        features, dividing the dataset into test, validation, and
+to improve binary classification task performance is                          training sets, and then instantiating a bagging classifier
+described in this section. We specifically concentrated on                    using a selected base estimator. Libraries must also be
+ensemble techniques that use different basic classifiers and                  imported. GridSearchCV is used for hyperparameter tuning,
+hyperparameter tuning techniques for bagging, boosting, and                   and the model with the highest accuracy is chosen as the
+stacking. The intention was to show how various ensemble                      best performer. A thorough classification report is produced
+approaches can be used to increase prediction accuracy.                       after the model has been trained and assessed. A similar
+The bagging ensemble methodology combines predictions                         procedure was followed for boosting and its variants. Fivefold
+                                                                              cross-validation is used to optimise the hyperparameters of
+                                                                              each method, improving model performance and offering
+                                                                              a thorough evaluation of classification abilities. Both two-
+                                  Actual values                               level and multi-level stacking are part of the experimental
+                                                                              setting for stacking ensemble approaches. Based on the
+                                  1          0                                number of levels in the stacking classifier, base classifiers
+                                                                              are trained. The predict_proba method is used to produce
+                                                                              first-level predictions. GridSearchCV is used once again
+                                                                              for hyperparameter tuning. The metamodel produces final
+      Predicted values
+
+
+
+
+                                                                              predictions, and a classification report is included in the
+                                TP                       FP
+                   1
+
+
+
+
+                                                                              performance evaluation.
+
+
+                                                                              3 Results
+
+                                                                              3.1 Accuracy comparison
+        0
+
+
+
+
+                                FN                       TN
+                                                                              The accuracy outcomes of the ensemble algorithms and
+                                                                              their variants are shown in Table 3 against all datasets
+                                                                              considered in this study. A bold number in a cell indicates
+Fig. 1  Confusion matrix
+                                                                                                                                                                   602
+
+
+
+
+Table 3  Accuracy (%) of ensemble classifiers and their different variants
+Dataset    Type        Bagging                                                       Boosting                                          Stacking
+                       Classical Decision     Dagging Random         Extra   Random Classical AdaBoost Cat     XGBoost Light   Logit   Classic    Two-    Multi-
+                       Bagging Tree                   Forest         Tree    Subspace Boosting         Boost           GBM     Boost   Stacking   Level   Level
+
+D1         Heart    92%            92%        92%        92%         92%     92%     79%        88%    94%     95%     96%     92%     94%        95%     95%
+D2          Disease 87%            87%        87%        87%         87%     87%     77%        85%    84%     85%     85%     86%     89%        74%     84%
+D3                  98%            98%        98%        98%         98%     99%     66%        91%    99%     99%     99%     94%     99%        100%    99%
+D4                  68%            68%        70%        70%         70%     77%     70%        75%    73%     73%     77%     70%     99%        91%     75%
+D5         Liver    70%            70%        68%        68%         68%     75%     65%        70%    81%     78%     77%     71%     82%        66%     81%
+D6          Disease 70%            70%        72%        72%         72%     76%     70%        80%    74%     72%     70%     77%     76%        71%     72%
+D7                  100%           100%       100%       100%        100%    100%    100%       100%   100%    100%    100%    100%    100%       100%    100%
+D8         Diabetes 96%            96%        96%        96%         96%     94%     87%        93%    99%     97%     98%     97%     98%        97%     99%
+D9                  73%            73%        76%        76%         76%     73%     74%        77%    75%     72%     72%     78%     71%        80%     72%
+D10                 85%            85%        85%        85%         85%     85%     80%        85%    85%     85%     85%     85%     97%        85%     85%
+D11                 69%            69%        72%        72%         72%     71%     66%        68%    69%     72%     69%     70%     72%        67%     72%
+D12        Chronic 100%            100%       100%       100%        100%    100%    100%       100%   100%    100%    100%    100%    100%       100%    100%
+D13         Kidney 100%            100%       100%       100%        100%    100%    98%        99%    99%     99%     99%     99%     100%       98%     100%
+            Disease
+D14                 100%           100%       100%       100%        100%    100%    72%        100%   100%    95%     100%    100%    96%        100%    100%
+D15        Skin     100%           100%       100%       100%        100%    100%    100%       100%   100%    100%    100%    98%     100%       100%    100%
+D16         Disease 96%            96%        96%        96%         96%     96%     96%        96%    96%     96%     96%     96%     96%        96%     97%
+Best                5              5          6          6           6       5       3          5      5       4       5       3       9          6       8
+ count
+                                                                                                                                                                   Health and Technology (2024) 14:597–613
+Health and Technology (2024) 14:597–613                                                                                               603
+
+Table 4  Best accuracy frequency and accuracy score against different datasets
+Ensemble approach Datasets                                                                                                     Best count
+                       D1    D2     D3     D4     D5    D6     D7     D8     D9   D10 D11 D12        D13    D14    D15   D16
+
+Bagging                                         x                                       x     x    x        x      x        6
+Boosting               x                        x    x  x                               x     x             x      x        8
+Stacking                   x   x    x   x       x    x   x   x                          x     x    x        x      x    x   14
+Best Score             96% 89% 100% 99% 82% 80% 100% 99% 80% 97%                        72%   100% 100%     100%   100% 97%
+
+
+
+that the corresponding algorithm (column title) showed                     boost were positioned the lowest in this regard, delivering the
+the best accuracy performance against the given dataset                    best performance four times each. Like the accuracy measure,
+(row title). Interestingly, datasets D7 and D12 revealed                   Classical Boosting and Logit Boosting showed the worst out-
+100% accuracy for all classification algorithms. The last                  come regarding the number of times revealing the best per-
+row shows the number of times each algorithm revealed                      formance. They showed the best performance only four times,
+the best performance. Classical stacking (9) has been                      much lower than that of classical stacking, which showed the
+found to offer the best performance at most times, fol-                    best performance the most times (9).
+lowed by multi-level stacking (8). Classical boosting and                     When variants converged to their corresponding
+Logit boost performed worst against the same criteria,                     parent ensemble approaches in terms of the number of
+each revealing the best performance only three times.                      times revealing the best precision performance, stack-
+   Table 4 summarises the outcomes from Table 3 for the                    ing appeared to be the best. The results are presented in
+three basic ensemble approaches. In doing so, we consid-                   Table 6. Stacking showed the best performance 14 times
+ered all variants for a basic ensemble technique. For exam-                out of 16 datasets, followed by boosting (9) and bagging
+ple, we considered all six variants while checking whether                 (8). All variants showed the best precision performance
+bagging produces the best result. If any of them has the                   for datasets D7, D8, D12 and D14-D16. For the remaining
+best accuracy, we increase the count for the bagging tech-                 ten datasets (D1-D6, D9-D11 and D13), stacking achieved
+nique. An “x” in a cell designates the ensemble technique                  the best precision eight times, followed by boosting (3)
+that produced the best results for that dataset. For data-                 and bagging (2).
+sets D7, D11, D12, D14, and D15, all three approaches or
+their variants have shown the best accuracy performance.                   3.3 Recall comparison
+Again, stacking (14) was the best-performing method, as
+revealed in the last column.                                               For accuracy and precision, the variants of the stacking
+   Apart from the datasets showing the best accuracy for                   technique showed the best and second-best performance.
+each ensemble technique (i.e., D7, D11, D12, D14 and                       Recall outcomes make an exception in this regard – there
+D15), bagging showed the best accuracy only once (D13),                    is a tie for the second-best recall score between random
+and boosting showed three times (D1, D6 and D8). On the                    subspace and classical stacking. Each showed the best per-
+other hand, stacking performed the best nine times (D2-D5,                 formance seven times, according to the last row of Table 7.
+D8-D10, D13 and D16). From this data analysis perspec-                     Dataset D12 revealed 100% recall against all ensemble
+tive, it is again stacking that performed best for disease                 variants. Logit Boost led to the best performance mini-
+prediction.                                                                mum number of times (3) among all variants.
+                                                                              For the three parent ensemble approaches, there is a three-
+3.2 Precision comparison                                                  way tie for the best-performing score against datasets D7, D12,
+                                                                           D14 and D15, according to Table 8. Stacking scored the best 12
+Table 5 displays the results of precision scores for different             times, followed by boosting (9) and bagging (7). For datasets
+ensemble techniques and their variants across disease datasets.            D3, D7 and D12-D15, stacking showed a 100% recall score.
+All 15 ensemble classifiers considered in this study showed a
+100% precision score for datasets D7 and D12. Datasets D12,                3.4 F1 score comparison
+D13, D15, and D16 consistently performed, giving a preci-
+sion score of > 90% against each classifier. Regarding how                 We observed a similar trend in the F1 score as what we
+many times a variant reveals the best precision performance                observed for accuracy and precision. Stacking variants out-
+(last row of Table 5), Classical Stacking (9) ranked first, fol-           performed other candidate variants, as detailed in Table 9.
+lowed by Two-level and Multi-level Stacking, each showing                  Multi-level stacking appeared nine times as the best per-
+the best performance eight times. Classical boosting and logit             former, followed by classical stacking (8) and two-level
+Table 5  Precision (%) of ensemble classifiers and their different variants
+                                                                                                                                                                                                                   604
+
+
+
+                         Bagging                                                                  Boosting                                                                   Stacking
+
+Dataset      Type        Classical   Decision    Dagging    Random        Extra Tree   Random     Classical   AdaBoost    Cat Boost   XGBoost       Light GBM    Logit Boost Classical   Two-Level   Multi-Level
+                         Bagging     Tree                   Forest                     Subspace   Boosting                                                                   Stacking
+
+D1           Heart       92%         92%         92%        92%           92%          92%        73%         88%         94%         95%           95%          92%         94%         95%         95%
+D2            Disease    87%         87%         87%        87%           87%          87%        70%         85%         85%         84%           85%          86%         90%         74%         84%
+D3                       98%         98%         98%        98%           98%          98%        60%         91%         99%         99%           99%          99%         99%         100%        99%
+D4                       67%         67%         68%        68%           68%          77%        66%         80%         76%         73%           77%          70%         99%         91%         78%
+D5           Liver       80%         80%         75%        75%           75%          76%        66%         69%         81%         78%           77%          71%         82%         67%         81%
+D6             Disease   35%         35%         42%        42%           42%          57%        73%         84%         73%         72%           70%          82%         82%         67%         68%
+D7                       100%        100%        100%       100%          100%         100%       100%        100%        100%        100%          100%         100%        100%        100%        100%
+D8           Diabetes    99%         99%         99%        99%           99%          96%        92%         93%         99%         97%           98%          97%         98%         97%         99%
+D9                       62%         62%         65%        65%           65%          64%        63%         76%         75%         73%           73%          78%         72%         80%         72%
+D10                      82%         82%         82%        82%           82%          80%        69%         82%         82%         82%           82%          82%         97%         82%         81%
+D11                      74%         74%         77%        77%           77%          78%        78%         67%         70%         73%           70%          70%         72%         67%         73%
+D12          Chronic     100%        100%        100%       100%          100%         100%       100%        100%        100%        100%          100%         100%        100%        100%        100%
+D13           Kidney     100%        100%        100%       100%          100%         100%       96%         99%         99%         99%           99%          99%         100%        98%         100%
+              Disease
+D14                      100%        100%        100%       100%          100%         100%       60%         100%        100%        100%          100%         100%        96%         100%        100%
+D15          Skin        100%        100%        100%       100%          100%         100%       96%         100%        100%        100%          100%         98%         100%        100%        100%
+D16            Disease   92%         92%         92%        92%           92%          92%        92%         92%         92%         92%           92%          92%         92%         92%         92%
+Best count               7           7           7          7              7           7          4           6           6           6             6            4           9           8           8
+
+
+
+
+Table 6  Best precision frequency and precision score against different datasets
+Ensemble approach            Datasets                                                                                                                                                                Best count
+                             D1         D2      D3         D4        D5          D6        D7         D8      D9         D10     D11         D12           D13         D14       D15         D16
+
+Bagging                                                                                    x          x                          x           x             x         x           x           x       8
+Boosting                     x                                                   x         x          x                          x           x                       x           x           x       9
+Stacking                     x          x       x          x         x                     x          x       x          x                   x            x          x           x           x       14
+Best Score                   95%        90%     100%       99%       82%         84%       100%       99%     80%        97%     78%         100%         100%       100%        100%        92%
+                                                                                                                                                                                                                   Health and Technology (2024) 14:597–613
+Table 7  Recall (%) of ensemble classifiers and their different variants
+Dataset      Type        Bagging                                                                    Boosting                                                                  Stacking
+
+                         Classical   Decision       Dagging    Random       Extra Tree   Random     Classical   AdaBoost    Cat Boost    XGBoost      Light        Logit      Classical   Two-Level   Multi-Level
+                         Bagging     Tree                      Forest                    Subspace   Boosting                                          GBM          Boost      Stacking
+
+D1           Heart       93%         93%            95%        95%          95%          94%        97%         88%         94%          95%          95%          92%        94%         95%         95%
+D2            Disease    87%         87%            87%        87%          87%          87%        97%         86%         89%          90%          85%          85%        89%         74%         84%
+D3                       97%         97%            97%        97%          97%          100%       98%         91%         99%          99%          99%          99%        99%         100%        99%
+D4                       48%         48%            52%        52%          52%          44%        86%         75%         73%          73%          77%          70%        99%         90%         75%
+D5           Liver       67%         67%            71%        71%          71%          86%        56%         70%         81%          78%          77%          71%        82%         66%         81%
+D6             Disease   20%         20%            27%        27%          27%          27%        64%         79%         74%          72%          70%          77%        76%         71%         72%
+                                                                                                                                                                                                                    Health and Technology (2024) 14:597–613
+
+
+
+
+D7                       100%        100%           100%       100%         100%         100%       87%         100%        100%         100%         100%         100%       100%        100%        100%
+D8           Diabetes    96%         96%            96%        96%          96%          96%        67%         93%         99%          97%          98%          97%        98%         97%         99%
+D9                       67%         67%            69%        69%          69%          56%        79%         77%         75%          72%          72%          78%        71%         80%         72%
+D10                      85%         85%            85%        85%          85%          83%        52%         85%         85%          85%          85%          85%        97%         85%         84%
+D11                      67%         67%            69%        69%          69%          64%        62%         68%         69%          72%          69%          70%        72%         67%         72%
+D12          Chronic     100%        100%           100%       100%         100%         100%       100%        100%        100%         100%         100%         100%       100%        100%        100%
+D13           Kidney     100%        100%           100%       100%         100%         100%       50%         99%         99%          99%          99%          99%        100%        98%         100%
+              Disease
+D14                      100%        100%           100%       100%         100%         100%       54%         100%        100%         100%         100%         100%       96%         100%        100%
+D15          Skin        100%        100%           100%       100%         100%         100%       96%         100%        100%         100%         100%         98%        100%        100%        100%
+D16           Disease    96%         96%            96%        96%          96%          96%        96%         96%         96%          96%          96%          96%        96%         96%         97%
+Best Count               5           5              5          5            5            7          4           5           5            5            4            3          7           6           8
+
+
+
+
+Table 8  Best recall frequency and recall score against different datasets
+Ensemble approach            Datasets                                                                                                                                                                 Best Count
+                             D1         D2      D3            D4      D5          D6         D7         D8      D9         D10     D11         D12          D13        D14        D15         D16
+
+Bagging                                         x                     x                      x                                                 x            x          x          x                   7
+Boosting                     x          x                                         x          x          x                          x           x                       x          x                   9
+Stacking                                        x             x                              x          x       x          x       x           x            x          x          x           x       12
+Best Score                   97%        97%     100%          99%     86%         79%        100%       99%     80%        97%     72%         100%         100%       100%       100%        97%
+                                                                                                                                                                                                                    605
+Table 9  F1 score (%) of ensemble classifiers and their different variants
+                                                                                                                                                                                                                    606
+
+
+
+Dataset      Type        Bagging                                                                  Boosting                                                                    Stacking
+
+                         Classical   Decision    Dagging    Random        Extra Tree   Random     Classical   AdaBoost    Cat Boost    XGBoost       Light GBM    Logit Boost Classical   Two-Level   Multi-Level
+                         Bagging     Tree                   Forest                     Subspace   Boosting                                                                    Stacking
+
+D1           Heart       92%         92%         93%        93%           93%          93%        83%         88%         94%          95%           95%          92%         94%         95%         95%
+D2            Disease    87%         87%         87%        87%           87%          87%        82%         86%         89%          90%           85%          85%         89%         89%         84%
+D3                       98%         98%         98%        98%           98%          99%        74%         91%         99%          99%           99%          99%         99%         100%        99%
+D4                       56%         56%         51%        51%           51%          62%        75%         73%         71%          73%           76%          70%         99%         94%         73%
+D5           Liver       73%         73%         73%        73%           73%          81%        61%         68%         81%          78%           77%          71%         81%         65%         81%
+D6             Disease   25%         25%         33%        33%           33%          36%        69%         74%         73%          72%           70%          69%         67%         65%         69%
+D7                       100%        100%        100%       100%          100%         100%       100%        100%        100%         100%          100%         100%        100%        100%        100%
+D8           Diabetes    97%         97%         97%        97%           97%          96%        90%         93%         99%          97%           98%          97%         98%         97%         99%
+D9            Disease    64%         64%         67%        67%           67%          60%        65%         77%         75%          72%           72%          77%         72%         80%         72%
+D10                      82%         79%         79%        79%           79%          76%        74%         82%         82%          82%           82%          82%         97%         82%         82%
+D11                      70%         70%         73%        73%           73%          71%        63%         67%         69%          72%           69%          70%         72%         67%         72%
+D12          Chronic     100%        100%        100%       100%          100%         100%       100%        100%        100%         100%          100%         100%        100%        100%        100%
+D13           Kidney     100%        100%        100%       100%          100%         100%       98%         99%         99%          99%           99%          99%         100%        98%         100%
+              Disease
+D14                      100%        100%        100%       100%          100%         100%       54%         100%        100%         100%          100%         100%        96%         100%        100%
+D15          Skin        100%        100%        100%       100%          100%         100%       96%         100%        100%         100%          100%         98%         100%        100%        100%
+D16            Disease   94%         94%         94%        94%           94%          94%        94%         94%         94%          94%           94%          94%         94%         94%         94%
+Best Count               6           6           7          7             7            6          3           6           7            7             6            4           8           8           9
+
+
+
+
+Table 10  Best F1 score frequency and F1 score against different datasets
+Ensemble approach            Datasets                                                                                                                                                                 Best Count
+                             D1         D2      D3         D4        D5          D6        D7         D8      D9         D10     D11          D12          D13        D14         D15         D16
+
+Bagging                                                                                    x                                     x            x            x          x           x           x       7
+Boosting                     x          x                            x           x         x          x                                       x                       x           x           x       10
+Stacking                     x                  x          x         x                     x          x       x          x                    x            x          x           x           x       13
+Best Score                   95%        90%     100%       99%       81%         74%       100%       99%     80%        97%     73%          100%         100%       100%        100%        94%
+                                                                                                                                                                                                                    Health and Technology (2024) 14:597–613
+Health and Technology (2024) 14:597–613                                                                                     607
+
+stacking (8). Datasets D7 and D12 showed a 100% F1 score       stacking showed the highest RPI scores for AUC (9.56%)
+for all variants. D16 showed the same F1 score (94%) for all   and AUPRC (12.69%). For the F1 score, Classical Boost-
+variants. Classical boosting appeared minimum times (3) as     ing had the highest RPI score (7.06%).
+the best performer.
+   At the meta-level (i.e., basic ensemble approaches),        3.8 Comparison of best count statistics
+stacking showed the best F1 score performance 13 times,
+followed by boosting (10) and bagging (7), according to        The last rows of Table 3, 5, 7, 9, 11 and 13 show the num-
+Table 10. For datasets D7, D12 and D14-D16, all the clas-      ber of times each variant performed best against accuracy,
+sifiers have shown the same F1 score.                          precision, recall, F1 score, AUC and AUPRC, respectively.
+                                                               Table 16 summarises these six rows to reveal the number
+3.5 AUC comparison                                            of times each variant performed best against all six meas-
+                                                               ures. Stacking variants of multi-level stacking topped the list
+Like in accuracy, precision and F1 score, stacking vari-       by appearing 50 times as the best-performing variant. This
+ants outperformed other candidate variants for AUC, as         value is significantly higher than other list values (p ≤ 0.02)
+detailed in Table 11. Multi-level stacking appeared nine       according to the ‘inverse normal distribution’ test for a sin-
+times as the best performer, followed by classical stack-      gle value. The second highest value was revealed by another
+ing (7) and two-level stacking (7). Dataset D15 showed a       stacking variant of classical stacking (48), which is also sig-
+100% AUC value for all variants. D16 showed the same           nificantly higher than other remaining values (p ≤ 0.04). The
+AUC score (89%) for all variants. Logit Boost appeared         Logit Boost variant appeared the minimum times (20) as the
+minimum times (3) as the best performer.                       best performer in this table.
+   According to Table 12, at the meta-level (i.e., basic
+ensemble approaches), stacking showed the best AUC per-
+formance 13 times, followed by boosting (11) and bagging       4 Discussion
+(7). For datasets D2, D7, D12 and D15-D16, all the clas-
+sifiers showed the same AUC value.                             The ensemble approach, which combines multiple prediction
+                                                               models, proves effective in disease prediction by reducing
+                                                               errors and improving the quality of forecasts. In this study,
+3.6 AUPRC comparison                                          we evaluated the performance of 15 ensemble techniques,
+                                                               including bagging, boosting, and stacking, using 16 datasets
+Multi-level stacking and classical stacking tied in the        containing information about various diseases. To ensure
+number of their appearance as the best peformer (8),           the reliability of our findings, we rigorously examined how
+according to Table 13. Decision tree, XGBoost and              well these ensemble methods performed based on different
+two-level stacking appeared six times each as the best         measures, such as accuracy, precision, recall, and F1 score.
+performer. Like in AUC, dataset D15 showed a 100%              We also proceeded to preprocess the data, ensuring it was
+AUPRC score for all variants. Dataset D12 showed the           clean and standardised for accurate predictions.
+same AUPRC score (98%) for all variants. Classical                Our analysis uncovered some interesting trends. For
+Boosting and Logit Boost appeared minimum times (3)            instance, we observed that decision trees performed less effec-
+as the best performer.                                         tively in recall and F1 score than other ensemble methods,
+   According to Table 14, at the meta-level (i.e., basic       but bagging demonstrated substantial accuracy and precision.
+ensemble approaches), stacking showed the best AUPRC           Classical boosting and logit boost performed relatively poorly
+performance 14 times, followed by boosting (9) and bag-        among the boosting algorithms. However, stacking outper-
+ging (7). For datasets D7-D8, D12-D13 and D15-D16, all         formed other methods, with classical and multi-level stacking
+the classifiers showed the same AUPRC value.                   exhibiting remarkable results. The repeated success of stacking
+                                                               indicates its reliability and effectiveness as an ensemble method
+                                                               for disease prediction, consistently surpassing other strategies.
+3.7 Comparing RPI score                                       These findings suggest that stacking could have a meaningful
+                                                               impact on global healthcare by improving disease prediction
+Using the results from Table 3, 5, 7, 9, 11 and 13 for 16      and management. In addition to these results, our evaluation
+datasets, we calculated the RPI score for all performance      provides insights into the advantages and limitations of ensem-
+measures against each variant. Table 15 presents the cor-      ble methods. We observed that ensemble approaches, especially
+responding RPI score results. Classical stacking showed        stacking, improve accuracy by reducing outliers. The consistent
+the highest RPI score for accuracy (11.31%), precision         performance of stacking across diverse datasets highlights its
+(16.81%) and recall (21.50%) measures. Multi-level             potential as a reliable approach for disease prediction.
+Table 11  AUC score (%) of ensemble classifiers and their different variants
+                                                                                                                                                                                                              608
+
+
+
+Dataset      Type        Bagging                                                                 Boosting                                                               Stacking
+
+                         Classical   Decision   Dagging   Random        Extra Tree   Random      Classical   AdaBoost   Cat Boost   XGBoost      Light        Logit     Classical   Two-Level   Multi-Level
+                         Bagging     Tree                 Forest                     Subspace    Boosting                                        GBM          Boost     Stacking
+
+D1           Heart       91%         91%        92%       92%           92%          92%         76%         87%        94%         94%          95%          91%       85%         95%         95%
+D2            Disease    88%         85%        88%       88%           88%          88%         84%         85%         85%        84%          85%          85%       88%         83%         88%
+D3                       98%         97%        99%       99%           99%          99%         78%         91%         98%        98%          98%          94%       82%         98%         100%
+D4                       77%         68%        65%       65%           65%          70%         68%         70%         69%        71%          79%          67%       88%         84%         81%
+D5           Liver       68%         73%        69%       69%           69%          72%         65%         66%         80%        82%          76%          70%       73%         69%         80%
+D6             Disease   62%         64%        60%       60%           60%          63%         56%         68%         65%        63%          58%          60%       56%         55%         66%
+D7                       96%         96%        99%       99%           99%          99%         99%         99%         99%        99%          99%          99%       94%         99%         99%
+D8           Diabetes    83%         84%        85%       85%           85%          85%         80%         89%         95%        90%          92%          92%       94%         94%         95%
+D9            Disease    72%         72%        74%       74%           74%          69%         72%         74%         73%        71%          80%          73%       74%         81%         75%
+D10                      83%         84%        85%       85%           85%          85%         80%         85%         87%        85%          86%          85%       94%         84%         86%
+D11                      72%         72%        72%       72%           72%          77%         77%         67%         70%        69%          72%          77%       75%         74%         73%
+D12          Chronic     98%         98%        98%       98%           98%          94%         98%         98%         98%        98%          98%          97%       98%         98%         98%
+D13           Kidney     100%        100%       100%      100%          100%         100%        96%         99%         99%        99%          99%          99%       100%        97%         100%
+              Disease
+D14                      62%         70%        67%       67%           67%          67%         71%         75%         79%        62%          62%          71%       62%         79%         78%
+D15          Skin        100%        100%       100%      100%          100%         100%        100%        100%        100%       100%         100%         97%       100%        100%        100%
+D16           Disease    89%         89%        89%       89%           89%          89%         89%         89%         89%        89%          89%          89%       89%         89%         89%
+Best Count               5           4          6         6             6            6           5           5           6          5            5            3         7           7           9
+
+
+
+
+Table 12  Best AUC score frequency and AUC score against different datasets
+Ensemble approach            Datasets                                                                                                                                                           Best Count
+                             D1         D2      D3        D4       D5          D6          D7        D8      D9         D10     D11        D12         D13        D14       D15      D16
+
+Bagging                                 x                                                  x                                    x          x           x                    x        x          7
+Boosting                     x          x                          x           x           x         x                          x          x                      x         x        x          11
+Stacking                     x          x       x         x                                x         x       x          x                  x           x          x         x        x          13
+Best Score                   95%        88%     100%      88%      82%         68%         99%       95%     81%        94%     77%        98%         100%       79%       100%     89%
+                                                                                                                                                                                                              Health and Technology (2024) 14:597–613
+Table 13  AUPRC score (%) of ensemble classifiers and their different variants
+Dataset      Type        Bagging                                                                 Boosting                                                                Stacking
+
+                         Classical   Decision   Dagging    Random        Extra Tree   Random     Classical   AdaBoost    Cat Boost   XGBoost      Light        Logit     Classical   Two-Level   Multi-Level
+                         Bagging     Tree                  Forest                     Subspace   Boosting                                         GBM          Boost     Stacking
+
+D1           Heart       89%         89%        90%        90%           90%          89%        73%         84%         91%         93%          93%          88%       82%         93%         93%
+D2            Disease    84%         82%        85%        85%           85%          85%        81%         82%         82%         80%          82%          83%       85%         82%         82%
+D3                       98%         97%        98%        98%           98%          98%        76%         89%         98%         98%          98%          91%       79%         99%         98%
+D4                       66%         58%        54%        54%           54%          65%        62%         64%         60%         59%          64%          55%       61%         64%         76%
+D5           Liver       71%         76%        72%        72%           72%          74%        67%         70%         80%         81%          77%          73%       72%         70%         82%
+D6             Disease   35%         35%        33%        33%           33%          36%        35%         50%         38%         43%          43%          43%       31%         34%         50%
+                                                                                                                                                                                                               Health and Technology (2024) 14:597–613
+
+
+
+
+D7                       94%         94%        94%        94%           94%          94%        87%         94%         94%         94%          94%          94%       94%         94%         92%
+D8           Diabetes    86%         86%        86%        86%           86%          71%        65%         86%         86%         69%          86%          86%       78%         73%         86%
+D9            Disease    55%         53%        56%        56%           56%          51%        54%         57%         54%         52%          53%          58%       65%         59%         62%
+D10                      75%         66%        63%        63%           63%          68%        66%         68%         67%         69%          77%          65%       86%         82%         79%
+D11                      71%         70%        70%        70%           70%          72%        72%         66%         69%         72%          68%          68%       69%         71%         70%
+D12          Chronic     98%         98%        98%        98%           98%          98%        98%         98%         98%         98%          98%          98%       98%         98%         98%
+D13           Kidney     100%        100%       100%       100%          100%         100%       94%         99%         100%        99%          99%          99%       100%        98%         100%
+              Disease
+D14                      40%         49%        43%        43%           43%          43%        49%         52%         58%         42%          42%          49%       41%         56%         68%
+D15          Skin        100%        100%       100%       100%          100%         100%       100%        100%        100%        100%         100%         99%       100%        100%        100%
+D16           Disease    68%         73%        69%        69%           69%          72%        65%         66%         69%         66%          65%          65%       73%         73%         76%
+Best Count               5           6          5          5             5            5          3           5           5           6            5            3         8           6           8
+
+
+
+
+Table 14  Best AUPRC score frequency and AUPRC score against different datasets
+Ensemble approach            Datasets                                                                                                                                                            Best Count
+                             D1          D2     D3        D4        D5          D6        D7         D8      D9         D10     D11         D12         D13        D14       D15      D16
+
+Bagging                                                                                   x          x                          x           x           x                    x        x          7
+Boosting                     x                                      x           x         x          x                          x           x           x                    x                   9
+Stacking                     x           x      x         x                     x         x          x       x          x                   x           x          x         x        x          14
+Best Score                   93%         85%    99%       76%       81%         50%       94%        86%     65%        86%     72%         98%         100%       68%       100%     73%
+                                                                                                                                                                                                               609
+                                                                                                                                                                                                    610
+
+
+
+
+Table 15  RPI score for ensemble classifiers and their variants
+Ensemble Bagging                                                                      Boosting                                                               Stacking
+approach
+         Classical          Decision     Dagging Random       Extra Tree Random       Classical AdaBoost Cat Boost XGBoost Light               Logit         Classical    Two-Level Multi-Level
+         Bagging            Tree                 Forest                  Subspace     Boosting                             GBM                 Boost         Stacking
+
+Accuracy       7.31%         7.29%        7.81%    7.81%       7.81%        8.66%     0.61%        7.42%      8.83%       8.16%     8.46%       7.81%        11.31%        8.21%       8.89%
+Precision     10.25%        10.25%       10.81%   10.81%      10.81%       12.06%     3.13%       12.63%     13.81%      13.31%    13.31%      13.25%        16.81%       12.88%      13.63%
+Recall        14.38%        14.38%       15.69%   15.69%      15.69%       15.00%     9.25%       19.63%     21.25%      20.94%    20.56%      20.25%        23.50%       20.38%      21.06%
+F1 score       3.30%         3.49%        2.88%    2.88%       2.88%        2.27%     7.06%        0.06%      2.13%       2.00%     1.56%       0.75%         4.19%        2.19%       1.81%
+AUC​           5.56%         5.81%        5.75%    5.75%       5.75%        6.19%     2.44%        5.75%      8.13%       6.50%     7.38%       6.00%         6.38%        8.06%       9.56%
+AUPRC          7.56%         7.31%        6.38%    6.38%       6.38%        6.69%     2.19%        7.25%      8.44%       6.63%     8.13%       6.56%         6.56%        8.56%      12.69%
+
+
+
+
+Table 16  Comparison of approaches considering the number of times showing the best performance
+Performance     Bagging                                                               Boosting                                                                Stacking
+measure
+                Classical     Decision     Dagging   Random   Extra Tree   Random     Classical   AdaBoost   Cat Boost   XGBoost   Light GBM   Logit Boost    Classical   Two-Level   Multi-Level
+                Bagging       Tree                   Forest                Subspace   Boosting                                                                Stacking
+
+Accuracy        5             5            6         6        6            5          3           5          5           4         5           3              9           6           8
+Precision       7             7            7         7        7            7          4           6          6           6         6           4              9           8           8
+Recall          5             5            5         5        5            7          4           5          5           5         4           3              7           6           8
+F1 score        6             6            7         7        7            6          3           6          7           7         6           4              8           8           9
+AUC​            5             4            6         6        6            6          5           5          6           5         5           3              7           7           9
+AUPRC           5             6            5         5        5            5          3           5          5           6         5           3              8           6           8
+Count           33            33           36        36       36           36         22          32         34          33        31          20             48          41          50
+                                                                                                                                                                                                    Health and Technology (2024) 14:597–613
+Health and Technology (2024) 14:597–613                                                                                           611
+
+   Although this research considered 16 benchmark research        validation, ethical considerations, and seamless integration
+datasets from two highly regarded open-access data reposito-      with other healthcare technologies. These research avenues
+ries, these datasets may not capture the full complexity and      promise to advance ensemble approaches for disease pre-
+variability of other real-world health data, such as the data     diction, leading to more accurate predictions and improved
+from clinical settings. Moreover, most of these datasets are      healthcare outcomes.
+highly balanced. Clinical settings often encounter imbalanced
+data [44]. This limitation of our study opens a new research
+scope for the future, establishing research collaborations with
+healthcare providers that have access to such data to vali-       5 Conclusion
+date the findings of this study. Integrating any computation
+models, including the best one this study observed (i.e., clas-   In this research, we evaluated the performance of various
+sical and multi-level stacking), with the present healthcare      algorithms and their variations in the context of disease pre-
+environments is challenging, primarily due to computational       diction through ensemble techniques. The findings consist-
+complexity [45] and cost-effectiveness [46]. While this study     ently favoured the stacking technique over other ensemble
+focused on the robustness of the theoretical findings, it is      strategies, revealing its effectiveness in accurately predicting
+crucial to research the potentiality of their real-world appli-   diseases across diverse datasets. Notably, stacking achieved
+cations. Numerous studies [e.g., 47] highlighted the impor-       100% accuracy on some datasets, highlighting its potential
+tance of adopting advanced technologies and computational         as a robust and reliable ensemble method. While bagging
+models appropriately in healthcare settings. Our research         classifiers such as Dagging, Random Forest, Extra Trees,
+echoed this importance once again. Overfitting could be           and Random Subspace demonstrated strong performance
+another limitation of this study. Despite their effectiveness,    within the bagging ensemble models, stacking outper-
+ensemble approaches are sometimes prone to overfitting [48],      formed individual techniques such as CatBoost, XGBoost,
+especially when working with intricate models like stacking       and LightGBM in the boosting category. Classical boosting
+or boosting. Our consideration of GridSearchCV for hyperpa-       and LogitBoost emerged as the weakest classifiers among
+rameter tuning that maximises performance while minimis-          the various ensemble approaches assessed.
+ing overfitting and cross-validation helps reduce the negative       These results provide valuable guidance for select-
+impact of this overfitting issue.                                 ing the most suitable algorithm for disease prediction.
+   Our findings could potentially add new thoughts to             Notably, stacking, particularly the classical stacking and
+improving ensemble model performance. These findings              multi-level stacking algorithms, emerged as the most reli-
+offer several directions for future research. Comparative         able and precise ensemble methods, outperforming other
+analyses can help determine which ensemble strategy is            approaches across all performance metrics, showing the
+most suitable for healthcare scenarios. Fine-tuning the           advantage of combining the strengths of multiple models
+methods and optimising individual algorithms can fur-             and reducing bias and variance in predictions. The impli-
+ther enhance prediction accuracy. Furthermore, explor-            cations of these findings are significant for the field of
+ing specialised feature engineering techniques for specific       disease prediction, as they enable healthcare profession-
+domains may improve the predictive power of ensemble              als to enhance the accuracy of disease prediction models,
+models. Real-world validation is essential to test their          potentially leading to earlier diagnosis, expedited treat-
+performance in healthcare settings to ensure the practi-          ment, and improved patient outcomes. Further research
+cal application of ensemble models. When using ensem-             is warranted to explore aspects such as interpretability,
+ble models for illness prediction, ethical considerations         optimisation, ethical considerations, and the integration
+are critical. Future studies should focus on protecting           of ensemble models with other medical technologies.
+privacy, minimising discrimination based on projected             Addressing these aspects can advance the field, result-
+health effects, and ensuring responsible and equitable use.       ing in more accurate and reliable predictive models for
+Integrating ensemble models with existing medical tech-           disease prediction.
+nologies holds promise for improving disease prediction
+accuracy and usefulness, ultimately benefiting patients
+                                                                  Author contributions PM: Analysis, Coding, Writing. SU: Conceptuali-
+and healthcare providers. Finally, our study highlights the       sation, Supervision, Analysis and Writing. FH, MAM and EG: Writing.
+strengths and potential of ensemble methods in disease pre-
+diction, with stacking emerging as a standout performer.          Funding Open Access funding enabled and organized by CAUL and
+Our recommendations for future research encompass com-            its Member Institutions.
+parative analysis, algorithm refinement, interpretability,
+612                                                                                                                 Health and Technology (2024) 14:597–613
+
+Data availability All data used in this study are publicly available in                ensembles for flood probability mapping. Water Resour Man-
+the Kaggle and UCI Machine Learning Repository.                                        age. 2020;34:3037–53.
+                                                                                   13. Uddin S, Khan A, Hossain ME, Moni MA. Comparing different
+Declarations                                                                           supervised machine learning algorithms for disease prediction.
+                                                                                       BMC Med Inf Decis Mak. 2019;19(1):1–16.
+Conflict of interest The authors declare that they have no conflict of             14. Uddin S, Haque I, Lu H, Moni MA, Gide E. Comparative
+interest.                                                                              performance analysis of K-nearest neighbour (KNN) algo-
+                                                                                       rithm and its different variants for disease prediction. Sci Rep.
+Open Access This article is licensed under a Creative Commons Attri-                   2022;12(1):1–11.
+bution 4.0 International License, which permits use, sharing, adapta-              15. Lu H, Uddin S. Unsupervised machine learning for disease predic-
+tion, distribution and reproduction in any medium or format, as long                   tion: a comparative performance analysis using multiple datasets.
+as you give appropriate credit to the original author(s) and the source,               Health Technol. 2024;14(1):141–54.
+provide a link to the Creative Commons licence, and indicate if changes            16. Mahajan P, Uddin S, Hajati F, Moni MA. Ensemble learning for
+were made. The images or other third party material in this article are                disease prediction: a review. Healthcare. 2023;11(12):1808.
+included in the article's Creative Commons licence, unless indicated               17. Kotsianti S, Kanellopoulos D. Combining bagging, boosting and
+otherwise in a credit line to the material. If material is not included in             dagging for classification problems. In Knowledge-Based Intel-
+the article's Creative Commons licence and your intended use is not                    ligent Information and Engineering Systems: 11th International
+permitted by statutory regulation or exceeds the permitted use, you will               Conference, KES 2007, XVII Italian Workshop on Neural Net-
+need to obtain permission directly from the copyright holder. To view a                works, Vietri sul Mare, Italy, September 12–14, 2007. Proceed-
+copy of this licence, visit http://​creat​iveco​mmons.​org/​licen​ses/​by/4.​0/.       ings, Part II 11. 2007. Springer.
+                                                                                   18. Basar MD, Akan A. Detection of chronic kidney disease by using
+                                                                                       ensemble classifiers. In 2017 10th International Conference on
+                                                                                       Electrical and Electronics Engineering (ELECO). IEEE; 2017.
+                                                                                       pp. 544–47.
+References                                                                         19. Shorewala V. Early detection of coronary heart disease using
+                                                                                       ensemble techniques. Inf Med Unlocked. 2021;26:100655.
+                                                                                   20. Qin Y, Wu J, Xiao W, Wang K, Huang A, Liu B, Yu J, Li C, Yu F, Ren
+ 1. Mienye ID, Sun Y. A survey of ensemble learning: concepts, algorithms,             Z. Machine learning models for data-driven prediction of diabetes by
+    applications, and prospects. IEEE Access. 2022;10:99129–49.                        lifestyle type. Int J Environ Res Public Health. 2022;19(22):15027.
+ 2. Ramesh D, Katheria YS. Ensemble method based predictive                        21. Nahar N, Ara F, Neloy MAI, Barua V, Hossain MS, Andersson K.
+    model for analyzing disease datasets: a predictive analysis                        A comparative analysis of the ensemble method for liver disease
+    approach. Health Technol. 2019;9:533–45.                                           prediction. In 2019 2nd International Conference on Innovation
+ 3. Lu H, Uddin S. Embedding-based link predictions to explore                         in Engineering and Technology (ICIET). IEEE; 2019. pp. 1–6.
+    latent comorbidity of chronic diseases. Health Inform Sci Syst.                22. Singh V, Gourisaria MK, Das H. Performance analysis of machine
+    2022;11(1):2.                                                                      learning algorithms for prediction of liver disease. In 2021 IEEE
+ 4. Uddin S, Wang S, Lu H, Khan A, Hajati F, Khushi M. Comor-                          4th International Conference on Computing, Power and Commu-
+    bidity and multimorbidity prediction of major chronic diseases                     nication Technologies (GUCON). IEEE; 2021. pp. 1–7.
+    using machine learning and network analytics. Expert Syst                      23. Liza FR, Samsuzzaman M, Azim R, Mahmud MZ, Bepery C,
+    Appl. 2022;205: 117761.                                                            Masud MA, Taha B. An ensemble approach of supervised learn-
+ 5. Hossain ME, Khan A, Uddin S. Understanding the comorbidity                         ing algorithms and artificial neural network for early prediction
+    of multiple chronic diseases using a network approach. In Proc                     of diabetes. In 2021 3rd International Conference on Sustainable
+    Austral Comput Sci Week Multiconference. 2019;1–7.                                 Technologies for Industry 4.0 (STI). IEEE; 2021. pp. 1–6.
+ 6. Nikookar E, Naderi E. Hybrid ensemble framework for heart                      24. Abdollahi J, Nouri-Moghaddam B. Hybrid stacked ensemble
+    disease detection and prediction. Int J Adv Comput Sci Appl.                       combined with genetic algorithms for diabetes prediction. Iran J
+    2018;9(5):243–8.                                                                   Comput Sci. 2022;5:205–20.
+ 7. Igodan EC, Thompson AF-B, Obe O, Owolafe O. Erythemato                         25. Kuzhippallil MA, Joseph C, Kannan A. Comparative analysis of
+    squamous disease prediction using ensemble multi-feature                           machine learning techniques for indian liver disease patients. In
+    selection approach. Int J Comput Sci Inf Secur. 2022;20:95–106.                    2020 6th International Conference on Advanced Computing and
+ 8. Alqahtani A, Alsubai S, Sha M, Vilcekova L, Javed T. Cardio-                       Communication Systems (ICACCS). IEEE; 2020. pp. 778–82.
+    vascular disease detection using ensemble learning. Comput                     26. Alizadehsani R, Roshanzamir M, Abdar M, Beykikhoshk A, Khos-
+    Intell Neurosci. 2022;2022:9.                                                      ravi A, Panahiazar M, Koohestani A, Khozeimeh F, Nahavandi S,
+ 9. Ishaq A, Sadiq S, Umer M, Ullah S, Mirjalili S, Rupapara V,                        Sarrafzadegan N. A database for using machine learning and data
+    Nappi M. Improving the prediction of heart failure patients’                       mining techniques for coronary artery disease diagnosis. Sci data.
+    survival using SMOTE and effective data mining techniques.                         2019;6(1):227.
+    IEEE Access. 2021;9:39707–16.                                                  27. Janosi A, Steinbrunn W, Pfisterer M, Detrano R. Heart disease UCI
+10. Chaurasia V, Pandey MK, Pal S. Chronic kidney disease: a                           mach learn repository. 2020. https://​doi.​org/​10.​24432/​C52P4X.
+    prediction and comparison of ensemble and basic classifiers                    28. Lapp D. Heart disease dataset. 2019. https://​www.​kaggle.​com/​
+    performance. Human-Intelligent Syst Integr. 2022;4(1–2):1–10.                      datas​ets/​johns​mith88/​heart-​disea​se-​datas​et.
+11. Zubair Hasan K, Hasan Z. Performance evaluation of ensemble-                   29. Chicco D, Jurman G. Machine learning can predict survival of
+    based machine learning techniques for prediction of chronic                        patients with heart failure from serum creatinine and ejection frac-
+    kidney disease. In: Emerging Research in Computing, Informa-                       tion alone. BMC Med Inf Decis Mak. 2020;20(1):1–16.
+    tion, Communication and Applications: ERCICA 2018, vol. 1.                     30. Forsyth RS. Liver disorders data set. 1990. https://​archi​ve.​ics.​uci.​
+    Springer; 2019. pp. 415–26.                                                        edu/​ml/​datas​ets/​Liver+​Disor​ders.
+12. Yariyan P, Janizadeh S, Van Phong T, Nguyen HD, Costache                       31. Ramana BV. Indian liver patient dataset data set. 2012. https://​
+    R, Van Le H, Pham BT, Pradhan B, Tiefenbacher JP. Improve-                         archi​ve.​i cs.​u ci.​e du/​m l/​d atas​e ts/​I LPD+%​2 8Ind​i an+​L iver+​
+    ment of best first decision trees using bagging and dagging                        Patie​nt+​Datas​et%​29.
+Health and Technology (2024) 14:597–613                                                                                                                     613
+
+32. Fedesoriano. COVID-19 effect on liver cancer prediction dataset.                     43. Ozenne B, Subtil F, Maucort-Boulch D. The precision–recall
+    2022. Available from: https://w     ​ ww.k​ aggle.c​ om/d​ atase​ ts/f​ edeso​ ri-       curve overcame the optimism of the receiver operating character-
+    ano/​covid​19-​effect-​on-​liver-​cancer-​predi​ction-​datas​et.                         istic curve in rare diseases. J Clin Epidemiol. 2015;68(8):855–9.
+33. Early stage diabetes risk prediction dataset. 2020. Available from:                  44. Tarekegn AN, Giacobini M, Michalak K. A review of methods for
+    https://​archi​ve.​ics.​uci.​edu/​datas​et/​529/​early+​stage+​diabe​tes+​               imbalanced multi-label classification. Pattern Recogn. 2021;118:
+    risk+​predi​ction+​datas​et.                                                             107965.
+34. Mahgoub A. Diabetes prediction system with KNN algorithm.                            45. Chen P-T, Lin C-L, Wu W-N. Big data management in healthcare:
+    2021. https://​www.​kaggle.​com/​abdal​lamah​goub/​diabe​tes .                           adoption challenges and implications. Int J Inf Manag. 2020;53:
+35. Tigga NP. Diabetes Dataset 2019. 2020. Available from: https://​                         102078.
+    www.​kaggle.​com/​datas​ets/​tigga​neha4/​diabe​tes-​datas​et-​2019.                 46. Lokkerbol J, Adema D, Cuijpers P, Reynolds CF III, Schulz
+36. Antal B, Hajdu A. An ensemble-based system for automatic screen-                         R, Weehuizen R, Smit F. Improving the cost-effectiveness of a
+    ing of diabetic retinopathy. Knowl Based Syst. 2014;60:20–7.                             healthcare system for depressive disorders by implementing tel-
+37. Iqbal M. Chronic kidney disease dataset. 2017. https://​www.​kag-                        emedicine: a health economic modeling study. Am J Geriatric
+    gle.​com/​datas​ets/​manso​ordaku/​ckdis​ease.                                           Psychiatry. 2014;22(3):253–62.
+38. Pandit AK. Chronic kidney disease. 2020. Available from: https://​                   47. Colicchio TK, Facelli JC, Del Fiol G, Scammon DL, Bowes WA
+    www.​kaggle.​com/​datas​ets/​abhia​1999/​chron​ic-​kidney-​disea​se.                     III, Narus SP. Health information technology adoption: under-
+39. Ghadiya H. Kidney stone dataset. Available from: https://​www.​                          standing research protocols and outcome measurements for IT
+    kaggle.​com/​datas​ets/​harsh​ghadi​ya/​kidne​ystone.                                    interventions in health care. J Biomed Inform. 2016;63:33–44.
+40. Mader S, Skin Cancer MNIST. : HAM10000. 2018. Available                              48. Grushka-Cockayne Y, Jose VRR, Lichtendahl Jr KC. Ensem-
+    from: https://​www.​kaggle.​com/​datas​ets/​kmader/​skin-​cancer-​                       bles of overfit and overconfident forecasts. Manage Sci.
+    mnist-​ham10​000.                                                                        2017;63(4):1110–30.
+41. Ilter N. Dermatology data set. 1998. https://​archi​ve.​ics.​uci.​edu/​
+    ml/​datas​ets/​Derma​tology.                                                         Publisher's Note Springer Nature remains neutral with regard to
+42. de Hond AA, Steyerberg EW, van Calster B. Interpreting area                          jurisdictional claims in published maps and institutional affiliations.
+    under the receiver operating characteristic curve. Lancet Digit
+    Health. 2022;4(12):e853-855.
+

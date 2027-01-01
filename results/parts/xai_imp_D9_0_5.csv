@@ -1,0 +1,161 @@
+dataset,fold,model,feature,importance
+D9,0,ANN (top-3 MLP ens.),Pregnancies,0.012351851851851814
+D9,0,ANN (top-3 MLP ens.),Glucose,0.20177777777777775
+D9,0,ANN (top-3 MLP ens.),BloodPressure,-0.0067222222222222735
+D9,0,ANN (top-3 MLP ens.),SkinThickness,0.0010185185185184963
+D9,0,ANN (top-3 MLP ens.),Insulin,0.004999999999999982
+D9,0,ANN (top-3 MLP ens.),BMI,0.05148148148148143
+D9,0,ANN (top-3 MLP ens.),Pedigree,0.01592592592592589
+D9,0,ANN (top-3 MLP ens.),Age,0.02362962962962959
+D9,0,Random Forest,Pregnancies,0.002555555555555533
+D9,0,Random Forest,Glucose,0.14611111111111114
+D9,0,Random Forest,BloodPressure,-0.00814814814814816
+D9,0,Random Forest,SkinThickness,-0.008212962962962977
+D9,0,Random Forest,Insulin,0.006944444444444475
+D9,0,Random Forest,BMI,0.054166666666666675
+D9,0,Random Forest,Pedigree,0.00914814814814815
+D9,0,Random Forest,Age,0.039833333333333366
+D9,0,Extra Trees,Pregnancies,0.01865740740740739
+D9,0,Extra Trees,Glucose,0.1489629629629629
+D9,0,Extra Trees,BloodPressure,0.0003240740740740766
+D9,0,Extra Trees,SkinThickness,-0.005111111111111099
+D9,0,Extra Trees,Insulin,0.0057314814814814485
+D9,0,Extra Trees,BMI,0.051601851851851864
+D9,0,Extra Trees,Pedigree,0.007768518518518485
+D9,0,Extra Trees,Age,0.04350000000000002
+D9,0,Logistic Regression,Pregnancies,0.013148148148148108
+D9,0,Logistic Regression,Glucose,0.21185185185185182
+D9,0,Logistic Regression,BloodPressure,-0.009888888888888947
+D9,0,Logistic Regression,SkinThickness,0.0001481481481480973
+D9,0,Logistic Regression,Insulin,0.0002777777777777213
+D9,0,Logistic Regression,BMI,0.060555555555555494
+D9,0,Logistic Regression,Pedigree,0.01272222222222218
+D9,0,Logistic Regression,Age,0.003629629629629594
+D9,1,ANN (top-3 MLP ens.),Pregnancies,0.010648148148148106
+D9,1,ANN (top-3 MLP ens.),Glucose,0.19520370370370363
+D9,1,ANN (top-3 MLP ens.),BloodPressure,-0.0011666666666667047
+D9,1,ANN (top-3 MLP ens.),SkinThickness,0.0018148148148147691
+D9,1,ANN (top-3 MLP ens.),Insulin,-0.0008148148148148682
+D9,1,ANN (top-3 MLP ens.),BMI,0.04416666666666661
+D9,1,ANN (top-3 MLP ens.),Pedigree,0.02268518518518512
+D9,1,ANN (top-3 MLP ens.),Age,0.016462962962962912
+D9,1,Random Forest,Pregnancies,0.00558333333333344
+D9,1,Random Forest,Glucose,0.11882407407407417
+D9,1,Random Forest,BloodPressure,-0.005999999999999917
+D9,1,Random Forest,SkinThickness,-0.0005185185185184293
+D9,1,Random Forest,Insulin,0.0013796296296297085
+D9,1,Random Forest,BMI,0.025796296296296418
+D9,1,Random Forest,Pedigree,0.019796296296296423
+D9,1,Random Forest,Age,0.021379629629629728
+D9,1,Extra Trees,Pregnancies,0.009657407407407392
+D9,1,Extra Trees,Glucose,0.13502777777777777
+D9,1,Extra Trees,BloodPressure,-0.008888888888888936
+D9,1,Extra Trees,SkinThickness,-0.0052222222222222505
+D9,1,Extra Trees,Insulin,-0.002703703703703697
+D9,1,Extra Trees,BMI,0.017027777777777774
+D9,1,Extra Trees,Pedigree,0.01509259259259258
+D9,1,Extra Trees,Age,0.021546296296296296
+D9,1,Logistic Regression,Pregnancies,0.02055555555555554
+D9,1,Logistic Regression,Glucose,0.2210370370370371
+D9,1,Logistic Regression,BloodPressure,-0.0014074074074074017
+D9,1,Logistic Regression,SkinThickness,-0.00024074074074074137
+D9,1,Logistic Regression,Insulin,0.00048148148148148274
+D9,1,Logistic Regression,BMI,0.05792592592592595
+D9,1,Logistic Regression,Pedigree,0.0206111111111111
+D9,1,Logistic Regression,Age,0.0016851851851851895
+D9,2,ANN (top-3 MLP ens.),Pregnancies,0.0025925925925925795
+D9,2,ANN (top-3 MLP ens.),Glucose,0.22787037037037033
+D9,2,ANN (top-3 MLP ens.),BloodPressure,-0.0004074074074074119
+D9,2,ANN (top-3 MLP ens.),SkinThickness,-0.0005740740740740713
+D9,2,ANN (top-3 MLP ens.),Insulin,-0.0032037037037036973
+D9,2,ANN (top-3 MLP ens.),BMI,0.052870370370370366
+D9,2,ANN (top-3 MLP ens.),Pedigree,-0.001462962962962977
+D9,2,ANN (top-3 MLP ens.),Age,0.010166666666666668
+D9,2,Random Forest,Pregnancies,0.005009259259259347
+D9,2,Random Forest,Glucose,0.17932407407407416
+D9,2,Random Forest,BloodPressure,0.0005185185185185848
+D9,2,Random Forest,SkinThickness,0.0005370370370371025
+D9,2,Random Forest,Insulin,0.011592592592592665
+D9,2,Random Forest,BMI,0.04820370370370377
+D9,2,Random Forest,Pedigree,-0.0015833333333332366
+D9,2,Random Forest,Age,0.024296296296296392
+D9,2,Extra Trees,Pregnancies,0.016805555555555608
+D9,2,Extra Trees,Glucose,0.1862314814814815
+D9,2,Extra Trees,BloodPressure,0.006342592592592611
+D9,2,Extra Trees,SkinThickness,0.001490740740740737
+D9,2,Extra Trees,Insulin,0.01027777777777782
+D9,2,Extra Trees,BMI,0.03456481481481484
+D9,2,Extra Trees,Pedigree,-7.407407407404865e-05
+D9,2,Extra Trees,Age,0.024712962962963003
+D9,2,Logistic Regression,Pregnancies,0.015592592592592625
+D9,2,Logistic Regression,Glucose,0.2665
+D9,2,Logistic Regression,BloodPressure,0.00220370370370373
+D9,2,Logistic Regression,SkinThickness,0.000500000000000056
+D9,2,Logistic Regression,Insulin,-0.0011296296296295916
+D9,2,Logistic Regression,BMI,0.06424074074074078
+D9,2,Logistic Regression,Pedigree,-0.0027037037037036748
+D9,2,Logistic Regression,Age,0.0011666666666666937
+D9,3,ANN (top-3 MLP ens.),Pregnancies,0.03181132075471697
+D9,3,ANN (top-3 MLP ens.),Glucose,0.15975471698113203
+D9,3,ANN (top-3 MLP ens.),BloodPressure,0.0021509433962264347
+D9,3,ANN (top-3 MLP ens.),SkinThickness,0.0005660377358490676
+D9,3,ANN (top-3 MLP ens.),Insulin,0.009113207547169822
+D9,3,ANN (top-3 MLP ens.),BMI,0.024358490566037762
+D9,3,ANN (top-3 MLP ens.),Pedigree,0.014452830188679277
+D9,3,ANN (top-3 MLP ens.),Age,0.024452830188679275
+D9,3,Random Forest,Pregnancies,0.010896226415094334
+D9,3,Random Forest,Glucose,0.1406320754716981
+D9,3,Random Forest,BloodPressure,0.005905660377358446
+D9,3,Random Forest,SkinThickness,0.0009716981132075198
+D9,3,Random Forest,Insulin,0.018292452830188665
+D9,3,Random Forest,BMI,0.03829245283018865
+D9,3,Random Forest,Pedigree,0.00450943396226412
+D9,3,Random Forest,Age,0.03025471698113207
+D9,3,Extra Trees,Pregnancies,0.0010377358490565758
+D9,3,Extra Trees,Glucose,0.13527358490566035
+D9,3,Extra Trees,BloodPressure,0.0029339622641509134
+D9,3,Extra Trees,SkinThickness,-0.008981132075471788
+D9,3,Extra Trees,Insulin,0.007839622641509381
+D9,3,Extra Trees,BMI,0.026745283018867905
+D9,3,Extra Trees,Pedigree,-0.004301886792452858
+D9,3,Extra Trees,Age,0.02528301886792448
+D9,3,Logistic Regression,Pregnancies,0.04439622641509429
+D9,3,Logistic Regression,Glucose,0.17215094339622644
+D9,3,Logistic Regression,BloodPressure,-0.001377358490566094
+D9,3,Logistic Regression,SkinThickness,-0.0014150943396226468
+D9,3,Logistic Regression,Insulin,0.00028301886792451156
+D9,3,Logistic Regression,BMI,0.034924528301886804
+D9,3,Logistic Regression,Pedigree,0.00826415094339621
+D9,3,Logistic Regression,Age,0.0054339622641509265
+D9,4,ANN (top-3 MLP ens.),Pregnancies,0.01603773584905659
+D9,4,ANN (top-3 MLP ens.),Glucose,0.1445471698113207
+D9,4,ANN (top-3 MLP ens.),BloodPressure,-0.0025660377358490472
+D9,4,ANN (top-3 MLP ens.),SkinThickness,-0.001094339622641527
+D9,4,ANN (top-3 MLP ens.),Insulin,0.0034150943396226265
+D9,4,ANN (top-3 MLP ens.),BMI,0.039603773584905654
+D9,4,ANN (top-3 MLP ens.),Pedigree,0.014226415094339607
+D9,4,ANN (top-3 MLP ens.),Age,0.009471698113207517
+D9,4,Random Forest,Pregnancies,0.0057075471698113
+D9,4,Random Forest,Glucose,0.09363207547169808
+D9,4,Random Forest,BloodPressure,-0.003122641509433988
+D9,4,Random Forest,SkinThickness,0.009783018867924487
+D9,4,Random Forest,Insulin,0.016735849056603757
+D9,4,Random Forest,BMI,0.03461320754716981
+D9,4,Random Forest,Pedigree,0.009613207547169812
+D9,4,Random Forest,Age,0.012933962264150911
+D9,4,Extra Trees,Pregnancies,0.012009433962264194
+D9,4,Extra Trees,Glucose,0.09573584905660384
+D9,4,Extra Trees,BloodPressure,-0.008066037735848963
+D9,4,Extra Trees,SkinThickness,0.005349056603773617
+D9,4,Extra Trees,Insulin,0.013047169811320824
+D9,4,Extra Trees,BMI,0.023990566037735916
+D9,4,Extra Trees,Pedigree,0.003056603773584976
+D9,4,Extra Trees,Age,-0.0028867924528301336
+D9,4,Logistic Regression,Pregnancies,0.020301886792452907
+D9,4,Logistic Regression,Glucose,0.15154716981132083
+D9,4,Logistic Regression,BloodPressure,0.0008679245283019666
+D9,4,Logistic Regression,SkinThickness,0.0008113207547170709
+D9,4,Logistic Regression,Insulin,0.0001320754716982009
+D9,4,Logistic Regression,BMI,0.05096226415094348
+D9,4,Logistic Regression,Pedigree,0.012245283018868024
+D9,4,Logistic Regression,Age,0.0039056603773585997

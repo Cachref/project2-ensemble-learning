@@ -1,0 +1,23 @@
+,,accuracy,accuracy,f1,f1
+version,,dedup,raw,dedup,raw
+dataset,model,,,,
+D10,Classical Stacking,88.5,93.2,76.0,87.4
+D10,Multi-Level Stacking,89.1,95.2,77.9,91.2
+D10,Naive Stacking (leaky demo),87.9,93.2,75.3,87.4
+D10,Random Forest,89.7,96.2,77.0,93.0
+D10,XGBoost,89.1,95.7,78.0,92.1
+D11,Classical Stacking,72.5,72.2,72.2,72.4
+D11,Multi-Level Stacking,73.6,72.8,74.0,73.3
+D11,Naive Stacking (leaky demo),71.4,71.2,71.8,71.6
+D11,Random Forest,67.9,67.8,68.6,68.6
+D11,XGBoost,70.1,69.8,71.2,70.6
+D8,Classical Stacking,89.9,96.6,92.8,97.2
+D8,Multi-Level Stacking,91.0,97.7,93.4,98.1
+D8,Naive Stacking (leaky demo),90.6,96.8,93.2,97.4
+D8,Random Forest,92.7,98.1,94.7,98.5
+D8,XGBoost,90.1,97.5,92.8,97.9
+D9,Classical Stacking,76.5,76.5,62.8,62.8
+D9,Multi-Level Stacking,76.3,76.3,62.7,62.7
+D9,Naive Stacking (leaky demo),75.2,75.2,62.1,62.1
+D9,Random Forest,76.6,76.6,64.1,64.1
+D9,XGBoost,75.4,75.4,63.8,63.8

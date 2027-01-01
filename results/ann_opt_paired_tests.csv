@@ -1,0 +1,17 @@
+version,dataset,new,old,mean_auc_gain,p_paired_t
+dedup,D8,MLP seed-ensemble (tuned),MLP (tuned),0.0028,0.5074
+dedup,D8,Stacking + MLP ensemble (optimised),Stacking + MLP (hybrid),0.0049,0.0029
+dedup,D9,MLP seed-ensemble (tuned),MLP (tuned),0.0337,0.0
+dedup,D9,Stacking + MLP ensemble (optimised),Stacking + MLP (hybrid),0.0062,0.0073
+dedup,D10,MLP seed-ensemble (tuned),MLP (tuned),0.0035,0.5316
+dedup,D10,Stacking + MLP ensemble (optimised),Stacking + MLP (hybrid),0.0109,0.0182
+dedup,D11,MLP seed-ensemble (tuned),MLP (tuned),0.0116,0.0038
+dedup,D11,Stacking + MLP ensemble (optimised),Stacking + MLP (hybrid),0.0038,0.1627
+raw,D8,MLP seed-ensemble (tuned),MLP (tuned),-0.0007,0.2024
+raw,D8,Stacking + MLP ensemble (optimised),Stacking + MLP (hybrid),0.0007,0.0905
+raw,D9,MLP seed-ensemble (tuned),MLP (tuned),0.0337,0.0
+raw,D9,Stacking + MLP ensemble (optimised),Stacking + MLP (hybrid),0.0062,0.0073
+raw,D10,MLP seed-ensemble (tuned),MLP (tuned),0.0015,0.2295
+raw,D10,Stacking + MLP ensemble (optimised),Stacking + MLP (hybrid),0.0026,0.0329
+raw,D11,MLP seed-ensemble (tuned),MLP (tuned),0.0084,0.1273
+raw,D11,Stacking + MLP ensemble (optimised),Stacking + MLP (hybrid),0.0061,0.029

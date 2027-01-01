@@ -1,0 +1,33 @@
+scenario,level,model,mean,sd,n
+frac,0.25,ANN (MLP ens.),0.0411,0.0441,60
+frac,0.25,HistGradientBoosting,0.0527,0.0492,60
+frac,0.25,Logistic Regression,0.0291,0.0311,60
+frac,0.25,Random Forest,0.0324,0.0347,60
+frac,0.5,ANN (MLP ens.),0.0126,0.027,60
+frac,0.5,HistGradientBoosting,0.0134,0.0248,60
+frac,0.5,Logistic Regression,0.0107,0.02,60
+frac,0.5,Random Forest,0.0116,0.0223,60
+label,0.1,ANN (MLP ens.),0.0323,0.0364,60
+label,0.1,HistGradientBoosting,0.0161,0.0279,60
+label,0.1,Logistic Regression,0.0133,0.0228,60
+label,0.1,Random Forest,0.0203,0.0236,60
+label,0.2,ANN (MLP ens.),0.0911,0.0596,60
+label,0.2,HistGradientBoosting,0.0502,0.0473,60
+label,0.2,Logistic Regression,0.0368,0.0398,60
+label,0.2,Random Forest,0.0668,0.0516,60
+miss,0.1,ANN (MLP ens.),0.039,0.0388,60
+miss,0.1,HistGradientBoosting,0.0265,0.0261,60
+miss,0.1,Logistic Regression,0.0356,0.0381,60
+miss,0.1,Random Forest,0.0182,0.0177,60
+miss,0.3,ANN (MLP ens.),0.0892,0.0575,60
+miss,0.3,HistGradientBoosting,0.0633,0.0496,60
+miss,0.3,Logistic Regression,0.0792,0.049,60
+miss,0.3,Random Forest,0.0687,0.0458,60
+noise,0.5,ANN (MLP ens.),0.1047,0.0936,45
+noise,0.5,HistGradientBoosting,0.0527,0.0469,45
+noise,0.5,Logistic Regression,0.0682,0.0764,45
+noise,0.5,Random Forest,0.0475,0.0408,45
+noise,1.0,ANN (MLP ens.),0.1465,0.1076,45
+noise,1.0,HistGradientBoosting,0.0888,0.0789,45
+noise,1.0,Logistic Regression,0.1129,0.0906,45
+noise,1.0,Random Forest,0.0846,0.067,45

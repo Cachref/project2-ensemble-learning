@@ -1,0 +1,97 @@
+dataset,budget_frac,agent,K,regret_auc,p_near_best,compute_used,pulls,best_model
+D10,0.02,random,25,0.0131,0.205,0.02,25.535,Random Forest
+D10,0.02,round_robin,25,0.0129,0.21,0.02,27.045,Random Forest
+D10,0.02,successive_halving,25,0.0137,0.0,0.0199,33.855,Random Forest
+D10,0.02,eps_greedy,25,0.0119,0.29,0.02,25.705,Random Forest
+D10,0.02,ucb,25,0.0131,0.24,0.02,26.345,Random Forest
+D10,0.02,cost_ucb,25,0.0136,0.255,0.02,26.465,Random Forest
+D10,0.05,random,25,0.0122,0.345,0.05,34.08,Random Forest
+D10,0.05,round_robin,25,0.0114,0.395,0.05,33.835,Random Forest
+D10,0.05,successive_halving,25,0.0123,0.0,0.0499,52.775,Random Forest
+D10,0.05,eps_greedy,25,0.0089,0.51,0.05,32.345,Random Forest
+D10,0.05,ucb,25,0.0109,0.335,0.05,33.985,Random Forest
+D10,0.05,cost_ucb,25,0.0124,0.315,0.05,33.585,Random Forest
+D10,0.1,random,25,0.009,0.53,0.1,52.145,Random Forest
+D10,0.1,round_robin,25,0.0092,0.53,0.1,50.55,Random Forest
+D10,0.1,successive_halving,25,0.0085,0.0,0.0775,79.72,Random Forest
+D10,0.1,eps_greedy,25,0.0077,0.685,0.1,49.07,Random Forest
+D10,0.1,ucb,25,0.0074,0.615,0.1,48.48,Random Forest
+D10,0.1,cost_ucb,25,0.0087,0.52,0.1,71.87,Random Forest
+D10,0.25,random,25,0.0065,0.61,0.25,109.0,Random Forest
+D10,0.25,round_robin,25,0.0053,0.665,0.25,105.685,Random Forest
+D10,0.25,successive_halving,25,0.0041,0.77,0.2086,79.25,Random Forest
+D10,0.25,eps_greedy,25,0.0044,0.815,0.25,95.125,Random Forest
+D10,0.25,ucb,25,0.0042,0.74,0.25,94.835,Random Forest
+D10,0.25,cost_ucb,25,0.0065,0.595,0.25,125.81,Random Forest
+D11,0.02,random,25,0.0132,0.42,0.02,31.415,MLP top-3 ensemble (tuned v2)
+D11,0.02,round_robin,25,0.013,0.46,0.02,31.665,MLP top-3 ensemble (tuned v2)
+D11,0.02,successive_halving,25,0.0307,0.0,0.0197,34.735,MLP top-3 ensemble (tuned v2)
+D11,0.02,eps_greedy,25,0.0095,0.5,0.02,31.965,MLP top-3 ensemble (tuned v2)
+D11,0.02,ucb,25,0.0123,0.435,0.02,31.47,MLP top-3 ensemble (tuned v2)
+D11,0.02,cost_ucb,25,0.0124,0.43,0.02,31.295,MLP top-3 ensemble (tuned v2)
+D11,0.05,random,25,0.015,0.365,0.05,34.955,MLP top-3 ensemble (tuned v2)
+D11,0.05,round_robin,25,0.0123,0.38,0.05,34.085,MLP top-3 ensemble (tuned v2)
+D11,0.05,successive_halving,25,0.0227,0.0,0.0495,87.65,MLP top-3 ensemble (tuned v2)
+D11,0.05,eps_greedy,25,0.0118,0.475,0.05,33.61,MLP top-3 ensemble (tuned v2)
+D11,0.05,ucb,25,0.0125,0.405,0.05,34.04,MLP top-3 ensemble (tuned v2)
+D11,0.05,cost_ucb,25,0.0119,0.425,0.05,34.425,MLP top-3 ensemble (tuned v2)
+D11,0.1,random,25,0.0081,0.605,0.1,55.23,MLP top-3 ensemble (tuned v2)
+D11,0.1,round_robin,25,0.0089,0.605,0.1,54.685,MLP top-3 ensemble (tuned v2)
+D11,0.1,successive_halving,25,0.0234,0.0,0.0883,45.02,MLP top-3 ensemble (tuned v2)
+D11,0.1,eps_greedy,25,0.0086,0.62,0.1,47.94,MLP top-3 ensemble (tuned v2)
+D11,0.1,ucb,25,0.0067,0.685,0.1,48.705,MLP top-3 ensemble (tuned v2)
+D11,0.1,cost_ucb,25,0.0082,0.61,0.1,69.11,MLP top-3 ensemble (tuned v2)
+D11,0.25,random,25,0.0053,0.73,0.25,111.58,MLP top-3 ensemble (tuned v2)
+D11,0.25,round_robin,25,0.005,0.715,0.25,109.055,MLP top-3 ensemble (tuned v2)
+D11,0.25,successive_halving,25,0.0023,0.89,0.2198,60.11,MLP top-3 ensemble (tuned v2)
+D11,0.25,eps_greedy,25,0.003,0.88,0.25,95.185,MLP top-3 ensemble (tuned v2)
+D11,0.25,ucb,25,0.0038,0.785,0.25,78.935,MLP top-3 ensemble (tuned v2)
+D11,0.25,cost_ucb,25,0.006,0.655,0.25,125.14,MLP top-3 ensemble (tuned v2)
+D8,0.02,random,25,0.0112,0.335,0.02,28.05,Extra Trees
+D8,0.02,round_robin,25,0.0099,0.36,0.02,27.99,Extra Trees
+D8,0.02,successive_halving,25,0.0055,0.685,0.0198,35.58,Extra Trees
+D8,0.02,eps_greedy,25,0.0091,0.375,0.02,26.195,Extra Trees
+D8,0.02,ucb,25,0.0092,0.34,0.02,28.425,Extra Trees
+D8,0.02,cost_ucb,25,0.0106,0.345,0.02,27.01,Extra Trees
+D8,0.05,random,25,0.0089,0.42,0.05,32.875,Extra Trees
+D8,0.05,round_robin,25,0.0098,0.335,0.05,32.575,Extra Trees
+D8,0.05,successive_halving,25,0.0076,0.59,0.0499,46.535,Extra Trees
+D8,0.05,eps_greedy,25,0.0089,0.33,0.05,31.89,Extra Trees
+D8,0.05,ucb,25,0.0095,0.38,0.05,32.71,Extra Trees
+D8,0.05,cost_ucb,25,0.0089,0.425,0.05,32.635,Extra Trees
+D8,0.1,random,25,0.0085,0.435,0.1,50.69,Extra Trees
+D8,0.1,round_robin,25,0.0078,0.435,0.1,50.155,Extra Trees
+D8,0.1,successive_halving,25,0.0044,0.78,0.0828,61.575,Extra Trees
+D8,0.1,eps_greedy,25,0.0088,0.425,0.1,47.535,Extra Trees
+D8,0.1,ucb,25,0.0073,0.485,0.1,46.935,Extra Trees
+D8,0.1,cost_ucb,25,0.0089,0.345,0.1,70.85,Extra Trees
+D8,0.25,random,25,0.0074,0.495,0.25,107.88,Extra Trees
+D8,0.25,round_robin,25,0.0052,0.605,0.25,106.02,Extra Trees
+D8,0.25,successive_halving,25,0.0048,0.725,0.2053,84.02,Extra Trees
+D8,0.25,eps_greedy,25,0.0058,0.68,0.25,96.035,Extra Trees
+D8,0.25,ucb,25,0.0051,0.67,0.25,94.23,Extra Trees
+D8,0.25,cost_ucb,25,0.0085,0.47,0.25,126.21,Extra Trees
+D9,0.02,random,25,0.0093,0.275,0.02,33.68,MLP top-3 ensemble (tuned v2)
+D9,0.02,round_robin,25,0.0103,0.24,0.02,33.43,MLP top-3 ensemble (tuned v2)
+D9,0.02,successive_halving,25,0.0104,0.0,0.0186,45.47,MLP top-3 ensemble (tuned v2)
+D9,0.02,eps_greedy,25,0.0069,0.485,0.02,33.02,MLP top-3 ensemble (tuned v2)
+D9,0.02,ucb,25,0.0108,0.295,0.02,33.475,MLP top-3 ensemble (tuned v2)
+D9,0.02,cost_ucb,25,0.0096,0.315,0.02,32.84,MLP top-3 ensemble (tuned v2)
+D9,0.05,random,25,0.0101,0.31,0.05,33.545,MLP top-3 ensemble (tuned v2)
+D9,0.05,round_robin,25,0.0123,0.205,0.05,32.85,MLP top-3 ensemble (tuned v2)
+D9,0.05,successive_halving,25,0.0221,0.0,0.0499,95.275,MLP top-3 ensemble (tuned v2)
+D9,0.05,eps_greedy,25,0.0086,0.29,0.05,32.9,MLP top-3 ensemble (tuned v2)
+D9,0.05,ucb,25,0.0112,0.2,0.05,33.695,MLP top-3 ensemble (tuned v2)
+D9,0.05,cost_ucb,25,0.011,0.23,0.05,32.81,MLP top-3 ensemble (tuned v2)
+D9,0.1,random,25,0.0099,0.28,0.1,58.575,MLP top-3 ensemble (tuned v2)
+D9,0.1,round_robin,25,0.0088,0.305,0.1,57.25,MLP top-3 ensemble (tuned v2)
+D9,0.1,successive_halving,25,0.0146,0.0,0.089,77.885,MLP top-3 ensemble (tuned v2)
+D9,0.1,eps_greedy,25,0.0104,0.315,0.1,53.285,MLP top-3 ensemble (tuned v2)
+D9,0.1,ucb,25,0.0085,0.305,0.1,55.315,MLP top-3 ensemble (tuned v2)
+D9,0.1,cost_ucb,25,0.0087,0.29,0.1,74.19,MLP top-3 ensemble (tuned v2)
+D9,0.25,random,25,0.0086,0.32,0.25,113.03,MLP top-3 ensemble (tuned v2)
+D9,0.25,round_robin,25,0.0068,0.335,0.25,112.375,MLP top-3 ensemble (tuned v2)
+D9,0.25,successive_halving,25,0.0035,0.72,0.1961,96.95,MLP top-3 ensemble (tuned v2)
+D9,0.25,eps_greedy,25,0.005,0.535,0.25,108.545,MLP top-3 ensemble (tuned v2)
+D9,0.25,ucb,25,0.0049,0.47,0.25,105.9,MLP top-3 ensemble (tuned v2)
+D9,0.25,cost_ucb,25,0.008,0.305,0.25,122.93,MLP top-3 ensemble (tuned v2)
