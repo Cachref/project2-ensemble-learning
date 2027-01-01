@@ -1,0 +1,271 @@
+dataset,metric,model,paper_value
+D5,accuracy,Classical Bagging,70.0
+D5,accuracy,Decision Tree,70.0
+D5,accuracy,Dagging,68.0
+D5,accuracy,Random Forest,68.0
+D5,accuracy,Extra Trees,68.0
+D5,accuracy,Random Subspace,75.0
+D5,accuracy,Classical Boosting,65.0
+D5,accuracy,AdaBoost,70.0
+D5,accuracy,CatBoost,81.0
+D5,accuracy,XGBoost,78.0
+D5,accuracy,LightGBM,77.0
+D5,accuracy,LogitBoost,71.0
+D5,accuracy,Classical Stacking,82.0
+D5,accuracy,Two-Level Stacking,66.0
+D5,accuracy,Multi-Level Stacking,81.0
+D6,accuracy,Classical Bagging,70.0
+D6,accuracy,Decision Tree,70.0
+D6,accuracy,Dagging,72.0
+D6,accuracy,Random Forest,72.0
+D6,accuracy,Extra Trees,72.0
+D6,accuracy,Random Subspace,76.0
+D6,accuracy,Classical Boosting,70.0
+D6,accuracy,AdaBoost,80.0
+D6,accuracy,CatBoost,74.0
+D6,accuracy,XGBoost,72.0
+D6,accuracy,LightGBM,70.0
+D6,accuracy,LogitBoost,77.0
+D6,accuracy,Classical Stacking,76.0
+D6,accuracy,Two-Level Stacking,71.0
+D6,accuracy,Multi-Level Stacking,72.0
+D7,accuracy,Classical Bagging,100.0
+D7,accuracy,Decision Tree,100.0
+D7,accuracy,Dagging,100.0
+D7,accuracy,Random Forest,100.0
+D7,accuracy,Extra Trees,100.0
+D7,accuracy,Random Subspace,100.0
+D7,accuracy,Classical Boosting,100.0
+D7,accuracy,AdaBoost,100.0
+D7,accuracy,CatBoost,100.0
+D7,accuracy,XGBoost,100.0
+D7,accuracy,LightGBM,100.0
+D7,accuracy,LogitBoost,100.0
+D7,accuracy,Classical Stacking,100.0
+D7,accuracy,Two-Level Stacking,100.0
+D7,accuracy,Multi-Level Stacking,100.0
+D5,precision,Classical Bagging,80.0
+D5,precision,Decision Tree,80.0
+D5,precision,Dagging,75.0
+D5,precision,Random Forest,75.0
+D5,precision,Extra Trees,75.0
+D5,precision,Random Subspace,76.0
+D5,precision,Classical Boosting,66.0
+D5,precision,AdaBoost,69.0
+D5,precision,CatBoost,81.0
+D5,precision,XGBoost,78.0
+D5,precision,LightGBM,77.0
+D5,precision,LogitBoost,71.0
+D5,precision,Classical Stacking,82.0
+D5,precision,Two-Level Stacking,67.0
+D5,precision,Multi-Level Stacking,81.0
+D6,precision,Classical Bagging,35.0
+D6,precision,Decision Tree,35.0
+D6,precision,Dagging,42.0
+D6,precision,Random Forest,42.0
+D6,precision,Extra Trees,42.0
+D6,precision,Random Subspace,57.0
+D6,precision,Classical Boosting,73.0
+D6,precision,AdaBoost,84.0
+D6,precision,CatBoost,73.0
+D6,precision,XGBoost,72.0
+D6,precision,LightGBM,70.0
+D6,precision,LogitBoost,82.0
+D6,precision,Classical Stacking,82.0
+D6,precision,Two-Level Stacking,67.0
+D6,precision,Multi-Level Stacking,68.0
+D7,precision,Classical Bagging,100.0
+D7,precision,Decision Tree,100.0
+D7,precision,Dagging,100.0
+D7,precision,Random Forest,100.0
+D7,precision,Extra Trees,100.0
+D7,precision,Random Subspace,100.0
+D7,precision,Classical Boosting,100.0
+D7,precision,AdaBoost,100.0
+D7,precision,CatBoost,100.0
+D7,precision,XGBoost,100.0
+D7,precision,LightGBM,100.0
+D7,precision,LogitBoost,100.0
+D7,precision,Classical Stacking,100.0
+D7,precision,Two-Level Stacking,100.0
+D7,precision,Multi-Level Stacking,100.0
+D5,recall,Classical Bagging,67.0
+D5,recall,Decision Tree,67.0
+D5,recall,Dagging,71.0
+D5,recall,Random Forest,71.0
+D5,recall,Extra Trees,71.0
+D5,recall,Random Subspace,86.0
+D5,recall,Classical Boosting,56.0
+D5,recall,AdaBoost,70.0
+D5,recall,CatBoost,81.0
+D5,recall,XGBoost,78.0
+D5,recall,LightGBM,77.0
+D5,recall,LogitBoost,71.0
+D5,recall,Classical Stacking,82.0
+D5,recall,Two-Level Stacking,66.0
+D5,recall,Multi-Level Stacking,81.0
+D6,recall,Classical Bagging,20.0
+D6,recall,Decision Tree,20.0
+D6,recall,Dagging,27.0
+D6,recall,Random Forest,27.0
+D6,recall,Extra Trees,27.0
+D6,recall,Random Subspace,27.0
+D6,recall,Classical Boosting,64.0
+D6,recall,AdaBoost,79.0
+D6,recall,CatBoost,74.0
+D6,recall,XGBoost,72.0
+D6,recall,LightGBM,70.0
+D6,recall,LogitBoost,77.0
+D6,recall,Classical Stacking,76.0
+D6,recall,Two-Level Stacking,71.0
+D6,recall,Multi-Level Stacking,72.0
+D7,recall,Classical Bagging,100.0
+D7,recall,Decision Tree,100.0
+D7,recall,Dagging,100.0
+D7,recall,Random Forest,100.0
+D7,recall,Extra Trees,100.0
+D7,recall,Random Subspace,100.0
+D7,recall,Classical Boosting,87.0
+D7,recall,AdaBoost,100.0
+D7,recall,CatBoost,100.0
+D7,recall,XGBoost,100.0
+D7,recall,LightGBM,100.0
+D7,recall,LogitBoost,100.0
+D7,recall,Classical Stacking,100.0
+D7,recall,Two-Level Stacking,100.0
+D7,recall,Multi-Level Stacking,100.0
+D5,f1,Classical Bagging,73.0
+D5,f1,Decision Tree,73.0
+D5,f1,Dagging,73.0
+D5,f1,Random Forest,73.0
+D5,f1,Extra Trees,73.0
+D5,f1,Random Subspace,81.0
+D5,f1,Classical Boosting,61.0
+D5,f1,AdaBoost,68.0
+D5,f1,CatBoost,81.0
+D5,f1,XGBoost,78.0
+D5,f1,LightGBM,77.0
+D5,f1,LogitBoost,71.0
+D5,f1,Classical Stacking,81.0
+D5,f1,Two-Level Stacking,65.0
+D5,f1,Multi-Level Stacking,81.0
+D6,f1,Classical Bagging,25.0
+D6,f1,Decision Tree,25.0
+D6,f1,Dagging,33.0
+D6,f1,Random Forest,33.0
+D6,f1,Extra Trees,33.0
+D6,f1,Random Subspace,36.0
+D6,f1,Classical Boosting,69.0
+D6,f1,AdaBoost,74.0
+D6,f1,CatBoost,73.0
+D6,f1,XGBoost,72.0
+D6,f1,LightGBM,70.0
+D6,f1,LogitBoost,69.0
+D6,f1,Classical Stacking,67.0
+D6,f1,Two-Level Stacking,65.0
+D6,f1,Multi-Level Stacking,69.0
+D7,f1,Classical Bagging,100.0
+D7,f1,Decision Tree,100.0
+D7,f1,Dagging,100.0
+D7,f1,Random Forest,100.0
+D7,f1,Extra Trees,100.0
+D7,f1,Random Subspace,100.0
+D7,f1,Classical Boosting,100.0
+D7,f1,AdaBoost,100.0
+D7,f1,CatBoost,100.0
+D7,f1,XGBoost,100.0
+D7,f1,LightGBM,100.0
+D7,f1,LogitBoost,100.0
+D7,f1,Classical Stacking,100.0
+D7,f1,Two-Level Stacking,100.0
+D7,f1,Multi-Level Stacking,100.0
+D5,auc,Classical Bagging,68.0
+D5,auc,Decision Tree,73.0
+D5,auc,Dagging,69.0
+D5,auc,Random Forest,69.0
+D5,auc,Extra Trees,69.0
+D5,auc,Random Subspace,72.0
+D5,auc,Classical Boosting,65.0
+D5,auc,AdaBoost,66.0
+D5,auc,CatBoost,80.0
+D5,auc,XGBoost,82.0
+D5,auc,LightGBM,76.0
+D5,auc,LogitBoost,70.0
+D5,auc,Classical Stacking,73.0
+D5,auc,Two-Level Stacking,69.0
+D5,auc,Multi-Level Stacking,80.0
+D6,auc,Classical Bagging,62.0
+D6,auc,Decision Tree,64.0
+D6,auc,Dagging,60.0
+D6,auc,Random Forest,60.0
+D6,auc,Extra Trees,60.0
+D6,auc,Random Subspace,63.0
+D6,auc,Classical Boosting,56.0
+D6,auc,AdaBoost,68.0
+D6,auc,CatBoost,65.0
+D6,auc,XGBoost,63.0
+D6,auc,LightGBM,58.0
+D6,auc,LogitBoost,60.0
+D6,auc,Classical Stacking,56.0
+D6,auc,Two-Level Stacking,55.0
+D6,auc,Multi-Level Stacking,66.0
+D7,auc,Classical Bagging,96.0
+D7,auc,Decision Tree,96.0
+D7,auc,Dagging,99.0
+D7,auc,Random Forest,99.0
+D7,auc,Extra Trees,99.0
+D7,auc,Random Subspace,99.0
+D7,auc,Classical Boosting,99.0
+D7,auc,AdaBoost,99.0
+D7,auc,CatBoost,99.0
+D7,auc,XGBoost,99.0
+D7,auc,LightGBM,99.0
+D7,auc,LogitBoost,99.0
+D7,auc,Classical Stacking,94.0
+D7,auc,Two-Level Stacking,99.0
+D7,auc,Multi-Level Stacking,99.0
+D5,auprc,Classical Bagging,71.0
+D5,auprc,Decision Tree,76.0
+D5,auprc,Dagging,72.0
+D5,auprc,Random Forest,72.0
+D5,auprc,Extra Trees,72.0
+D5,auprc,Random Subspace,74.0
+D5,auprc,Classical Boosting,67.0
+D5,auprc,AdaBoost,70.0
+D5,auprc,CatBoost,80.0
+D5,auprc,XGBoost,81.0
+D5,auprc,LightGBM,77.0
+D5,auprc,LogitBoost,73.0
+D5,auprc,Classical Stacking,72.0
+D5,auprc,Two-Level Stacking,70.0
+D5,auprc,Multi-Level Stacking,82.0
+D6,auprc,Classical Bagging,35.0
+D6,auprc,Decision Tree,35.0
+D6,auprc,Dagging,33.0
+D6,auprc,Random Forest,33.0
+D6,auprc,Extra Trees,33.0
+D6,auprc,Random Subspace,36.0
+D6,auprc,Classical Boosting,35.0
+D6,auprc,AdaBoost,50.0
+D6,auprc,CatBoost,38.0
+D6,auprc,XGBoost,43.0
+D6,auprc,LightGBM,43.0
+D6,auprc,LogitBoost,43.0
+D6,auprc,Classical Stacking,31.0
+D6,auprc,Two-Level Stacking,34.0
+D6,auprc,Multi-Level Stacking,50.0
+D7,auprc,Classical Bagging,94.0
+D7,auprc,Decision Tree,94.0
+D7,auprc,Dagging,94.0
+D7,auprc,Random Forest,94.0
+D7,auprc,Extra Trees,94.0
+D7,auprc,Random Subspace,94.0
+D7,auprc,Classical Boosting,87.0
+D7,auprc,AdaBoost,94.0
+D7,auprc,CatBoost,94.0
+D7,auprc,XGBoost,94.0
+D7,auprc,LightGBM,94.0
+D7,auprc,LogitBoost,94.0
+D7,auprc,Classical Stacking,94.0
+D7,auprc,Two-Level Stacking,94.0
+D7,auprc,Multi-Level Stacking,92.0

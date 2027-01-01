@@ -6,4 +6,5 @@ One folder and one branch per member.
 |---|---|---|
 | `diabetes/` | D8-D11 | Achref |
 | `heart/` | D1-D4 | Yassine |
+| `liver/` | D5-D7 | Hachem |
 

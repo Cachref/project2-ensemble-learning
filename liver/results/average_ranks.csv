@@ -1,0 +1,289 @@
+dataset,version,metric,model,avg_rank
+D5,raw,accuracy,Classical Bagging,7.3
+D5,raw,accuracy,Decision Tree,15.433333333333334
+D5,raw,accuracy,Dagging,13.366666666666667
+D5,raw,accuracy,Random Forest,5.666666666666667
+D5,raw,accuracy,Extra Trees,7.933333333333334
+D5,raw,accuracy,Random Subspace,12.533333333333333
+D5,raw,accuracy,Classical Boosting,7.466666666666667
+D5,raw,accuracy,AdaBoost,4.566666666666666
+D5,raw,accuracy,CatBoost,5.966666666666667
+D5,raw,accuracy,XGBoost,7.666666666666667
+D5,raw,accuracy,LightGBM,8.133333333333333
+D5,raw,accuracy,LogitBoost,9.633333333333333
+D5,raw,accuracy,Classical Stacking,9.066666666666666
+D5,raw,accuracy,Two-Level Stacking,6.8
+D5,raw,accuracy,Multi-Level Stacking,7.5
+D5,raw,accuracy,ANN,6.966666666666667
+D5,raw,f1,Classical Bagging,7.666666666666667
+D5,raw,f1,Decision Tree,15.433333333333334
+D5,raw,f1,Dagging,12.333333333333334
+D5,raw,f1,Random Forest,5.4
+D5,raw,f1,Extra Trees,7.1
+D5,raw,f1,Random Subspace,12.533333333333333
+D5,raw,f1,Classical Boosting,7.466666666666667
+D5,raw,f1,AdaBoost,5.3
+D5,raw,f1,CatBoost,6.7
+D5,raw,f1,XGBoost,7.6
+D5,raw,f1,LightGBM,8.266666666666667
+D5,raw,f1,LogitBoost,10.733333333333333
+D5,raw,f1,Classical Stacking,8.666666666666666
+D5,raw,f1,Two-Level Stacking,6.166666666666667
+D5,raw,f1,Multi-Level Stacking,7.333333333333333
+D5,raw,f1,ANN,7.3
+D5,raw,auc,Classical Bagging,8.433333333333334
+D5,raw,auc,Decision Tree,15.933333333333334
+D5,raw,auc,Dagging,13.9
+D5,raw,auc,Random Forest,6.866666666666666
+D5,raw,auc,Extra Trees,6.533333333333333
+D5,raw,auc,Random Subspace,12.5
+D5,raw,auc,Classical Boosting,8.5
+D5,raw,auc,AdaBoost,3.933333333333333
+D5,raw,auc,CatBoost,7.133333333333334
+D5,raw,auc,XGBoost,7.133333333333334
+D5,raw,auc,LightGBM,7.766666666666667
+D5,raw,auc,LogitBoost,8.433333333333334
+D5,raw,auc,Classical Stacking,10.8
+D5,raw,auc,Two-Level Stacking,5.3
+D5,raw,auc,Multi-Level Stacking,5.733333333333333
+D5,raw,auc,ANN,7.1
+D5,dedup,accuracy,Classical Bagging,7.366666666666666
+D5,dedup,accuracy,Decision Tree,13.966666666666667
+D5,dedup,accuracy,Dagging,13.8
+D5,dedup,accuracy,Random Forest,6.166666666666667
+D5,dedup,accuracy,Extra Trees,8.633333333333333
+D5,dedup,accuracy,Random Subspace,12.733333333333333
+D5,dedup,accuracy,Classical Boosting,5.4
+D5,dedup,accuracy,AdaBoost,5.366666666666666
+D5,dedup,accuracy,CatBoost,7.966666666666667
+D5,dedup,accuracy,XGBoost,8.6
+D5,dedup,accuracy,LightGBM,8.2
+D5,dedup,accuracy,LogitBoost,8.833333333333334
+D5,dedup,accuracy,Classical Stacking,9.6
+D5,dedup,accuracy,Two-Level Stacking,5.533333333333333
+D5,dedup,accuracy,Multi-Level Stacking,6.3
+D5,dedup,accuracy,ANN,7.533333333333333
+D5,dedup,f1,Classical Bagging,7.466666666666667
+D5,dedup,f1,Decision Tree,14.8
+D5,dedup,f1,Dagging,13.7
+D5,dedup,f1,Random Forest,5.666666666666667
+D5,dedup,f1,Extra Trees,7.4
+D5,dedup,f1,Random Subspace,11.966666666666667
+D5,dedup,f1,Classical Boosting,5.5
+D5,dedup,f1,AdaBoost,6.333333333333333
+D5,dedup,f1,CatBoost,8.466666666666667
+D5,dedup,f1,XGBoost,9.333333333333334
+D5,dedup,f1,LightGBM,8.2
+D5,dedup,f1,LogitBoost,9.466666666666667
+D5,dedup,f1,Classical Stacking,8.6
+D5,dedup,f1,Two-Level Stacking,5.0
+D5,dedup,f1,Multi-Level Stacking,6.066666666666666
+D5,dedup,f1,ANN,8.033333333333333
+D5,dedup,auc,Classical Bagging,8.733333333333333
+D5,dedup,auc,Decision Tree,15.6
+D5,dedup,auc,Dagging,14.233333333333333
+D5,dedup,auc,Random Forest,6.2
+D5,dedup,auc,Extra Trees,7.833333333333333
+D5,dedup,auc,Random Subspace,12.8
+D5,dedup,auc,Classical Boosting,6.066666666666666
+D5,dedup,auc,AdaBoost,4.8
+D5,dedup,auc,CatBoost,8.366666666666667
+D5,dedup,auc,XGBoost,8.033333333333333
+D5,dedup,auc,LightGBM,8.466666666666667
+D5,dedup,auc,LogitBoost,8.766666666666667
+D5,dedup,auc,Classical Stacking,7.933333333333334
+D5,dedup,auc,Two-Level Stacking,6.066666666666666
+D5,dedup,auc,Multi-Level Stacking,5.4
+D5,dedup,auc,ANN,6.7
+D6,raw,accuracy,Classical Bagging,8.533333333333333
+D6,raw,accuracy,Decision Tree,14.066666666666666
+D6,raw,accuracy,Dagging,10.433333333333334
+D6,raw,accuracy,Random Forest,6.366666666666666
+D6,raw,accuracy,Extra Trees,4.866666666666666
+D6,raw,accuracy,Random Subspace,7.8
+D6,raw,accuracy,Classical Boosting,9.233333333333333
+D6,raw,accuracy,AdaBoost,7.9
+D6,raw,accuracy,CatBoost,8.333333333333334
+D6,raw,accuracy,XGBoost,8.366666666666667
+D6,raw,accuracy,LightGBM,10.333333333333334
+D6,raw,accuracy,LogitBoost,8.766666666666667
+D6,raw,accuracy,Classical Stacking,5.966666666666667
+D6,raw,accuracy,Two-Level Stacking,3.6
+D6,raw,accuracy,Multi-Level Stacking,6.966666666666667
+D6,raw,accuracy,ANN,14.466666666666667
+D6,raw,f1,Classical Bagging,8.2
+D6,raw,f1,Decision Tree,7.6
+D6,raw,f1,Dagging,7.633333333333334
+D6,raw,f1,Random Forest,8.533333333333333
+D6,raw,f1,Extra Trees,7.366666666666666
+D6,raw,f1,Random Subspace,9.466666666666667
+D6,raw,f1,Classical Boosting,9.166666666666666
+D6,raw,f1,AdaBoost,7.433333333333334
+D6,raw,f1,CatBoost,7.5
+D6,raw,f1,XGBoost,7.266666666666667
+D6,raw,f1,LightGBM,7.566666666666666
+D6,raw,f1,LogitBoost,5.133333333333334
+D6,raw,f1,Classical Stacking,15.166666666666666
+D6,raw,f1,Two-Level Stacking,12.066666666666666
+D6,raw,f1,Multi-Level Stacking,14.666666666666666
+D6,raw,f1,ANN,1.2333333333333334
+D6,raw,auc,Classical Bagging,8.4
+D6,raw,auc,Decision Tree,15.933333333333334
+D6,raw,auc,Dagging,14.6
+D6,raw,auc,Random Forest,5.866666666666666
+D6,raw,auc,Extra Trees,2.8
+D6,raw,auc,Random Subspace,9.6
+D6,raw,auc,Classical Boosting,10.133333333333333
+D6,raw,auc,AdaBoost,7.866666666666666
+D6,raw,auc,CatBoost,7.533333333333333
+D6,raw,auc,XGBoost,9.366666666666667
+D6,raw,auc,LightGBM,8.366666666666667
+D6,raw,auc,LogitBoost,9.433333333333334
+D6,raw,auc,Classical Stacking,8.933333333333334
+D6,raw,auc,Two-Level Stacking,3.066666666666667
+D6,raw,auc,Multi-Level Stacking,6.9
+D6,raw,auc,ANN,7.2
+D6,dedup,accuracy,Classical Bagging,8.633333333333333
+D6,dedup,accuracy,Decision Tree,12.933333333333334
+D6,dedup,accuracy,Dagging,10.166666666666666
+D6,dedup,accuracy,Random Forest,8.666666666666666
+D6,dedup,accuracy,Extra Trees,3.7666666666666666
+D6,dedup,accuracy,Random Subspace,7.366666666666666
+D6,dedup,accuracy,Classical Boosting,8.733333333333333
+D6,dedup,accuracy,AdaBoost,6.866666666666666
+D6,dedup,accuracy,CatBoost,8.033333333333333
+D6,dedup,accuracy,XGBoost,10.7
+D6,dedup,accuracy,LightGBM,10.366666666666667
+D6,dedup,accuracy,LogitBoost,10.3
+D6,dedup,accuracy,Classical Stacking,5.733333333333333
+D6,dedup,accuracy,Two-Level Stacking,3.566666666666667
+D6,dedup,accuracy,Multi-Level Stacking,5.933333333333334
+D6,dedup,accuracy,ANN,14.233333333333333
+D6,dedup,f1,Classical Bagging,8.7
+D6,dedup,f1,Decision Tree,6.266666666666667
+D6,dedup,f1,Dagging,7.966666666666667
+D6,dedup,f1,Random Forest,10.2
+D6,dedup,f1,Extra Trees,6.5
+D6,dedup,f1,Random Subspace,9.0
+D6,dedup,f1,Classical Boosting,8.366666666666667
+D6,dedup,f1,AdaBoost,8.266666666666667
+D6,dedup,f1,CatBoost,6.4
+D6,dedup,f1,XGBoost,7.433333333333334
+D6,dedup,f1,LightGBM,6.333333333333333
+D6,dedup,f1,LogitBoost,5.9
+D6,dedup,f1,Classical Stacking,15.566666666666666
+D6,dedup,f1,Two-Level Stacking,13.3
+D6,dedup,f1,Multi-Level Stacking,14.8
+D6,dedup,f1,ANN,1.0
+D6,dedup,auc,Classical Bagging,9.866666666666667
+D6,dedup,auc,Decision Tree,15.866666666666667
+D6,dedup,auc,Dagging,13.333333333333334
+D6,dedup,auc,Random Forest,7.266666666666667
+D6,dedup,auc,Extra Trees,4.533333333333333
+D6,dedup,auc,Random Subspace,10.733333333333333
+D6,dedup,auc,Classical Boosting,9.733333333333333
+D6,dedup,auc,AdaBoost,6.133333333333334
+D6,dedup,auc,CatBoost,9.666666666666666
+D6,dedup,auc,XGBoost,9.566666666666666
+D6,dedup,auc,LightGBM,9.666666666666666
+D6,dedup,auc,LogitBoost,10.266666666666667
+D6,dedup,auc,Classical Stacking,4.266666666666667
+D6,dedup,auc,Two-Level Stacking,5.3
+D6,dedup,auc,Multi-Level Stacking,5.6
+D6,dedup,auc,ANN,4.2
+D7,raw,accuracy,Classical Bagging,8.233333333333333
+D7,raw,accuracy,Decision Tree,14.5
+D7,raw,accuracy,Dagging,13.466666666666667
+D7,raw,accuracy,Random Forest,5.966666666666667
+D7,raw,accuracy,Extra Trees,6.633333333333334
+D7,raw,accuracy,Random Subspace,7.266666666666667
+D7,raw,accuracy,Classical Boosting,10.7
+D7,raw,accuracy,AdaBoost,11.0
+D7,raw,accuracy,CatBoost,8.233333333333333
+D7,raw,accuracy,XGBoost,7.433333333333334
+D7,raw,accuracy,LightGBM,9.0
+D7,raw,accuracy,LogitBoost,9.533333333333333
+D7,raw,accuracy,Classical Stacking,6.066666666666666
+D7,raw,accuracy,Two-Level Stacking,6.7
+D7,raw,accuracy,Multi-Level Stacking,4.933333333333334
+D7,raw,accuracy,ANN,6.333333333333333
+D7,raw,f1,Classical Bagging,8.8
+D7,raw,f1,Decision Tree,14.366666666666667
+D7,raw,f1,Dagging,13.5
+D7,raw,f1,Random Forest,5.766666666666667
+D7,raw,f1,Extra Trees,6.566666666666666
+D7,raw,f1,Random Subspace,6.066666666666666
+D7,raw,f1,Classical Boosting,10.633333333333333
+D7,raw,f1,AdaBoost,11.333333333333334
+D7,raw,f1,CatBoost,8.5
+D7,raw,f1,XGBoost,7.266666666666667
+D7,raw,f1,LightGBM,9.233333333333333
+D7,raw,f1,LogitBoost,9.433333333333334
+D7,raw,f1,Classical Stacking,6.1
+D7,raw,f1,Two-Level Stacking,6.533333333333333
+D7,raw,f1,Multi-Level Stacking,5.566666666666666
+D7,raw,f1,ANN,6.333333333333333
+D7,raw,auc,Classical Bagging,10.9
+D7,raw,auc,Decision Tree,16.0
+D7,raw,auc,Dagging,14.666666666666666
+D7,raw,auc,Random Forest,7.0
+D7,raw,auc,Extra Trees,9.2
+D7,raw,auc,Random Subspace,8.7
+D7,raw,auc,Classical Boosting,6.6
+D7,raw,auc,AdaBoost,7.0
+D7,raw,auc,CatBoost,6.066666666666666
+D7,raw,auc,XGBoost,9.566666666666666
+D7,raw,auc,LightGBM,7.4
+D7,raw,auc,LogitBoost,10.066666666666666
+D7,raw,auc,Classical Stacking,5.966666666666667
+D7,raw,auc,Two-Level Stacking,5.9
+D7,raw,auc,Multi-Level Stacking,3.966666666666667
+D7,raw,auc,ANN,7.0
+D7,dedup,accuracy,Classical Bagging,8.233333333333333
+D7,dedup,accuracy,Decision Tree,14.5
+D7,dedup,accuracy,Dagging,13.466666666666667
+D7,dedup,accuracy,Random Forest,5.966666666666667
+D7,dedup,accuracy,Extra Trees,6.633333333333334
+D7,dedup,accuracy,Random Subspace,7.266666666666667
+D7,dedup,accuracy,Classical Boosting,10.7
+D7,dedup,accuracy,AdaBoost,11.0
+D7,dedup,accuracy,CatBoost,8.233333333333333
+D7,dedup,accuracy,XGBoost,7.433333333333334
+D7,dedup,accuracy,LightGBM,9.0
+D7,dedup,accuracy,LogitBoost,9.533333333333333
+D7,dedup,accuracy,Classical Stacking,6.066666666666666
+D7,dedup,accuracy,Two-Level Stacking,6.7
+D7,dedup,accuracy,Multi-Level Stacking,4.933333333333334
+D7,dedup,accuracy,ANN,6.333333333333333
+D7,dedup,f1,Classical Bagging,8.8
+D7,dedup,f1,Decision Tree,14.366666666666667
+D7,dedup,f1,Dagging,13.5
+D7,dedup,f1,Random Forest,5.766666666666667
+D7,dedup,f1,Extra Trees,6.566666666666666
+D7,dedup,f1,Random Subspace,6.066666666666666
+D7,dedup,f1,Classical Boosting,10.633333333333333
+D7,dedup,f1,AdaBoost,11.333333333333334
+D7,dedup,f1,CatBoost,8.5
+D7,dedup,f1,XGBoost,7.266666666666667
+D7,dedup,f1,LightGBM,9.233333333333333
+D7,dedup,f1,LogitBoost,9.433333333333334
+D7,dedup,f1,Classical Stacking,6.1
+D7,dedup,f1,Two-Level Stacking,6.533333333333333
+D7,dedup,f1,Multi-Level Stacking,5.566666666666666
+D7,dedup,f1,ANN,6.333333333333333
+D7,dedup,auc,Classical Bagging,10.9
+D7,dedup,auc,Decision Tree,16.0
+D7,dedup,auc,Dagging,14.666666666666666
+D7,dedup,auc,Random Forest,7.0
+D7,dedup,auc,Extra Trees,9.2
+D7,dedup,auc,Random Subspace,8.7
+D7,dedup,auc,Classical Boosting,6.6
+D7,dedup,auc,AdaBoost,7.0
+D7,dedup,auc,CatBoost,6.066666666666666
+D7,dedup,auc,XGBoost,9.566666666666666
+D7,dedup,auc,LightGBM,7.4
+D7,dedup,auc,LogitBoost,10.066666666666666
+D7,dedup,auc,Classical Stacking,5.966666666666667
+D7,dedup,auc,Two-Level Stacking,5.9
+D7,dedup,auc,Multi-Level Stacking,3.966666666666667
+D7,dedup,auc,ANN,7.0
