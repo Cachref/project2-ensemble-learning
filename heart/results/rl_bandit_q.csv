@@ -1,0 +1,5 @@
+MLP-Bag,Random Forest,CatBoost,Blend,Stacking v2,best_policy_model
+0.8573,0.0,0.0,0.856,0.0,MLP-Bag
+0.8303,0.0,0.7824,0.0,0.0,MLP-Bag
+0.8534,0.0,0.8143,0.8269,0.0,MLP-Bag
+0.6749,0.7571,0.0,0.0,0.0,Random Forest
