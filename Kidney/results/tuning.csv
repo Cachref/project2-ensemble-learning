@@ -1,0 +1,121 @@
+view,fold,model,params,inner_auc,convergence_warnings
+D12,0,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,0,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",1.0,0
+D12,1,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,1,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",1.0,0
+D12,2,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,2,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9998756218905472,0
+D12,3,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,3,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",1.0,0
+D12,4,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,4,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",1.0,0
+D12,5,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,5,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",1.0,0
+D12,6,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,6,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",1.0,0
+D12,7,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,7,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",1.0,0
+D12,8,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,8,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.9997512437810944,0
+D12,9,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,9,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",1.0,0
+D12,10,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,10,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9998756218905472,0
+D12,11,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,11,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",1.0,0
+D12,12,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,12,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9993781094527363,0
+D12,13,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,13,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9998756218905472,0
+D12,14,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12,14,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",1.0,0
+D12-reduced,0,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.9998756218905472,0
+D12-reduced,0,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9989974370571385,0
+D12-reduced,1,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12-reduced,1,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9990030906075682,0
+D12-reduced,2,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",1.0,0
+D12-reduced,2,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9998756218905472,0
+D12-reduced,3,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12-reduced,3,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9994987185285692,0
+D12-reduced,4,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12-reduced,4,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9982511684004222,0
+D12-reduced,5,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",0.9998737373737373,0
+D12-reduced,5,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.9998756218905472,0
+D12-reduced,6,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.9998756218905474,0
+D12-reduced,6,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9987543343886628,0
+D12-reduced,7,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12-reduced,7,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",1.0,0
+D12-reduced,8,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12-reduced,8,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9980042966983266,0
+D12-reduced,9,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12-reduced,9,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9996268656716417,0
+D12-reduced,10,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",0.9998756218905472,0
+D12-reduced,10,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9988711744308759,0
+D12-reduced,11,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12-reduced,11,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9993705713854967,0
+D12-reduced,12,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.9997512437810946,0
+D12-reduced,12,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9980099502487563,0
+D12-reduced,13,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.9998737373737373,0
+D12-reduced,13,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.9995024875621891,0
+D12-reduced,14,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D12-reduced,14,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9998756218905472,0
+D13,0,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.9997512437810946,0
+D13,0,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9989955525403286,0
+D13,1,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D13,1,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.999127468717021,0
+D13,2,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",1.0,0
+D13,2,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9996268656716417,0
+D13,3,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",0.9997474747474747,0
+D13,3,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9994987185285692,0
+D13,4,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.9998737373737375,0
+D13,4,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9983774310266847,0
+D13,5,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.9998756218905474,0
+D13,5,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9996249811548319,0
+D13,6,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D13,6,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9985036936529473,0
+D13,7,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D13,7,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",1.0,0
+D13,8,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.9997512437810946,0
+D13,8,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9983774310266847,0
+D13,9,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",0.9998737373737373,0
+D13,9,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.999246193276044,0
+D13,10,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",1.0,0
+D13,10,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9986205336951605,0
+D13,11,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D13,11,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.9993705713854967,0
+D13,12,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 3}",0.9995024875621891,0
+D13,12,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9981343283582089,0
+D13,13,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",0.9998756218905472,0
+D13,13,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9992537313432835,0
+D13,14,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1.0,0
+D13,14,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.9998756218905472,0
+D14,0,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.8726851851851852,0
+D14,0,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.8634259259259259,1
+D14,1,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.8692129629629629,0
+D14,1,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.8842592592592592,1
+D14,2,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 3}",0.8472222222222223,0
+D14,2,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.8472222222222222,1
+D14,3,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.8587962962962963,0
+D14,3,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.8240740740740741,1
+D14,4,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.8842592592592592,0
+D14,4,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.8796296296296297,0
+D14,5,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.8333333333333334,0
+D14,5,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.7384259259259259,2
+D14,6,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.8599537037037037,0
+D14,6,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.8495370370370371,0
+D14,7,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.8078703703703703,0
+D14,7,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.8449074074074074,2
+D14,8,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 3}",0.8958333333333334,0
+D14,8,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.8333333333333334,0
+D14,9,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.9143518518518517,0
+D14,9,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.8564814814814815,1
+D14,10,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.8541666666666666,0
+D14,10,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.800925925925926,1
+D14,11,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.767361111111111,0
+D14,11,MLP,"{""mlpclassifier__alpha"": 0.01, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.8240740740740741,2
+D14,12,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.8645833333333334,0
+D14,12,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.7962962962962963,1
+D14,13,Extra Trees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.8715277777777778,0
+D14,13,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [8]}",0.861111111111111,1
+D14,14,Extra Trees,"{""extratreesclassifier__max_features"": 1.0, ""extratreesclassifier__min_samples_leaf"": 1}",0.9386574074074074,0
+D14,14,MLP,"{""mlpclassifier__alpha"": 1.0, ""mlpclassifier__hidden_layer_sizes"": [32, 16]}",0.914351851851852,1
