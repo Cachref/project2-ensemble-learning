@@ -5,5 +5,5 @@ One folder and one branch per member.
 | Folder | Diseases | Member |
 |---|---|---|
 | `diabetes/` | D8-D11 | Achref |
-| `heart/` | D1-D4 | Achref |
+| `heart/` | D1-D4 | Yassine |
 
