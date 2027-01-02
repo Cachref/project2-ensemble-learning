@@ -1,0 +1,13 @@
+split,feature,importance
+grouped,age,6.68
+grouped,dx_type,11.81
+grouped,image_id,2.12
+grouped,lesion_id,1.19
+grouped,localization,6.97
+grouped,sex,1.66
+random,age,24.99
+random,dx_type,22.49
+random,image_id,11.54
+random,lesion_id,18.63
+random,localization,25.44
+random,sex,11.02
